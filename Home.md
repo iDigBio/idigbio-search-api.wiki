@@ -7,7 +7,7 @@ Each request will also return a top level attribution block containing recordset
 # View
 ## Basic Access
 
-> GET /v2/view/<type>/<uuid>
+> GET /v2/view/:type/:uuid
 
 Returns idigbio record format (legacy api), equivalent to the current legacy api.
 
