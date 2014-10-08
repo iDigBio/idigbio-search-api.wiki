@@ -7,7 +7,9 @@ Each request will also return a top level attribution block containing recordset
 # View
 ## Basic Access
 
-`GET /v2/view/:type/:uuid`
+```
+GET /v2/view/:type/:uuid
+```
 
 Returns idigbio record format (legacy api), equivalent to the current legacy api.
 
@@ -23,19 +25,22 @@ q | idigbio search shim
 sort | field to sort on
 limit | max results
 offset | skip results
-```
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
 
 # Media
 ## Searching for mediarecord objects
 
-> GET /v2/media/?q=idigbio search shim&sort=field to sort on&limit=max results&offset=skip results
-> POST /v2/media/
-> 	q = idigbio search shim, for mediarecords
-> 	sort = field to sort on
-> 	limit = max results
-> 	offset = skip results
+```
+GET, POST /v2/media/
+```
+
+Parameter | Description
+:-------------:|:--:
+q | idigbio search shim
+sort | field to sort on
+limit | max results
+offset | skip results
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
 
