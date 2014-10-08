@@ -52,6 +52,15 @@
 }
 ```
 
+### Searching within a range on a date field
+```json
+{
+  "type": "range",
+  "gte": "1800-01-01",
+  "lte": "1900-01-02"
+}
+```
+
 ### Searching within a bounding box on a point field
 ```json
 {
