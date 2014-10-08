@@ -47,7 +47,36 @@ Returns idigbio record format (legacy api), plus additional top level keys with 
 
 # Mapping
 
-## Bulk geohash
+## Bulk Points
+
+```
+GET, POST /v2/mapping/point
+```
+
+Parameter | Description
+:-------------:|:--:
+q | search query, [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
+limit | max results
+offset | skip results
+
+Returns GeoJSON feature collection record points, with the record as the properties.
+
+## Tiled Points
+
+```
+GET, POST /v2/mapping/point/:z/:x/:y
+```
+Parameter | Description
+:-------------:|:--:
+q | search query, [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
+limit | max results
+offset | skip results
+
+Returns GeoJSON feature collection record points, with the record as the properties. Points return are limited to the specific web-mapping tile that is called.
+
+## Bulk Geohash
 
 ```
 GET, POST /v2/mapping/geohash
@@ -71,20 +100,3 @@ q | search query, [Record Query Fields](Index-Fields#record-query-fields)
 gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates. Bounding boxes return are limited to the specific web-mapping tile that is called.
-
-## GeoJSON tile view.
-Returns tile bounded subsets for mapping.
-
-> GET /v2/mapping/<geohash|point><z>/<x>/<y>?q=<idigbio search shim>&gh_facet=<top level index term>&sort=<field to sort on>&limit=<max results>&offset=<skip results>
-> POST /v2/mapping/<geohash|point><z>/<x>/<y>
-> 	q = <idigbio search shim>
-> gh_facet=<top level index term, only applies to geohash>
-> sort = <field to sort on, only applies to points>
-> 	limit = <max results, only applies to points>
-> 	offset = <skip results, only applies to points>
-
-### if type is point
-Returns GeoJSON featurecollection record points, with the record as the properties
-
-### if type is geohash
-Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates.
