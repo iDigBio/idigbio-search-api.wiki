@@ -21,7 +21,7 @@ GET, POST /v2/search/
 ```
 Parameter | Description
 :-------------:|:--:
-q | idigbio search shim
+q | search query, [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on
 limit | max results
 offset | skip results
