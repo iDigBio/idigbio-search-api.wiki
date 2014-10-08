@@ -15,11 +15,13 @@
 }
 ```
 
-`  {
+```json
+{
     "scientificname": {
       "type": "exists"
     }
-  }`
+}
+```
 
 `  {
     "minelevation": {
