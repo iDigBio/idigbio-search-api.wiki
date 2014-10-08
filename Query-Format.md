@@ -8,9 +8,7 @@ A basic multi-field query looks like this:
     "scientificname": {
         "type": "exists"
     },
-    {
-        "family": "asteraceae"
-    }
+    "family": "asteraceae"
 }
 
 ```
