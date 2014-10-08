@@ -1,5 +1,7 @@
 # Media Query Fields
 
+field name | type
+:-------------:|:--:
 uuid | [String](Query-Format#all-fields)
 datemodified | [Date](Query-Format#date-fields)
 modified | [Date](Query-Format#date-fields)
