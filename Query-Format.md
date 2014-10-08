@@ -1,3 +1,26 @@
+## All Fields
+
+### Searching for a field being present in the record
+```json
+{
+  "scientificname": {
+    "type": "exists"
+  }
+}
+```
+
+### Full text searching
+```json
+{
+  "data": {
+    "type": "fulltext",
+    "value": "aster"
+  }
+}
+```
+
+## String Fields
+
 ### Searching for a value within a field
 ```json
 {
@@ -15,29 +38,12 @@
 }
 ```
 
+## Boolean Fields
+
 ### Searching for a boolean value
 ```json
 {
   "hasImage": true
-}
-```
-
-### Full text searching
-```json
-{
-  "data": {
-    "type": "fulltext",
-    "value": "aster"
-  }
-}
-```
-
-### Searching for a field being present in the record
-```json
-{
-  "scientificname": {
-    "type": "exists"
-  }
 }
 ```
 
