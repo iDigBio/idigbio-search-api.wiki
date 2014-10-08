@@ -55,14 +55,8 @@ GET, POST /v2/mapping/geohash
 Parameter | Description
 :-------------:|:--:
 q | search query, [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
-limit | max results
-offset | skip results
+gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
-> gh_facet=<top level index term, only applies to geohash>
-> sort = <field to sort on, only applies to points>
-> 	limit = <max results, only applies to points>
-> 	offset = <skip results, only applies to points>
 
 ### if type is point
 Returns GeoJSON featurecollection record points, with the record as the properties
