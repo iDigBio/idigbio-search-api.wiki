@@ -1,3 +1,14 @@
+# Media Query Fields
+
+uuid | [String](Query-Format#all-fields)
+datemodified | [Date](Query-Format#date-fields)
+modified | [Date](Query-Format#date-fields)
+etag | [String](Query-Format#all-fields)
+version | [Number](Query-Format#numeric-fields)
+recordset | [String](Query-Format#all-fields)
+records | [String](Query-Format#all-fields)
+hasSpecimen | [Boolean](Query-Format#boolean-fields)
+
 # Record Query Fields
 
 field name | type
