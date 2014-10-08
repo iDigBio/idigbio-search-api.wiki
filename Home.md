@@ -1,9 +1,6 @@
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
 
-# Summary Information
-* Number of records with geopoints
-
 # View
 ## Basic Access
 
