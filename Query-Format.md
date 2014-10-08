@@ -19,16 +19,12 @@
 }
 ```
 
-## String Fields
-
 ### Searching for a value within a field
 ```json
 {
   "family": "asteraceae"
 }
 ```
-
-## Numeric Fields
 
 ### Searching for multiple values within a field
 ```json
@@ -49,6 +45,8 @@
 }
 ```
 
+## Numeric Fields
+
 ### Searching within a range for a numeric field
 ```json
 {
@@ -60,6 +58,8 @@
 }
 ```
 
+Date Fields
+
 ### Searching within a range on a date field
 ```json
 {
@@ -68,6 +68,8 @@
   "lte": "1900-01-01"
 }
 ```
+
+## Geographic Point Fields
 
 ### Searching within a bounding box on a point field
 ```json
