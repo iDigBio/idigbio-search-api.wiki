@@ -58,7 +58,7 @@
 }
 ```
 
-Date Fields
+## Date Fields
 
 ### Searching within a range on a date field
 ```json
