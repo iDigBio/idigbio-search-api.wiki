@@ -1,15 +1,28 @@
+### Searching for a value within a field
 ```json
 {
   "family": "asteraceae"
 }
 ```
 
+### Searching for multiple values within a field
+```json
+{
+  "family": [
+    "asteraceae",
+    "fagaceae"
+  ]
+}
+```
+
+### Searching for a boolean value
 ```json
 {
   "hasImage": true
 }
 ```
 
+### Full text searching
 ```json
 {
   "data": {
@@ -19,6 +32,7 @@
 }
 ```
 
+### Searching for a field being present in the record
 ```json
 {
   "scientificname": {
@@ -27,6 +41,7 @@
 }
 ```
 
+### Searching within a range for a numeric field
 ```json
 {
   "minelevation": {
@@ -37,6 +52,7 @@
 }
 ```
 
+### Searching within a bounding box on a point field
 ```json
 {
   "geopoint": {
