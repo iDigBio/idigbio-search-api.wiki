@@ -1,5 +1,5 @@
 field name | type
--------------|--|---
+:-------------:|:--:
 barcodevalue | [String](Query-Format#searching-for-a-value-within-a-field)
 basisofrecord | [String](Query-Format#searching-for-a-value-within-a-field)
 catalognumber | [String](Query-Format#searching-for-a-value-within-a-field)
