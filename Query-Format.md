@@ -2,14 +2,18 @@
 {"family": "asteraceae"}
 ```
 
-`{"hasImage": true}`
+```json
+{"hasImage": true}
+```
 
-`  {
+```json
+{
     "data": {
       "type": "fulltext",
       "value": "aster"
     }
-  }`
+}
+```
 
 `  {
     "scientificname": {
