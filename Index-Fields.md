@@ -1,6 +1,6 @@
-field name | | 
+field name | type
 -------------|--|---
-barcodevalue | | 
+barcodevalue | | [String](Query-Format#searching-for-a-value-within-a-field)
 basisofrecord | | 
 catalognumber | | 
 class | | 
