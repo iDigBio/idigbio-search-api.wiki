@@ -2,6 +2,19 @@
 
 The iDigBio query format is intended to be an easy to write query format for our APIs. Its basic structure consists of a JSON dictionary, with one or more top-level keys that reference fields in our indexes (See: [Index Fields](https://github.com/godfoder/idb-search-api/wiki/Index-Fields))
 
+A basic multi-field query looks like this:
+```json
+{
+  "scientificname": {
+    "type": "exists"
+  },
+  {
+    "family": "asteraceae"
+  }
+}
+
+```
+
 ## All Fields
 
 ### Searching for a field being present in the record
