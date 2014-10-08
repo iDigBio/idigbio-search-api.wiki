@@ -21,8 +21,8 @@ GET, POST /v2/search/
 ```
 Parameter | Description
 :-------------:|:--:
-q | search query, [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
+q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
 
@@ -37,9 +37,9 @@ GET, POST /v2/media/
 
 Parameter | Description
 :-------------:|:--:
-q | search query, [Media Query Fields](Index-Fields#media-query-fields)
-rq | search query, [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, [Media Query Fields](Index-Fields#media-query-fields)
+q | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, pick from [Media Query Fields](Index-Fields#media-query-fields)
 limit | max results
 offset | skip results
 
@@ -55,8 +55,8 @@ GET, POST /v2/mapping/point
 
 Parameter | Description
 :-------------:|:--:
-q | search query, [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
+q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
 
@@ -69,8 +69,8 @@ GET, POST /v2/mapping/point/:z/:x/:y
 ```
 Parameter | Description
 :-------------:|:--:
-q | search query, [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
+q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | Field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
 
@@ -84,7 +84,7 @@ GET, POST /v2/mapping/geohash
 
 Parameter | Description
 :-------------:|:--:
-q | search query, [Record Query Fields](Index-Fields#record-query-fields)
+q | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates.
