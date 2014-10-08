@@ -50,6 +50,10 @@ Returns idigbio record format (legacy api), plus additional top level keys with 
 
 ```
 GET, POST /v2/mapping/geohash
+```
+
+Parameter | Description
+:-------------:|:--:
 q | search query, [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
