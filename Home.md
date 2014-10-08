@@ -17,10 +17,13 @@ Returns idigbio record format (legacy api), equivalent to the current legacy api
 ```
 GET /v2/search/?q=idigbio search shim&sort=field to sort on&limit=max results&offset=skip results
 POST /v2/search/
-	q = idigbio search shim
- 	sort = field to sort on
- 	limit = max results
- 	offset = skip results
+```
+Parameter | Description
+:-------------:|:--:
+q | idigbio search shim
+sort | field to sort on
+limit | max results
+offset | skip results
 ```
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
