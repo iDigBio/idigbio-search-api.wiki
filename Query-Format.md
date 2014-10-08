@@ -1,4 +1,4 @@
-`{"family": "asteraceae"}`
+```json{"family": "asteraceae"}```
 
 `{"hasImage": true}`
 
