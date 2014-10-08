@@ -1,3 +1,5 @@
+# Record Query Fields
+
 field name | type
 :-------------:|:--:
 barcodevalue | [String](Query-Format#all-fields)
