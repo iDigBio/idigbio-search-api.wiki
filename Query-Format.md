@@ -5,12 +5,12 @@ The iDigBio query format is intended to be an easy to write query format for our
 A basic multi-field query looks like this:
 ```json
 {
-  "scientificname": {
-    "type": "exists"
-  },
-  {
-    "family": "asteraceae"
-  }
+    "scientificname": {
+        "type": "exists"
+    },
+    {
+        "family": "asteraceae"
+    }
 }
 
 ```
