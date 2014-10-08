@@ -46,7 +46,8 @@ offset | skip results
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
 
 # Mapping
-## Bulk requesting
+
+## Bulk geohash
 
 ```
 GET, POST /v2/mapping/geohash
@@ -57,12 +58,19 @@ Parameter | Description
 q | search query, [Record Query Fields](Index-Fields#record-query-fields)
 gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
-
-### if type is point
-Returns GeoJSON featurecollection record points, with the record as the properties
-
-### if type is geohash
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates.
+
+## Tiled Geohash
+
+```
+GET, POST /v2/mapping/geohash/:z/:x/:y
+```
+Parameter | Description
+:-------------:|:--:
+q | search query, [Record Query Fields](Index-Fields#record-query-fields)
+gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
+
+Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates. Bounding boxes return are limited to the specific web-mapping tile that is called.
 
 ## GeoJSON tile view.
 Returns tile bounded subsets for mapping.
