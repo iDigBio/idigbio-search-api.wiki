@@ -28,6 +28,8 @@
 }
 ```
 
+## Numeric Fields
+
 ### Searching for multiple values within a field
 ```json
 {
