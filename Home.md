@@ -15,8 +15,7 @@ Returns idigbio record format (legacy api), equivalent to the current legacy api
 ## Basic searching
 
 ```
-GET /v2/search/?q=idigbio search shim&sort=field to sort on&limit=max results&offset=skip results
-POST /v2/search/
+GET, POST /v2/search/
 ```
 Parameter | Description
 :-------------:|:--:
