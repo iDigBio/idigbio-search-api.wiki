@@ -97,6 +97,6 @@ GET, POST /v2/mapping/geohash/:z/:x/:y
 ```
 Parameter | Description
 :-------------:|:--:
-q | search query, [Record Query Fields](Index-Fields#record-query-fields)
+q | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property. Bounding boxes return are limited to the specific web-mapping tile that is called.
