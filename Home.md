@@ -1,3 +1,8 @@
+# iDigBio Search API
+Below is the proposed functionality for an eventual iDigBio search API. It uses technology and patterns common in other parts of iDigBio to build a wrapper around the full elasticsearch API, exposing a minimal subset. The code in this repository implements all of the documented functionality, although it may not be bug free or optimal.
+
+There are several things not covered here, such as this API's relation to the v1 Access API, and this API does not yet include all of the functionality necessary to completely replace the raw elastic search API for all portal and research use cases. In particular, it current provides no mechanisms for aggregations of any kind.
+
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
 
@@ -82,9 +87,8 @@ GET, POST /v2/mapping/geohash
 Parameter | Description
 :-------------:|:--:
 q | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
-Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates.
+Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property.
 
 ## Tiled Geohash
 
@@ -94,6 +98,5 @@ GET, POST /v2/mapping/geohash/:z/:x/:y
 Parameter | Description
 :-------------:|:--:
 q | search query, [Record Query Fields](Index-Fields#record-query-fields)
-gh_facet | top level index term ([Record Query Fields](Index-Fields#record-query-fields)) to include in properties
 
-Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property, and one or more top level index terms as sub-aggregates. Bounding boxes return are limited to the specific web-mapping tile that is called.
+Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property. Bounding boxes return are limited to the specific web-mapping tile that is called.
