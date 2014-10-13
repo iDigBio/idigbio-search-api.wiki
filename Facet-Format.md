@@ -1,6 +1,8 @@
 # Goals:
 
-Efficient multilevel faceting, supporting many facet types.
+* Efficient multilevel faceting
+* Supporting many facet types.
+* Eliminate redundant syntax
 
 # Problems
 
