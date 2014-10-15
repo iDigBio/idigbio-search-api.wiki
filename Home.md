@@ -23,7 +23,7 @@ GET, POST /v2/search/
 ```
 Parameter | Description
 :-------------:|:--:
-q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
@@ -39,7 +39,7 @@ GET, POST /v2/media/
 
 Parameter | Description
 :-------------:|:--:
-q | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Media Query Fields](Index-Fields#media-query-fields)
 limit | max results
@@ -57,7 +57,7 @@ GET, POST /v2/mapping/point
 
 Parameter | Description
 :-------------:|:--:
-q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
@@ -71,7 +71,7 @@ GET, POST /v2/mapping/point/:z/:x/:y
 ```
 Parameter | Description
 :-------------:|:--:
-q | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | Field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
@@ -86,7 +86,7 @@ GET, POST /v2/mapping/geohash
 
 Parameter | Description
 :-------------:|:--:
-q | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property.
 
@@ -97,6 +97,6 @@ GET, POST /v2/mapping/geohash/:z/:x/:y
 ```
 Parameter | Description
 :-------------:|:--:
-q | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property. Bounding boxes return are limited to the specific web-mapping tile that is called.
