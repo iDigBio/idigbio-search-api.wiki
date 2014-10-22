@@ -100,3 +100,14 @@ Parameter | Description
 rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property. Bounding boxes return are limited to the specific web-mapping tile that is called.
+
+## Tiled PNG
+
+```
+GET, POST /v2/mapping/tile/:z/:x/:y.png
+```
+Parameter | Description
+:-------------:|:--:
+rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns PNG map tiles
