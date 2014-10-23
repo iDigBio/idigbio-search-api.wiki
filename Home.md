@@ -5,6 +5,7 @@ There are several things not covered here, such as this API's relation to the v1
 
 * [Attribution Block](#attribution-block)
 * [View](#view)
+* * [Basic Access](#basic-access)
 * [Search](#search)
 * [Media](#media)
 * [Mapping](#mapping)
