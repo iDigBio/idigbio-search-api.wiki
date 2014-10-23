@@ -13,7 +13,7 @@ There are several things not covered here, such as this API's relation to the v1
 * [Mapping](#mapping)
  * [Bulk Points](#bulk-points)
  * [Tiled Points](#tiled-points)
- * [Bulk Geohash)(#bulk-geohash)
+ * [Bulk Geohash](#bulk-geohash)
  * [Tiled Geohash](#tiled-geohash)
  * [Tiled PNG](#tiled-png)
 
