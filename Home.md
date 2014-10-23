@@ -7,7 +7,7 @@ There are several things not covered here, such as this API's relation to the v1
 * [View](#view)
 * [Search](#search)
 * [Media](#media)
-* [Mapping](#mapping(
+* [Mapping](#mapping)
 
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
