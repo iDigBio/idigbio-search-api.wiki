@@ -3,6 +3,12 @@ Below is the proposed functionality for an eventual iDigBio search API. It uses 
 
 There are several things not covered here, such as this API's relation to the v1 Access API, and this API does not yet include all of the functionality necessary to completely replace the raw elastic search API for all portal and research use cases. In particular, it current provides no mechanisms for aggregations of any kind.
 
+* [Attribution Block](#attribution-block)
+* [View](#view)
+* [Search](#search)
+* [Media](#media)
+* [Mapping](#mapping(
+
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
 
