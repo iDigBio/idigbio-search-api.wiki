@@ -7,8 +7,15 @@ There are several things not covered here, such as this API's relation to the v1
 * [View](#view)
  * [Basic Access](#basic-access)
 * [Search](#search)
+ * [Basic Search](#basic-searching)
 * [Media](#media)
+ * [Searching for Media Record objects](#searching-for-mediarecord-objects)
 * [Mapping](#mapping)
+ * [Bulk Points](#bulk-points)
+ * [Tiled Points](#tiled-points)
+ * [Bulk Geohash)(#bulk-geohash)
+ * [Tiled Geohash](#tiled-geohash)
+ * [Tiled PNG](#tiled-png)
 
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
