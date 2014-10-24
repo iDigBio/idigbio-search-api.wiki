@@ -16,6 +16,7 @@ There are several things not covered here, such as this API's relation to the v1
  * [Bulk Geohash](#bulk-geohash)
  * [Tiled Geohash](#tiled-geohash)
  * [Tiled PNG](#tiled-png)
+ * [Map Points](#map-points)
 
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
@@ -125,3 +126,20 @@ Parameter | Description
 rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns PNG map tiles
+
+## Map Points
+
+```
+GET, POST /v2/mappoints/
+```
+Parameter | Description
+:-------------:|:--:
+lat | Latitude of the map click
+lon | Longitude of the map click
+zoom | current zoom level of the map
+rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | Field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
+limit | max results
+offset | skip results
+
+Returns points "near" a click location on a map. Primarily useful for retrieving data for a map popup on click event. Returns a data format identical to basic searching.
