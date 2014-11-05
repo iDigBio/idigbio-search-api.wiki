@@ -80,65 +80,31 @@ Returns the map definition and attribution information. Also returns the map sho
 
 **For everything below this, the parameter :s is the map short code.**
 
-## Tiled Points
+## Tiled GeoJSON
 
 ```
-GET, POST /v2/mapping/point/:z/:x/:y
+GET, POST /v2/mapping/:s/:z/:x/:y.json
 ```
-Parameter | Description
-:-------------:|:--:
-rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-sort | Field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
-limit | max results
-offset | skip results
-
-Returns GeoJSON feature collection record points, with the record as the properties. Points return are limited to the specific web-mapping tile that is called.
-
-## Bulk Geohash
-
-```
-GET, POST /v2/mapping/geohash
-```
-
-Parameter | Description
-:-------------:|:--:
-rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-
-Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property.
-
-## Tiled Geohash
-
-```
-GET, POST /v2/mapping/geohash/:z/:x/:y
-```
-Parameter | Description
-:-------------:|:--:
-rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-
-Returns GeoJSON feature collection of geohash bounding boxes with the point density count as a property. Bounding boxes return are limited to the specific web-mapping tile that is called.
+Returns a GeoJSON representation of the map point or geohash data.
 
 ## Tiled PNG
 
 ```
-GET, POST /v2/mapping/tile/:z/:x/:y.png
+GET, POST /v2/mapping/:s/:z/:x/:y.png
 ```
-Parameter | Description
-:-------------:|:--:
-rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
-Returns PNG map tiles
+Returns a PNG representation of the map point or geohash data.
 
 ## Map Points
 
 ```
-GET, POST /v2/mappoints/
+GET, POST /v2/mapping/:s/points
 ```
 Parameter | Description
 :-------------:|:--:
 lat | Latitude of the map click
 lon | Longitude of the map click
 zoom | current zoom level of the map
-rq | Search query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | Field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
 limit | max results
 offset | skip results
