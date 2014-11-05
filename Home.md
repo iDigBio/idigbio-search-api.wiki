@@ -64,20 +64,19 @@ Returns idigbio record format (legacy api), plus additional top level keys with 
 
 # Mapping
 
-## Bulk Points
+## Create Map
 
 ```
-GET, POST /v2/mapping/point
+GET, POST /v2/mapping/
 ```
 
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
-limit | max results
-offset | skip results
+style | Needs Description
+type | Geohash or Point
 
-Returns GeoJSON feature collection record points, with the record as the properties.
+Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
 ## Tiled Points
 
