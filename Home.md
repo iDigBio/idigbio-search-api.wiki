@@ -12,6 +12,7 @@ There are several things not covered here, such as this API's relation to the v1
  * [Searching for Media Record objects](#searching-for-mediarecord-objects)
 * [Mapping](#mapping)
  * [Create Map](#create-map)
+ * [Retrieve Map Definition](#retrieve-map-definition)
  * [Tiled Geohash](#tiled-geojson)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
@@ -77,6 +78,14 @@ type | Geohash or Point
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
 **For everything below this, the parameter :s is the map short code.**
+
+## Retrieve Map Definition
+
+```
+GET, POST /v2/mapping/:s
+```
+
+Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
 ## Tiled GeoJSON
 
