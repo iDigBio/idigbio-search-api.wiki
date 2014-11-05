@@ -78,7 +78,7 @@ type | Geohash or Point
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
-* For everything below this, the parameter :s is the map short code.
+**For everything below this, the parameter :s is the map short code.**
 
 ## Tiled Points
 
