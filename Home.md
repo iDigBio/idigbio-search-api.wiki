@@ -12,9 +12,7 @@ There are several things not covered here, such as this API's relation to the v1
  * [Searching for Media Record objects](#searching-for-mediarecord-objects)
 * [Mapping](#mapping)
  * [Create Map](#create-map)
- * [Tiled Points](#tiled-points)
- * [Bulk Geohash](#bulk-geohash)
- * [Tiled Geohash](#tiled-geohash)
+ * [Tiled Geohash](#tiled-geojson)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
 
