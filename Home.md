@@ -11,7 +11,7 @@ There are several things not covered here, such as this API's relation to the v1
 * [Media](#media)
  * [Searching for Media Record objects](#searching-for-mediarecord-objects)
 * [Mapping](#mapping)
- * [Bulk Points](#bulk-points)
+ * [Create Map](#create-map)
  * [Tiled Points](#tiled-points)
  * [Bulk Geohash](#bulk-geohash)
  * [Tiled Geohash](#tiled-geohash)
