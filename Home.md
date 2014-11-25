@@ -16,8 +16,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Tiled Geohash](#tiled-geojson)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
-* Metadata (#metadata)
- * Fields (#fields)
+* [Metadata] (#metadata)
+ * [Fields] (#fields)
 
 # Attribution block
 Each request will also return a top level attribution block containing recordset information for recordsets covered by the request, potentially including counts.
@@ -119,3 +119,14 @@ limit | max results
 offset | skip results
 
 Returns points "near" a click location on a map. Primarily useful for retrieving data for a map popup on click event. Returns a data format identical to basic searching.
+
+# Metadata
+
+## Fields
+
+```
+GET, POST /v2/meta/fields/:type
+```
+
+Returns a dictionary of fields and subfields, their types, and fully qualified field names.
+
