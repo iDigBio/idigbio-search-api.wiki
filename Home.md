@@ -59,6 +59,7 @@ Parameter | Description
 mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Media Query Fields](Index-Fields#media-query-fields)
+fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
 limit | max results
 offset | skip results
 
