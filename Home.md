@@ -41,6 +41,7 @@ Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
+fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
 limit | max results
 offset | skip results
 
