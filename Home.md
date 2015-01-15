@@ -17,7 +17,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
 * [Summary] (#summary)
- * [Top-N] (#top-n)
+ * [Top-N Records] (#top-n-records)
+ * [Top-N Media Records] (#top-n-mediarecords)
 * [Metadata] (#metadata)
  * [Fields] (#fields)
 
@@ -158,6 +159,8 @@ rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query F
 fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
 count | The number of top value to return
 
+As in [Top-N-Records] (#top-n-records), but supporting media queries, and fields from the mediarecord type.
+
 # Metadata
 
 ## Fields
@@ -167,4 +170,3 @@ GET, POST /v2/meta/fields/:type
 ```
 
 Returns a dictionary of fields and subfields, their types, and fully qualified field names.
-
