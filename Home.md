@@ -126,7 +126,37 @@ Returns points "near" a click location on a map. Primarily useful for retrieving
 
 # Summary
 
-## Top-N
+## Top-N Records
+
+```
+GET, POST /v2/summary/top/basic/
+```
+Parameter | Description
+:-------------:|:--:
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
+count | The number of top value to return
+
+Returns a custom JSON format containing the top-N (where n is specified with count) values for a given field. When multiple fields are supplied, the values will be nested inside each-other. This allows you to build field heirarchies. For example:
+
+```
+/v2/summary/top/basic/?fields=["kingdom","phylum"]&count=10
+```
+
+Will return the top 10 kingdoms for all records, and the top 10 phylums for each kingdom.
+
+## Top-N Mediarecords
+
+```
+GET, POST /v2/summary/top/media/
+```
+
+Parameter | Description
+:-------------:|:--:
+mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
+count | The number of top value to return
 
 # Metadata
 
