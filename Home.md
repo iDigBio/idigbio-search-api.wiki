@@ -16,6 +16,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Tiled Geohash](#tiled-geojson)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
+* [Summary] (#summary)
+ * [Top-N] (#top-n)
 * [Metadata] (#metadata)
  * [Fields] (#fields)
 
@@ -121,6 +123,10 @@ limit | max results
 offset | skip results
 
 Returns points "near" a click location on a map. Primarily useful for retrieving data for a map popup on click event. Returns a data format identical to basic searching.
+
+# Summary
+
+## Top-N
 
 # Metadata
 
