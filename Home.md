@@ -19,6 +19,8 @@ There are several things not covered here, such as this API's relation to the v1
 * [Summary] (#summary)
  * [Top-N Records] (#top-n-records)
  * [Top-N Media Records] (#top-n-mediarecords)
+ * [Record Count] (#record-count)
+ * [Media Record Count] (#mediarecord-count)
 * [Metadata] (#metadata)
  * [Fields] (#fields)
 
@@ -160,6 +162,30 @@ fields | a list of fields to return, specified using the fieldName parameter fro
 count | The number of top value to return
 
 As in [Top-N-Records] (#top-n-records), but supporting media queries, and fields from the mediarecord type.
+
+## Record Count
+
+```
+GET, POST /v2/summary/count/basic/
+```
+Parameter | Description
+:-------------:|:--:
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the number of records that match a search.
+
+## Top-N Mediarecords
+
+```
+GET, POST /v2/summary/top/media/
+```
+
+Parameter | Description
+:-------------:|:--:
+mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the number of media records that match a search.
 
 # Metadata
 
