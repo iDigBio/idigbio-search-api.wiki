@@ -84,7 +84,7 @@ Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 style | Needs Description
-type | Geohash or Point
+type | 'geohash' or 'points'
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
