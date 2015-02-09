@@ -176,10 +176,10 @@ rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query F
 
 Returns the number of records that match a search.
 
-## Top-N Mediarecords
+## Media Count
 
 ```
-GET, POST /v2/summary/top/media/
+GET, POST /v2/summary/count/media/
 ```
 
 Parameter | Description
