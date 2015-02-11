@@ -21,6 +21,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Top-N Media Records] (#top-n-mediarecords)
  * [Record Count] (#record-count)
  * [Media Record Count] (#mediarecord-count)
+ * [Date Histogram] (#date-histogram)
+ * [Stats] (#stats)
 * [Metadata] (#metadata)
  * [Fields] (#fields)
 
@@ -93,7 +95,7 @@ Returns the map definition and attribution information. Also returns the map sho
 ## Retrieve Map Definition
 
 ```
-GET, POST /v2/mapping/:s
+GET /v2/mapping/:s
 ```
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
@@ -188,6 +190,42 @@ mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fi
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns the number of media records that match a search.
+
+## Date Histogram
+
+```
+GET, POST /v2/summary/datehist
+```
+Parameter | Description
+:-------------:|:--:
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields] (#fields) with type records
+count | The number of top value to return
+dateField | the index date field to compute the histogram on (datecollected by default)
+minDate | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+maxDate | the maximum date to display, same formats as minDate
+dateInterval | The interval of the histogram, supports year, month, week, day (year by default)
+
+Display data bucketed by date fields, useful for building charts or histograms. Supports the same parameters as the [Top-N Records] (#top-n-records) endpoint for nesting data inside the histogram buckets.
+
+```
+GET, POST /v2/summary/stats/:t
+```
+Parameter | Description
+:-------------:|:--:
+t | Stat type, one of: api, digest, search
+recordset | Limit the display to a single recordset (by uuid).
+minDate | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+maxDate | the maximum date to display, same formats as minDate
+dateInterval | The interval of the histogram, supports year, month, week, day (year by default)
+
+Display stats data bucketed by date fields, useful for building charts or histograms. Stats returned depend on type:
+* API: Returns the Count of Records and Mediarecords per Recordset from our API stats for the date range
+* Digest: Returns the Count of Records and Mediarecords per Recordset from our Digest stats for the date range
+* Search: Returns the usage stats for our system for the date range
+** Search: Count of records per recordset matching search queries
+** Seen: Count of records per recordset displayed to users (or returned with data from the API)
+** Download: Count of records per recordset download via the download system 
 
 # Metadata
 
