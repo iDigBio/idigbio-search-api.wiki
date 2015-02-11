@@ -225,9 +225,9 @@ Display stats data bucketed by date fields, useful for building charts or histog
 * API: Returns the Count of Records and Mediarecords per Recordset from our API stats for the date range
 * Digest: Returns the Count of Records and Mediarecords per Recordset from our Digest stats for the date range
 * Search: Returns the usage stats for our system for the date range
-* * Search: Count of records per recordset matching search queries
-* * Seen: Count of records per recordset displayed to users (or returned with data from the API)
-* * Download: Count of records per recordset download via the download system 
+    * Search: Count of records per recordset matching search queries
+    * Seen: Count of records per recordset displayed to users (or returned with data from the API)
+    * Download: Count of records per recordset download via the download system 
 
 # Metadata
 
