@@ -141,7 +141,7 @@ GET, POST /v2/summary/top/basic/
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
+top_fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
 count | The number of top value to return
 
 Returns a custom JSON format containing the top-N (where n is specified with count) values for a given field. When multiple fields are supplied, the values will be nested inside each-other. This allows you to build field heirarchies. For example:
@@ -162,7 +162,7 @@ Parameter | Description
 :-------------:|:--:
 mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
+top_fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
 count | The number of top value to return
 
 As in [Top-N-Records] (#top-n-records), but supporting media queries, and fields from the mediarecord type.
@@ -199,7 +199,7 @@ GET, POST /v2/summary/datehist
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields] (#fields) with type records
+top_fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields] (#fields) with type records
 count | The number of top value to return
 dateField | the index date field to compute the histogram on (datecollected by default)
 minDate | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
