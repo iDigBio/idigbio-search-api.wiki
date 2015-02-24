@@ -33,7 +33,7 @@ Each request will also return a top level attribution block containing recordset
 ## Basic Access
 
 ```
-GET /v2/view/:type/:uuid
+GET /v2/view/{type}/{uuid}
 ```
 
 Returns idigbio record format (legacy api), equivalent to the current legacy api.
@@ -95,7 +95,7 @@ Returns the map definition and attribution information. Also returns the map sho
 ## Retrieve Map Definition
 
 ```
-GET /v2/mapping/:s
+GET /v2/mapping/{s}
 ```
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
@@ -103,14 +103,14 @@ Returns the map definition and attribution information. Also returns the map sho
 ## Tiled GeoJSON
 
 ```
-GET, POST /v2/mapping/:s/:z/:x/:y.json
+GET, POST /v2/mapping/{s}/{z}/{x}/{y.json}
 ```
 Returns a GeoJSON representation of the map point or geohash data.
 
 ## Tiled PNG
 
 ```
-GET, POST /v2/mapping/:s/:z/:x/:y.png
+GET, POST /v2/mapping/{s}/{z}/{x}/{y.png}
 ```
 
 Returns a PNG representation of the map point or geohash data.
@@ -118,7 +118,7 @@ Returns a PNG representation of the map point or geohash data.
 ## Map Points
 
 ```
-GET, POST /v2/mapping/:s/points
+GET, POST /v2/mapping/{s}/points
 ```
 Parameter | Description
 :-------------:|:--:
@@ -211,7 +211,7 @@ Display data bucketed by date fields, useful for building charts or histograms. 
 ## Stats
 
 ```
-GET, POST /v2/summary/stats/:t
+GET, POST /v2/summary/stats/{t}
 ```
 Parameter | Description
 :-------------:|:--:
@@ -234,7 +234,7 @@ Display stats data bucketed by date fields, useful for building charts or histog
 ## Fields
 
 ```
-GET, POST /v2/meta/fields/:type
+GET, POST /v2/meta/fields/{type}
 ```
 
 Returns a dictionary of fields and subfields, their types, and fully qualified field names.
