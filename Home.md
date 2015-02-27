@@ -42,8 +42,13 @@ Returns idigbio record format (legacy api), equivalent to the current legacy api
 ## Basic searching
 
 ```
+GET, POST /v2/search/records/
+```
+Deprecated endpoint:
+```
 GET, POST /v2/search/
 ```
+
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
@@ -58,6 +63,10 @@ Returns idigbio record format (legacy api), plus additional top level keys with 
 # Media
 ## Searching for mediarecord objects
 
+```
+GET, POST /v2/search/media/
+```
+Deprecated endpoint:
 ```
 GET, POST /v2/media/
 ```
@@ -136,8 +145,13 @@ Returns points "near" a click location on a map. Primarily useful for retrieving
 ## Top-N Records
 
 ```
+GET, POST /v2/summary/top/records/
+```
+Deprecated endpoint:
+```
 GET, POST /v2/summary/top/basic/
 ```
+
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
@@ -170,8 +184,13 @@ As in [Top-N-Records] (#top-n-records), but supporting media queries, and fields
 ## Record Count
 
 ```
+GET, POST /v2/summary/count/records/
+```
+Deprecated endpoint:
+```
 GET, POST /v2/summary/count/basic/
 ```
+
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
