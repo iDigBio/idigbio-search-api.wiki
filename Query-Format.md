@@ -81,9 +81,11 @@ More details on the query types supported below. Note, the query types under all
 ### Searching within a range on a date field
 ```json
 {
-  "type": "range",
-  "gte": "1800-01-01",
-  "lte": "1900-01-01"
+  "datecollected": {
+    "type": "range",
+    "gte": "1800-01-01",
+    "lte": "1900-01-01"
+  }
 }
 ```
 
