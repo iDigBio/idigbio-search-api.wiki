@@ -27,6 +27,15 @@ More details on the query types supported below. Note, the query types under all
 }
 ```
 
+### Searching for a field being absent in the record
+```json
+{
+  "scientificname": {
+    "type": "missing"
+  }
+}
+```
+
 ### Full text searching
 ```json
 {
