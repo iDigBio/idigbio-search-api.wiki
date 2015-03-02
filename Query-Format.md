@@ -54,6 +54,15 @@ More details on the query types supported below. Note, the query types under all
 }
 ```
 
+### Searching for a value by prefix
+```json
+{
+  "family": {
+    "type": "prefix",
+    "value": "aster"
+  }
+}
+```
 ## Boolean Fields
 
 ### Searching for a boolean value
