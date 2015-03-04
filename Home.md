@@ -116,6 +116,13 @@ GET, POST /v2/mapping/{s}/{z}/{x}/{y.json}
 ```
 Returns a GeoJSON representation of the map point or geohash data.
 
+## Tiled utf8grid
+
+```
+GET, POST /v2/mapping/{s}/{z}/{x}/{y.grid.json}
+```
+Returns a utf8grid representation of the map point or geohash data.
+
 ## Tiled PNG
 
 ```
