@@ -14,6 +14,7 @@ There are several things not covered here, such as this API's relation to the v1
  * [Create Map](#create-map)
  * [Retrieve Map Definition](#retrieve-map-definition)
  * [Tiled Geohash](#tiled-geojson)
+ * [Tiled Geohash](#tiled-utf8grid)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
 * [Summary] (#summary)
