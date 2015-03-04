@@ -14,7 +14,7 @@ There are several things not covered here, such as this API's relation to the v1
  * [Create Map](#create-map)
  * [Retrieve Map Definition](#retrieve-map-definition)
  * [Tiled Geohash](#tiled-geojson)
- * [Tiled Geohash](#tiled-utf8grid)
+ * [Tiled UTF-8 Grid](#tiled-utf8grid)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
 * [Summary] (#summary)
@@ -117,7 +117,7 @@ GET, POST /v2/mapping/{s}/{z}/{x}/{y.json}
 ```
 Returns a GeoJSON representation of the map point or geohash data.
 
-## Tiled utf8grid
+## Tiled UTF-8 grid
 
 ```
 GET, POST /v2/mapping/{s}/{z}/{x}/{y.grid.json}
