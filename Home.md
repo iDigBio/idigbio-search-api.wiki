@@ -172,7 +172,7 @@ count | The number of top value to return
 Returns a custom JSON format containing the top-N (where n is specified with count) values for a given field. When multiple fields are supplied, the values will be nested inside each-other. This allows you to build field heirarchies. For example:
 
 ```
-/v2/summary/top/basic/?fields=["kingdom","phylum"]&count=10
+/v2/summary/top/records/?top_fields=["kingdom","phylum"]&count=10
 ```
 
 Will return the top 10 kingdoms for all records, and the top 10 phylums for each kingdom.
