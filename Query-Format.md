@@ -125,3 +125,15 @@ More details on the query types supported below. Note, the query types under all
   }
 }
 ```
+
+### Searching within a radius around a geopoint
+```json
+{
+  "geopoint": {
+    "type": "geo_distance",
+    "distance": "100km",
+    "lat": -41.1119,
+    "lon": 145.323
+  }
+}
+```
