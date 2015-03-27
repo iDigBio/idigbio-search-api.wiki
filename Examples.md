@@ -1393,8 +1393,8 @@
   "shortCode": "rqD0oP1y"
 }
 ```
-(was example 5.png)
-![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+Example:
+[[5.png]]
 
 ### Create a point map for a scientific name
     GET {0}/v2/mapping/?rq={rq}&type={type}
@@ -1431,5 +1431,5 @@
   "shortCode": "nyNLpkNA"
 }
 ```
-(was example 6.png)
+Example:
 [[6.png]]
