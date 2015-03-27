@@ -1394,6 +1394,7 @@
 }
 ```
 Example:
+
 [[5.png]]
 
 ### Create a point map for a scientific name
@@ -1432,4 +1433,5 @@ Example:
 }
 ```
 Example:
+
 [[6.png]]
