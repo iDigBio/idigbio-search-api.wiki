@@ -1311,3 +1311,125 @@
   ]
 }
 ```
+### Search for Media Records by record property
+    GET {0}/v2/media/?rq={rq}&limit={limit}
+```JSON
+{
+  "limit": 5, 
+  "rq": {
+    "scientificname": "puma concolor", 
+    "hasImage": true
+  }
+}
+```
+    GET http://beta-search.idigbio.org/v2/media/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5
+```JSON
+{
+  "lastModified": "2014-08-11T00:00:00.000Z", 
+  "itemCount": 1, 
+  "attribution": "Removed for Brevity", 
+  "items": [
+    {
+      "etag": "fbf8aa861974205fa456148b3a50e2e1b6de8c9f", 
+      "data": {
+        "dcterms:type": "image", 
+        "dcterms:format": "image/jpeg", 
+        "dcterms:references": "http://arctos.database.museum/media/10323136", 
+        "coreid": "urn:occurrence:arctos:dmns:mamm:2390:1567886", 
+        "dcterms:identifier": "http://arctos.database.museum/exit.cfm?target=http://arctos.database.museum/mediauploads/demboski/dmns2390.jpeg", 
+        "dcterms:created": "1930"
+      }, 
+      "uuid": "fd8b6d08-8ed7-4423-bb8d-f8e61f0848e7", 
+      "version": 0, 
+      "indexTerms": {
+        "hasSpecimen": true, 
+        "uuid": "fd8b6d08-8ed7-4423-bb8d-f8e61f0848e7", 
+        "dqs": 0, 
+        "recordset": "0e2f3962-e905-48f2-a1c6-19d16e2bd5ba", 
+        "records": [
+          "3ba3aeba-3f20-4172-9a04-88cd4429766e"
+        ], 
+        "etag": "fbf8aa861974205fa456148b3a50e2e1b6de8c9f", 
+        "flags": [], 
+        "version": 0, 
+        "datemodified": "2014-08-11"
+      }
+    }
+  ]
+}
+```
+### Create a heat map for a scientific name
+    GET {0}/v2/mapping/?rq={rq}&type={type}
+```JSON
+{
+  "type": "geohash", 
+  "rq": {
+    "genus": "acer"
+  }
+}
+```
+    GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=geohash
+```JSON
+{
+  "tiles": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/{z}/{x}/{y}.png", 
+  "attribution": "Removed for Brevity", 
+  "lastModified": "2015-03-09T00:00:00.000Z", 
+  "geojson": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/{z}/{x}/{y}.json", 
+  "utf8grid": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/{z}/{x}/{y}.grid.json", 
+  "points": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/points", 
+  "mapDefinition": {
+    "threshold": 5000, 
+    "style": {
+      "scale": "YlOrRd", 
+      "pointScale": "Paired", 
+      "styleOn": "scientificname"
+    }, 
+    "type": "geohash", 
+    "rq": {
+      "genus": "acer"
+    }
+  }, 
+  "itemCount": 6016, 
+  "shortCode": "rqD0oP1y"
+}
+```
+(was example 5.png)
+![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
+
+### Create a point map for a scientific name
+    GET {0}/v2/mapping/?rq={rq}&type={type}
+```JSON
+{
+  "type": "points", 
+  "rq": {
+    "genus": "acer"
+  }
+}
+```
+    GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=points
+```JSON
+{
+  "tiles": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/{z}/{x}/{y}.png", 
+  "attribution": "Removed for Brevity", 
+  "lastModified": "2015-03-09T00:00:00.000Z", 
+  "geojson": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/{z}/{x}/{y}.json", 
+  "utf8grid": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/{z}/{x}/{y}.grid.json", 
+  "points": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/points", 
+  "mapDefinition": {
+    "threshold": 5000, 
+    "style": {
+      "scale": "YlOrRd", 
+      "pointScale": "Paired", 
+      "styleOn": "scientificname"
+    }, 
+    "type": "points", 
+    "rq": {
+      "genus": "acer"
+    }
+  }, 
+  "itemCount": 6016, 
+  "shortCode": "nyNLpkNA"
+}
+```
+(was example 6.png)
+![](images/6.png)
