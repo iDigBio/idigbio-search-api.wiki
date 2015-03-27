@@ -1566,3 +1566,1293 @@ Example:
   "rangeCount": 352
 }
 ```
+### Get the list of available fields for the record type
+    GET {0}/v2/meta/fields/{type}
+```JSON
+{
+  "type": "records"
+}
+```
+    GET http://beta-search.idigbio.org/v2/meta/fields/records
+```JSON
+{
+  "individualcount": {
+    "fieldName": "individualcount", 
+    "type": "float"
+  }, 
+  "barcodevalue": {
+    "fieldName": "barcodevalue", 
+    "type": "string"
+  }, 
+  "version": {
+    "fieldName": "version", 
+    "type": "integer"
+  }, 
+  "family": {
+    "fieldName": "family", 
+    "type": "string"
+  }, 
+  "recordset": {
+    "fieldName": "recordset", 
+    "type": "string"
+  }, 
+  "maxdepth": {
+    "fieldName": "maxdepth", 
+    "type": "float"
+  }, 
+  "stateprovince": {
+    "fieldName": "stateprovince", 
+    "type": "string"
+  }, 
+  "catalognumber": {
+    "fieldName": "catalognumber", 
+    "type": "string"
+  }, 
+  "municipality": {
+    "fieldName": "municipality", 
+    "type": "string"
+  }, 
+  "infraspecificepithet": {
+    "fieldName": "infraspecificepithet", 
+    "type": "string"
+  }, 
+  "county": {
+    "fieldName": "county", 
+    "type": "string"
+  }, 
+  "earliestperiodorlowestsystem": {
+    "fieldName": "earliestperiodorlowestsystem", 
+    "type": "string"
+  }, 
+  "maxelevation": {
+    "fieldName": "maxelevation", 
+    "type": "float"
+  }, 
+  "waterbody": {
+    "fieldName": "waterbody", 
+    "type": "string"
+  }, 
+  "earliestepochorlowestseries": {
+    "fieldName": "earliestepochorlowestseries", 
+    "type": "string"
+  }, 
+  "latestperiodorhighestsystem": {
+    "fieldName": "latestperiodorhighestsystem", 
+    "type": "string"
+  }, 
+  "collector": {
+    "fieldName": "collector", 
+    "type": "string"
+  }, 
+  "continent": {
+    "fieldName": "continent", 
+    "type": "string"
+  }, 
+  "size": {
+    "fieldName": "size", 
+    "type": "long"
+  }, 
+  "member": {
+    "fieldName": "member", 
+    "type": "string"
+  }, 
+  "group": {
+    "fieldName": "group", 
+    "type": "string"
+  }, 
+  "uuid": {
+    "fieldName": "uuid", 
+    "type": "string"
+  }, 
+  "countrycode": {
+    "fieldName": "countrycode", 
+    "type": "string"
+  }, 
+  "basisofrecord": {
+    "fieldName": "basisofrecord", 
+    "type": "string"
+  }, 
+  "specificepithet": {
+    "fieldName": "specificepithet", 
+    "type": "string"
+  }, 
+  "institutioncode": {
+    "fieldName": "institutioncode", 
+    "type": "string"
+  }, 
+  "institutionname": {
+    "fieldName": "institutionname", 
+    "type": "string"
+  }, 
+  "mediarecords": {
+    "fieldName": "mediarecords", 
+    "type": "string"
+  }, 
+  "datemodified": {
+    "fieldName": "datemodified", 
+    "type": "date"
+  }, 
+  "datecollected": {
+    "fieldName": "datecollected", 
+    "type": "date"
+  }, 
+  "etag": {
+    "fieldName": "etag", 
+    "type": "string"
+  }, 
+  "typestatus": {
+    "fieldName": "typestatus", 
+    "type": "string"
+  }, 
+  "geopoint": {
+    "fieldName": "geopoint", 
+    "type": "geo_point"
+  }, 
+  "mindepth": {
+    "fieldName": "mindepth", 
+    "type": "float"
+  }, 
+  "flags": {
+    "fieldName": "flags", 
+    "type": "string"
+  }, 
+  "recordnumber": {
+    "fieldName": "recordnumber", 
+    "type": "string"
+  }, 
+  "minelevation": {
+    "fieldName": "minelevation", 
+    "type": "float"
+  }, 
+  "hasImage": {
+    "fieldName": "hasImage", 
+    "type": "boolean"
+  }, 
+  "kingdom": {
+    "fieldName": "kingdom", 
+    "type": "string"
+  }, 
+  "lowestbiostratigraphiczone": {
+    "fieldName": "lowestbiostratigraphiczone", 
+    "type": "string"
+  }, 
+  "collectionname": {
+    "fieldName": "collectionname", 
+    "type": "string"
+  }, 
+  "highertaxon": {
+    "fieldName": "highertaxon", 
+    "type": "string"
+  }, 
+  "collectionid": {
+    "fieldName": "collectionid", 
+    "type": "string"
+  }, 
+  "earliesteraorlowesterathem": {
+    "fieldName": "earliesteraorlowesterathem", 
+    "type": "string"
+  }, 
+  "commonname": {
+    "fieldName": "commonname", 
+    "type": "string"
+  }, 
+  "formation": {
+    "fieldName": "formation", 
+    "type": "string"
+  }, 
+  "locality": {
+    "fieldName": "locality", 
+    "type": "string"
+  }, 
+  "verbatimlocality": {
+    "fieldName": "verbatimlocality", 
+    "type": "string"
+  }, 
+  "latesteraorhighesterathem": {
+    "fieldName": "latesteraorhighesterathem", 
+    "type": "string"
+  }, 
+  "data": {
+    "idigbio:version": {
+      "fieldName": "data.idigbio:version", 
+      "type": "long"
+    }, 
+    "idigbio:createdBy": {
+      "fieldName": "data.idigbio:createdBy", 
+      "type": "string"
+    }, 
+    "idigbio:links": {
+      "mediarecord": {
+        "fieldName": "data.idigbio:links.mediarecord", 
+        "type": "string"
+      }, 
+      "owner": {
+        "fieldName": "data.idigbio:links.owner", 
+        "type": "string"
+      }, 
+      "recordset": {
+        "fieldName": "data.idigbio:links.recordset", 
+        "type": "string"
+      }, 
+      "publisher": {
+        "fieldName": "data.idigbio:links.publisher", 
+        "type": "string"
+      }
+    }, 
+    "idigbio:uuid": {
+      "fieldName": "data.idigbio:uuid", 
+      "type": "string"
+    }, 
+    "idigbio:data": {
+      "inhs:dead": {
+        "fieldName": "data.idigbio:data.inhs:dead", 
+        "type": "string"
+      }, 
+      "inhs:total_Males": {
+        "fieldName": "data.idigbio:data.inhs:total_Males", 
+        "type": "string"
+      }, 
+      "dwc:county": {
+        "fieldName": "data.idigbio:data.dwc:county", 
+        "type": "string"
+      }, 
+      "dwc:locality": {
+        "fieldName": "data.idigbio:data.dwc:locality", 
+        "type": "string"
+      }, 
+      "idigbio:tribe": {
+        "fieldName": "data.idigbio:data.idigbio:tribe", 
+        "type": "string"
+      }, 
+      "dwc:infraspecificEpithet": {
+        "fieldName": "data.idigbio:data.dwc:infraspecificEpithet", 
+        "type": "string"
+      }, 
+      "dwc:earliestEonOrLowestEonothem": {
+        "fieldName": "data.idigbio:data.dwc:earliestEonOrLowestEonothem", 
+        "type": "string"
+      }, 
+      "dwc:rightsHolder": {
+        "fieldName": "data.idigbio:data.dwc:rightsHolder", 
+        "type": "string"
+      }, 
+      "dwc:lifeStage": {
+        "fieldName": "data.idigbio:data.dwc:lifeStage", 
+        "type": "string"
+      }, 
+      "idigbio:associatedFamily": {
+        "fieldName": "data.idigbio:data.idigbio:associatedFamily", 
+        "type": "string"
+      }, 
+      "inhs:juv_females": {
+        "fieldName": "data.idigbio:data.inhs:juv_females", 
+        "type": "string"
+      }, 
+      "inhs:locationTrs": {
+        "fieldName": "data.idigbio:data.inhs:locationTrs", 
+        "type": "string"
+      }, 
+      "inhs:location_Basin": {
+        "fieldName": "data.idigbio:data.inhs:location_Basin", 
+        "type": "string"
+      }, 
+      "dwc:earliestAgeOrLowestStage": {
+        "fieldName": "data.idigbio:data.dwc:earliestAgeOrLowestStage", 
+        "type": "string"
+      }, 
+      "inhs:superfamily": {
+        "fieldName": "data.idigbio:data.inhs:superfamily", 
+        "type": "string"
+      }, 
+      "dwc:ownerInstitutionCode": {
+        "fieldName": "data.idigbio:data.dwc:ownerInstitutionCode", 
+        "type": "string"
+      }, 
+      "dwc:taxonRank": {
+        "fieldName": "data.idigbio:data.dwc:taxonRank", 
+        "type": "string"
+      }, 
+      "dwc:bed": {
+        "fieldName": "data.idigbio:data.dwc:bed", 
+        "type": "string"
+      }, 
+      "dwc:country": {
+        "fieldName": "data.idigbio:data.dwc:country", 
+        "type": "string"
+      }, 
+      "dwc:verbatimDepth": {
+        "fieldName": "data.idigbio:data.dwc:verbatimDepth", 
+        "type": "string"
+      }, 
+      "inhs:instars_Female": {
+        "fieldName": "data.idigbio:data.inhs:instars_Female", 
+        "type": "string"
+      }, 
+      "dwc:identificationID": {
+        "fieldName": "data.idigbio:data.dwc:identificationID", 
+        "type": "string"
+      }, 
+      "dcterms:source": {
+        "fieldName": "data.idigbio:data.dcterms:source", 
+        "type": "string"
+      }, 
+      "dwc:maximumElevationInMeters": {
+        "fieldName": "data.idigbio:data.dwc:maximumElevationInMeters", 
+        "type": "string"
+      }, 
+      "inhs:instars_Male": {
+        "fieldName": "data.idigbio:data.inhs:instars_Male", 
+        "type": "string"
+      }, 
+      "dwc:waterBody": {
+        "fieldName": "data.idigbio:data.dwc:waterBody", 
+        "type": "string"
+      }, 
+      "dwc:family": {
+        "fieldName": "data.idigbio:data.dwc:family", 
+        "type": "string"
+      }, 
+      "idigbio:associateCondition": {
+        "fieldName": "data.idigbio:data.idigbio:associateCondition", 
+        "type": "string"
+      }, 
+      "idigbio:associateAuthor": {
+        "fieldName": "data.idigbio:data.idigbio:associateAuthor", 
+        "type": "string"
+      }, 
+      "dwc:identificationReferences": {
+        "fieldName": "data.idigbio:data.dwc:identificationReferences", 
+        "type": "string"
+      }, 
+      "symbiota:verbatimScientificName": {
+        "fieldName": "data.idigbio:data.symbiota:verbatimScientificName", 
+        "type": "string"
+      }, 
+      "dwc:rights": {
+        "fieldName": "data.idigbio:data.dwc:rights", 
+        "type": "string"
+      }, 
+      "dwc:island": {
+        "fieldName": "data.idigbio:data.dwc:island", 
+        "type": "string"
+      }, 
+      "dwc:geodeticDatum": {
+        "fieldName": "data.idigbio:data.dwc:geodeticDatum", 
+        "type": "string"
+      }, 
+      "dcterms:bibliographicCitation": {
+        "fieldName": "data.idigbio:data.dcterms:bibliographicCitation", 
+        "type": "string"
+      }, 
+      "dwc:nomenclaturalCode": {
+        "fieldName": "data.idigbio:data.dwc:nomenclaturalCode", 
+        "type": "string"
+      }, 
+      "dcterms:type": {
+        "fieldName": "data.idigbio:data.dcterms:type", 
+        "type": "string"
+      }, 
+      "inhs:vouchered": {
+        "fieldName": "data.idigbio:data.inhs:vouchered", 
+        "type": "string"
+      }, 
+      "idigbio:associateCommonName": {
+        "fieldName": "data.idigbio:data.idigbio:associateCommonName", 
+        "type": "string"
+      }, 
+      "dwc:earliestEpochOrLowestSeries": {
+        "fieldName": "data.idigbio:data.dwc:earliestEpochOrLowestSeries", 
+        "type": "string"
+      }, 
+      "fcc:datePicked": {
+        "fieldName": "data.idigbio:data.fcc:datePicked", 
+        "type": "string"
+      }, 
+      "dwc:namePublishedIn": {
+        "fieldName": "data.idigbio:data.dwc:namePublishedIn", 
+        "type": "string"
+      }, 
+      "dwc:verbatimCoordinateSystem": {
+        "fieldName": "data.idigbio:data.dwc:verbatimCoordinateSystem", 
+        "type": "string"
+      }, 
+      "dwc:coordinateUncertaintyInMeters": {
+        "fieldName": "data.idigbio:data.dwc:coordinateUncertaintyInMeters", 
+        "type": "string"
+      }, 
+      "dwc:day": {
+        "fieldName": "data.idigbio:data.dwc:day", 
+        "type": "string"
+      }, 
+      "dwc:lithostratigraphicTerms": {
+        "fieldName": "data.idigbio:data.dwc:lithostratigraphicTerms", 
+        "type": "string"
+      }, 
+      "dwc:identificationRemarks": {
+        "fieldName": "data.idigbio:data.dwc:identificationRemarks", 
+        "type": "string"
+      }, 
+      "dwc:verbatimTaxonRank": {
+        "fieldName": "data.idigbio:data.dwc:verbatimTaxonRank", 
+        "type": "string"
+      }, 
+      "dwc:individualID": {
+        "fieldName": "data.idigbio:data.dwc:individualID", 
+        "type": "string"
+      }, 
+      "dwc:latestPeriodOrHighestSystem": {
+        "fieldName": "data.idigbio:data.dwc:latestPeriodOrHighestSystem", 
+        "type": "string"
+      }, 
+      "idigbio:determinationHistory": {
+        "fieldName": "data.idigbio:data.idigbio:determinationHistory", 
+        "type": "string"
+      }, 
+      "dwc:recordedBy": {
+        "fieldName": "data.idigbio:data.dwc:recordedBy", 
+        "type": "string"
+      }, 
+      "dwc:order": {
+        "fieldName": "data.idigbio:data.dwc:order", 
+        "type": "string"
+      }, 
+      "dcterms:references": {
+        "fieldName": "data.idigbio:data.dcterms:references", 
+        "type": "string"
+      }, 
+      "dwc:islandGroup": {
+        "fieldName": "data.idigbio:data.dwc:islandGroup", 
+        "type": "string"
+      }, 
+      "dcterms:accessRights": {
+        "fieldName": "data.idigbio:data.dcterms:accessRights", 
+        "type": "string"
+      }, 
+      "dwc:group": {
+        "fieldName": "data.idigbio:data.dwc:group", 
+        "type": "string"
+      }, 
+      "dwc:dateIdentified": {
+        "fieldName": "data.idigbio:data.dwc:dateIdentified", 
+        "type": "string"
+      }, 
+      "dwc:informationWithheld": {
+        "fieldName": "data.idigbio:data.dwc:informationWithheld", 
+        "type": "string"
+      }, 
+      "dwc:scientificNameID": {
+        "fieldName": "data.idigbio:data.dwc:scientificNameID", 
+        "type": "string"
+      }, 
+      "dwc:verbatimElevation": {
+        "fieldName": "data.idigbio:data.dwc:verbatimElevation", 
+        "type": "string"
+      }, 
+      "dcterms:rightsHolder": {
+        "fieldName": "data.idigbio:data.dcterms:rightsHolder", 
+        "type": "string"
+      }, 
+      "dwc:establishmentMeans": {
+        "fieldName": "data.idigbio:data.dwc:establishmentMeans", 
+        "type": "string"
+      }, 
+      "dwc:taxonID": {
+        "fieldName": "data.idigbio:data.dwc:taxonID", 
+        "type": "string"
+      }, 
+      "contacts": {
+        "first_name": {
+          "fieldName": "data.idigbio:data.contacts.first_name", 
+          "type": "string"
+        }, 
+        "last_name": {
+          "fieldName": "data.idigbio:data.contacts.last_name", 
+          "type": "string"
+        }, 
+        "role": {
+          "fieldName": "data.idigbio:data.contacts.role", 
+          "type": "string"
+        }, 
+        "email": {
+          "fieldName": "data.idigbio:data.contacts.email", 
+          "type": "string"
+        }
+      }, 
+      "dwc:maximumDepthInMeters": {
+        "fieldName": "data.idigbio:data.dwc:maximumDepthInMeters", 
+        "type": "string"
+      }, 
+      "inhs:live": {
+        "fieldName": "data.idigbio:data.inhs:live", 
+        "type": "string"
+      }, 
+      "dwc:typeStatus": {
+        "fieldName": "data.idigbio:data.dwc:typeStatus", 
+        "type": "string"
+      }, 
+      "dwc:verbatimLatitude": {
+        "fieldName": "data.idigbio:data.dwc:verbatimLatitude", 
+        "type": "string"
+      }, 
+      "dwc:occurrenceStatus": {
+        "fieldName": "data.idigbio:data.dwc:occurrenceStatus", 
+        "type": "string"
+      }, 
+      "fcc:subfamily": {
+        "fieldName": "data.idigbio:data.fcc:subfamily", 
+        "type": "string"
+      }, 
+      "dwc:locationID": {
+        "fieldName": "data.idigbio:data.dwc:locationID", 
+        "type": "string"
+      }, 
+      "dwc:basisOfRecord": {
+        "fieldName": "data.idigbio:data.dwc:basisOfRecord", 
+        "type": "string"
+      }, 
+      "dwc:taxonRemarks": {
+        "fieldName": "data.idigbio:data.dwc:taxonRemarks", 
+        "type": "string"
+      }, 
+      "dc:rights": {
+        "fieldName": "data.idigbio:data.dc:rights", 
+        "type": "string"
+      }, 
+      "dwc:latestEpochOrHighestSeries": {
+        "fieldName": "data.idigbio:data.dwc:latestEpochOrHighestSeries", 
+        "type": "string"
+      }, 
+      "dwc:dynamicProperties": {
+        "fieldName": "data.idigbio:data.dwc:dynamicProperties", 
+        "type": "string"
+      }, 
+      "inhs:relic": {
+        "fieldName": "data.idigbio:data.inhs:relic", 
+        "type": "string"
+      }, 
+      "dwc:municipality": {
+        "fieldName": "data.idigbio:data.dwc:municipality", 
+        "type": "string"
+      }, 
+      "dwc:previousIdentifications": {
+        "fieldName": "data.idigbio:data.dwc:previousIdentifications", 
+        "type": "string"
+      }, 
+      "dwc:latestAgeOrHighestStage": {
+        "fieldName": "data.idigbio:data.dwc:latestAgeOrHighestStage", 
+        "type": "string"
+      }, 
+      "dwc:lowestBiostratigraphicZone": {
+        "fieldName": "data.idigbio:data.dwc:lowestBiostratigraphicZone", 
+        "type": "string"
+      }, 
+      "dwc:vernacularName": {
+        "fieldName": "data.idigbio:data.dwc:vernacularName", 
+        "type": "string"
+      }, 
+      "dwc:fieldNotes": {
+        "fieldName": "data.idigbio:data.dwc:fieldNotes", 
+        "type": "string"
+      }, 
+      "dwc:institutionCode": {
+        "fieldName": "data.idigbio:data.dwc:institutionCode", 
+        "type": "string"
+      }, 
+      "dwc:samplingEffort": {
+        "fieldName": "data.idigbio:data.dwc:samplingEffort", 
+        "type": "string"
+      }, 
+      "dwc:class": {
+        "fieldName": "data.idigbio:data.dwc:class", 
+        "type": "string"
+      }, 
+      "http://rs.tdwg.org/dwc/terms/MeasurementOrFact": {
+        "coreid": {
+          "fieldName": "data.idigbio:data.http://rs.tdwg.org/dwc/terms/MeasurementOrFact.coreid", 
+          "type": "string"
+        }, 
+        "dwc:measurementRemarks": {
+          "fieldName": "data.idigbio:data.http://rs.tdwg.org/dwc/terms/MeasurementOrFact.dwc:measurementRemarks", 
+          "type": "string"
+        }, 
+        "dwc:measurementValue": {
+          "fieldName": "data.idigbio:data.http://rs.tdwg.org/dwc/terms/MeasurementOrFact.dwc:measurementValue", 
+          "type": "string"
+        }, 
+        "dwc:measurementType": {
+          "fieldName": "data.idigbio:data.http://rs.tdwg.org/dwc/terms/MeasurementOrFact.dwc:measurementType", 
+          "type": "string"
+        }, 
+        "dwc:measurementUnit": {
+          "fieldName": "data.idigbio:data.http://rs.tdwg.org/dwc/terms/MeasurementOrFact.dwc:measurementUnit", 
+          "type": "string"
+        }
+      }, 
+      "inhs:formII_males": {
+        "fieldName": "data.idigbio:data.inhs:formII_males", 
+        "type": "string"
+      }, 
+      "dwc:member": {
+        "fieldName": "data.idigbio:data.dwc:member", 
+        "type": "string"
+      }, 
+      "collection_name": {
+        "fieldName": "data.idigbio:data.collection_name", 
+        "type": "string"
+      }, 
+      "dwc:minimumDepthInMeters": {
+        "fieldName": "data.idigbio:data.dwc:minimumDepthInMeters", 
+        "type": "string"
+      }, 
+      "dwc:verbatimLocality": {
+        "fieldName": "data.idigbio:data.dwc:verbatimLocality", 
+        "type": "string"
+      }, 
+      "ingest": {
+        "fieldName": "data.idigbio:data.ingest", 
+        "type": "boolean"
+      }, 
+      "idigbio:associateNotes": {
+        "fieldName": "data.idigbio:data.idigbio:associateNotes", 
+        "type": "string"
+      }, 
+      "dwc:phylum": {
+        "fieldName": "data.idigbio:data.dwc:phylum", 
+        "type": "string"
+      }, 
+      "dcterms:rights": {
+        "fieldName": "data.idigbio:data.dcterms:rights", 
+        "type": "string"
+      }, 
+      "symbiotaverbatimScientificName": {
+        "fieldName": "data.idigbio:data.symbiotaverbatimScientificName", 
+        "type": "string"
+      }, 
+      "dwc:relatedResourceID": {
+        "fieldName": "data.idigbio:data.dwc:relatedResourceID", 
+        "type": "string"
+      }, 
+      "dwc:minimumElevationInMeters": {
+        "fieldName": "data.idigbio:data.dwc:minimumElevationInMeters", 
+        "type": "string"
+      }, 
+      "dwc:associatedTaxa": {
+        "fieldName": "data.idigbio:data.dwc:associatedTaxa", 
+        "type": "string"
+      }, 
+      "data_rights": {
+        "fieldName": "data.idigbio:data.data_rights", 
+        "type": "string"
+      }, 
+      "dwc:samplingProtocol": {
+        "fieldName": "data.idigbio:data.dwc:samplingProtocol", 
+        "type": "string"
+      }, 
+      "dwc:originalNameUsage": {
+        "fieldName": "data.idigbio:data.dwc:originalNameUsage", 
+        "type": "string"
+      }, 
+      "dwc:startDayOfYear": {
+        "fieldName": "data.idigbio:data.dwc:startDayOfYear", 
+        "type": "string"
+      }, 
+      "dwc:verbatimCoordinates": {
+        "fieldName": "data.idigbio:data.dwc:verbatimCoordinates", 
+        "type": "string"
+      }, 
+      "idigbio:substrate": {
+        "fieldName": "data.idigbio:data.idigbio:substrate", 
+        "type": "string"
+      }, 
+      "dwc:georeferencedDate": {
+        "fieldName": "data.idigbio:data.dwc:georeferencedDate", 
+        "type": "string"
+      }, 
+      "inhs:formII_females": {
+        "fieldName": "data.idigbio:data.inhs:formII_females", 
+        "type": "string"
+      }, 
+      "dwc:habitat": {
+        "fieldName": "data.idigbio:data.dwc:habitat", 
+        "type": "string"
+      }, 
+      "dwc:scientificNameAuthorship": {
+        "fieldName": "data.idigbio:data.dwc:scientificNameAuthorship", 
+        "type": "string"
+      }, 
+      "dwc:occurrenceID": {
+        "fieldName": "data.idigbio:data.dwc:occurrenceID", 
+        "type": "string"
+      }, 
+      "dwc:associatedMedia": {
+        "fieldName": "data.idigbio:data.dwc:associatedMedia", 
+        "type": "string"
+      }, 
+      "dwc:dataGeneralizations": {
+        "fieldName": "data.idigbio:data.dwc:dataGeneralizations", 
+        "type": "string"
+      }, 
+      "inhs:location_RiverMile": {
+        "fieldName": "data.idigbio:data.inhs:location_RiverMile", 
+        "type": "string"
+      }, 
+      "dwc:namePublishedInID": {
+        "fieldName": "data.idigbio:data.dwc:namePublishedInID", 
+        "type": "string"
+      }, 
+      "inhs:location_Stream": {
+        "fieldName": "data.idigbio:data.inhs:location_Stream", 
+        "type": "string"
+      }, 
+      "idigbio:associateDeterminedBy": {
+        "fieldName": "data.idigbio:data.idigbio:associateDeterminedBy", 
+        "type": "string"
+      }, 
+      "dwc:earliestPeriodOrLowestSystem": {
+        "fieldName": "data.idigbio:data.dwc:earliestPeriodOrLowestSystem", 
+        "type": "string"
+      }, 
+      "dwc:subgenus": {
+        "fieldName": "data.idigbio:data.dwc:subgenus", 
+        "type": "string"
+      }, 
+      "dwc:decimalLatitude": {
+        "fieldName": "data.idigbio:data.dwc:decimalLatitude", 
+        "type": "string"
+      }, 
+      "idigbio:hostFamily": {
+        "fieldName": "data.idigbio:data.idigbio:hostFamily", 
+        "type": "string"
+      }, 
+      "dwc:georeferenceRemarks": {
+        "fieldName": "data.idigbio:data.dwc:georeferenceRemarks", 
+        "type": "string"
+      }, 
+      "dwc:occurrenceRemarks": {
+        "fieldName": "data.idigbio:data.dwc:occurrenceRemarks", 
+        "type": "string"
+      }, 
+      "row number": {
+        "fieldName": "data.idigbio:data.row number", 
+        "type": "string"
+      }, 
+      "dwc:preparations": {
+        "fieldName": "data.idigbio:data.dwc:preparations", 
+        "type": "string"
+      }, 
+      "dwc:identificationVerificationStatus": {
+        "fieldName": "data.idigbio:data.dwc:identificationVerificationStatus", 
+        "type": "string"
+      }, 
+      "idigbio:subfamily": {
+        "fieldName": "data.idigbio:data.idigbio:subfamily", 
+        "type": "string"
+      }, 
+      "idigbio:preparationCount": {
+        "fieldName": "data.idigbio:data.idigbio:preparationCount", 
+        "type": "string"
+      }, 
+      "fcc:pickedBy": {
+        "fieldName": "data.idigbio:data.fcc:pickedBy", 
+        "type": "string"
+      }, 
+      "dwc:eventRemarks": {
+        "fieldName": "data.idigbio:data.dwc:eventRemarks", 
+        "type": "string"
+      }, 
+      "dwc:VerbatimEventDate": {
+        "fieldName": "data.idigbio:data.dwc:VerbatimEventDate", 
+        "type": "string"
+      }, 
+      "dwc:associatedReferences": {
+        "fieldName": "data.idigbio:data.dwc:associatedReferences", 
+        "type": "string"
+      }, 
+      "dwc:higherGeographyID": {
+        "fieldName": "data.idigbio:data.dwc:higherGeographyID", 
+        "type": "string"
+      }, 
+      "link": {
+        "fieldName": "data.idigbio:data.link", 
+        "type": "string"
+      }, 
+      "idigbio:endangeredStatus": {
+        "fieldName": "data.idigbio:data.idigbio:endangeredStatus", 
+        "type": "string"
+      }, 
+      "dwc:locationAccordingTo": {
+        "fieldName": "data.idigbio:data.dwc:locationAccordingTo", 
+        "type": "string"
+      }, 
+      "dwc:georeferenceSources": {
+        "fieldName": "data.idigbio:data.dwc:georeferenceSources", 
+        "type": "string"
+      }, 
+      "dwc:associatedSequences": {
+        "fieldName": "data.idigbio:data.dwc:associatedSequences", 
+        "type": "string"
+      }, 
+      "dwc:formation": {
+        "fieldName": "data.idigbio:data.dwc:formation", 
+        "type": "string"
+      }, 
+      "dwc:higherClassification": {
+        "fieldName": "data.idigbio:data.dwc:higherClassification", 
+        "type": "string"
+      }, 
+      "dwc:catalogNumber": {
+        "fieldName": "data.idigbio:data.dwc:catalogNumber", 
+        "type": "string"
+      }, 
+      "dwc:verbatimSRS": {
+        "fieldName": "data.idigbio:data.dwc:verbatimSRS", 
+        "type": "string"
+      }, 
+      "dwc:Identification": {
+        "dwc:identificationRemarks": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:identificationRemarks", 
+          "type": "string"
+        }, 
+        "dwc:identifiedBy": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:identifiedBy", 
+          "type": "string"
+        }, 
+        "dwc:taxonRank": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:taxonRank", 
+          "type": "string"
+        }, 
+        "dwc:specificEpithet": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:specificEpithet", 
+          "type": "string"
+        }, 
+        "dwc:identificationReferences": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:identificationReferences", 
+          "type": "string"
+        }, 
+        "idigbio:recordId": {
+          "fieldName": "data.idigbio:data.dwc:Identification.idigbio:recordId", 
+          "type": "string"
+        }, 
+        "dwc:infraspecificEpithet": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:infraspecificEpithet", 
+          "type": "string"
+        }, 
+        "coreid": {
+          "fieldName": "data.idigbio:data.dwc:Identification.coreid", 
+          "type": "string"
+        }, 
+        "dwc:scientificNameAuthorship": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:scientificNameAuthorship", 
+          "type": "string"
+        }, 
+        "dwc:dateIdentified": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:dateIdentified", 
+          "type": "string"
+        }, 
+        "dwc:genus": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:genus", 
+          "type": "string"
+        }, 
+        "dwc:scientificName": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:scientificName", 
+          "type": "string"
+        }, 
+        "dwc:identificationQualifier": {
+          "fieldName": "data.idigbio:data.dwc:Identification.dwc:identificationQualifier", 
+          "type": "string"
+        }
+      }, 
+      "dwc:higherGeography": {
+        "fieldName": "data.idigbio:data.dwc:higherGeography", 
+        "type": "string"
+      }, 
+      "dwc:individualCount": {
+        "fieldName": "data.idigbio:data.dwc:individualCount", 
+        "type": "string"
+      }, 
+      "dwc:decimalLongitude": {
+        "fieldName": "data.idigbio:data.dwc:decimalLongitude", 
+        "type": "string"
+      }, 
+      "dwc:datasetName": {
+        "fieldName": "data.idigbio:data.dwc:datasetName", 
+        "type": "string"
+      }, 
+      "dwc:month": {
+        "fieldName": "data.idigbio:data.dwc:month", 
+        "type": "string"
+      }, 
+      "dwc:georeferencedBy": {
+        "fieldName": "data.idigbio:data.dwc:georeferencedBy", 
+        "type": "string"
+      }, 
+      "dwc:eventTime": {
+        "fieldName": "data.idigbio:data.dwc:eventTime", 
+        "type": "string"
+      }, 
+      "dwc:identificationQualifier": {
+        "fieldName": "data.idigbio:data.dwc:identificationQualifier", 
+        "type": "string"
+      }, 
+      "idigbio:associateRelationship": {
+        "fieldName": "data.idigbio:data.idigbio:associateRelationship", 
+        "type": "string"
+      }, 
+      "dwc:behavior": {
+        "fieldName": "data.idigbio:data.dwc:behavior", 
+        "type": "string"
+      }, 
+      "dwc:specificEpithet": {
+        "fieldName": "data.idigbio:data.dwc:specificEpithet", 
+        "type": "string"
+      }, 
+      "dwc:countryCode": {
+        "fieldName": "data.idigbio:data.dwc:countryCode", 
+        "type": "string"
+      }, 
+      "idigbio:associateIdentifier": {
+        "fieldName": "data.idigbio:data.idigbio:associateIdentifier", 
+        "type": "string"
+      }, 
+      "dwc:kingdom": {
+        "fieldName": "data.idigbio:data.dwc:kingdom", 
+        "type": "string"
+      }, 
+      "idigbio:recordID": {
+        "fieldName": "data.idigbio:data.idigbio:recordID", 
+        "type": "string"
+      }, 
+      "dwc:fieldNumber": {
+        "fieldName": "data.idigbio:data.dwc:fieldNumber", 
+        "type": "string"
+      }, 
+      "dwc:coordinatePrecision": {
+        "fieldName": "data.idigbio:data.dwc:coordinatePrecision", 
+        "type": "string"
+      }, 
+      "inhs:juv_males": {
+        "fieldName": "data.idigbio:data.inhs:juv_males", 
+        "type": "string"
+      }, 
+      "inhs:juv_undetermined": {
+        "fieldName": "data.idigbio:data.inhs:juv_undetermined", 
+        "type": "string"
+      }, 
+      "dcterms:language": {
+        "fieldName": "data.idigbio:data.dcterms:language", 
+        "type": "string"
+      }, 
+      "id": {
+        "fieldName": "data.idigbio:data.id", 
+        "type": "string"
+      }, 
+      "dwc:stateProvince": {
+        "fieldName": "data.idigbio:data.dwc:stateProvince", 
+        "type": "string"
+      }, 
+      "dwc:eventDate": {
+        "fieldName": "data.idigbio:data.dwc:eventDate", 
+        "type": "string"
+      }, 
+      "inhs:total_females": {
+        "fieldName": "data.idigbio:data.inhs:total_females", 
+        "type": "string"
+      }, 
+      "dwc:collectionID": {
+        "fieldName": "data.idigbio:data.dwc:collectionID", 
+        "type": "string"
+      }, 
+      "idigbio:recordId": {
+        "fieldName": "data.idigbio:data.idigbio:recordId", 
+        "type": "string"
+      }, 
+      "dwc:collectionCode": {
+        "fieldName": "data.idigbio:data.dwc:collectionCode", 
+        "type": "string"
+      }, 
+      "dwc:nameAccordingTo": {
+        "fieldName": "data.idigbio:data.dwc:nameAccordingTo", 
+        "type": "string"
+      }, 
+      "idigbio:barcodeValue": {
+        "fieldName": "data.idigbio:data.idigbio:barcodeValue", 
+        "type": "string"
+      }, 
+      "dwc:verbatimLongitude": {
+        "fieldName": "data.idigbio:data.dwc:verbatimLongitude", 
+        "type": "string"
+      }, 
+      "dwc:georeferenceVerificationStatus": {
+        "fieldName": "data.idigbio:data.dwc:georeferenceVerificationStatus", 
+        "type": "string"
+      }, 
+      "dwc:associatedOccurrences": {
+        "fieldName": "data.idigbio:data.dwc:associatedOccurrences", 
+        "type": "string"
+      }, 
+      "inhs:formI_males": {
+        "fieldName": "data.idigbio:data.inhs:formI_males", 
+        "type": "string"
+      }, 
+      "dwc:recordNumber": {
+        "fieldName": "data.idigbio:data.dwc:recordNumber", 
+        "type": "string"
+      }, 
+      "dwc:genus": {
+        "fieldName": "data.idigbio:data.dwc:genus", 
+        "type": "string"
+      }, 
+      "dwc:continent": {
+        "fieldName": "data.idigbio:data.dwc:continent", 
+        "type": "string"
+      }, 
+      "dwc:sex": {
+        "fieldName": "data.idigbio:data.dwc:sex", 
+        "type": "string"
+      }, 
+      "dwc:identifiedBy": {
+        "fieldName": "data.idigbio:data.dwc:identifiedBy", 
+        "type": "string"
+      }, 
+      "dwc:disposition": {
+        "fieldName": "data.idigbio:data.dwc:disposition", 
+        "type": "string"
+      }, 
+      "collection_description": {
+        "fieldName": "data.idigbio:data.collection_description", 
+        "type": "string"
+      }, 
+      "update": {
+        "fieldName": "data.idigbio:data.update", 
+        "type": "string"
+      }, 
+      "dwc:preparation": {
+        "fieldName": "data.idigbio:data.dwc:preparation", 
+        "type": "string"
+      }, 
+      "dwc:latestEraOrHighestErathem": {
+        "fieldName": "data.idigbio:data.dwc:latestEraOrHighestErathem", 
+        "type": "string"
+      }, 
+      "idigbio:associatedRelationship": {
+        "fieldName": "data.idigbio:data.idigbio:associatedRelationship", 
+        "type": "string"
+      }, 
+      "dwc:accessRights": {
+        "fieldName": "data.idigbio:data.dwc:accessRights", 
+        "type": "string"
+      }, 
+      "dwc:institutionID": {
+        "fieldName": "data.idigbio:data.dwc:institutionID", 
+        "type": "string"
+      }, 
+      "dwc:locationRemarks": {
+        "fieldName": "data.idigbio:data.dwc:locationRemarks", 
+        "type": "string"
+      }, 
+      "dwc:reproductiveCondition": {
+        "fieldName": "data.idigbio:data.dwc:reproductiveCondition", 
+        "type": "string"
+      }, 
+      "dwc:ResourceRelationship": {
+        "coreid": {
+          "fieldName": "data.idigbio:data.dwc:ResourceRelationship.coreid", 
+          "type": "string"
+        }, 
+        "dwc:relationshipOfResource": {
+          "fieldName": "data.idigbio:data.dwc:ResourceRelationship.dwc:relationshipOfResource", 
+          "type": "string"
+        }, 
+        "dwc:scientificName": {
+          "fieldName": "data.idigbio:data.dwc:ResourceRelationship.dwc:scientificName", 
+          "type": "string"
+        }, 
+        "dwc:relatedResourceID": {
+          "fieldName": "data.idigbio:data.dwc:ResourceRelationship.dwc:relatedResourceID", 
+          "type": "string"
+        }
+      }, 
+      "dwc:eventID": {
+        "fieldName": "data.idigbio:data.dwc:eventID", 
+        "type": "string"
+      }, 
+      "idigbio:subgenus": {
+        "fieldName": "data.idigbio:data.idigbio:subgenus", 
+        "type": "string"
+      }, 
+      "dwc:endDayOfYear": {
+        "fieldName": "data.idigbio:data.dwc:endDayOfYear", 
+        "type": "string"
+      }, 
+      "dwc:scientificName": {
+        "fieldName": "data.idigbio:data.dwc:scientificName", 
+        "type": "string"
+      }, 
+      "dwc:nomenclaturalStatus": {
+        "fieldName": "data.idigbio:data.dwc:nomenclaturalStatus", 
+        "type": "string"
+      }, 
+      "dwc:otherCatalogNumbers": {
+        "fieldName": "data.idigbio:data.dwc:otherCatalogNumbers", 
+        "type": "string"
+      }, 
+      "dwc:verbatimEventDate": {
+        "fieldName": "data.idigbio:data.dwc:verbatimEventDate", 
+        "type": "string"
+      }, 
+      "dcterms:reference": {
+        "fieldName": "data.idigbio:data.dcterms:reference", 
+        "type": "string"
+      }, 
+      "dwc:earliestEraOrLowestErathem": {
+        "fieldName": "data.idigbio:data.dwc:earliestEraOrLowestErathem", 
+        "type": "string"
+      }, 
+      "idigbio:preservative": {
+        "fieldName": "data.idigbio:data.idigbio:preservative", 
+        "type": "string"
+      }, 
+      "dwc:georeferenceProtocol": {
+        "fieldName": "data.idigbio:data.dwc:georeferenceProtocol", 
+        "type": "string"
+      }, 
+      "dcterms:modified": {
+        "fieldName": "data.idigbio:data.dcterms:modified", 
+        "type": "string"
+      }, 
+      "fcc:superfamily": {
+        "fieldName": "data.idigbio:data.fcc:superfamily", 
+        "type": "string"
+      }, 
+      "dwc:footprintWKT": {
+        "fieldName": "data.idigbio:data.dwc:footprintWKT", 
+        "type": "string"
+      }, 
+      "dwc:datasetID": {
+        "fieldName": "data.idigbio:data.dwc:datasetID", 
+        "type": "string"
+      }, 
+      "dwc:year": {
+        "fieldName": "data.idigbio:data.dwc:year", 
+        "type": "string"
+      }
+    }, 
+    "idigbio:etag": {
+      "fieldName": "data.idigbio:etag", 
+      "type": "string"
+    }, 
+    "idigbio:recordIds": {
+      "fieldName": "data.idigbio:recordIds", 
+      "type": "string"
+    }, 
+    "idigbio:dateModified": {
+      "fieldName": "data.idigbio:dateModified", 
+      "type": "string"
+    }
+  }, 
+  "class": {
+    "fieldName": "class", 
+    "type": "string"
+  }, 
+  "latestageorhigheststage": {
+    "fieldName": "latestageorhigheststage", 
+    "type": "string"
+  }, 
+  "occurrenceid": {
+    "fieldName": "occurrenceid", 
+    "type": "string"
+  }, 
+  "earliestageorloweststage": {
+    "fieldName": "earliestageorloweststage", 
+    "type": "string"
+  }, 
+  "institutionid": {
+    "fieldName": "institutionid", 
+    "type": "string"
+  }, 
+  "country": {
+    "fieldName": "country", 
+    "type": "string"
+  }, 
+  "dqs": {
+    "fieldName": "dqs", 
+    "type": "float"
+  }, 
+  "collectioncode": {
+    "fieldName": "collectioncode", 
+    "type": "string"
+  }, 
+  "bed": {
+    "fieldName": "bed", 
+    "type": "string"
+  }, 
+  "order": {
+    "fieldName": "order", 
+    "type": "string"
+  }, 
+  "latestepochorhighestseries": {
+    "fieldName": "latestepochorhighestseries", 
+    "type": "string"
+  }, 
+  "phylum": {
+    "fieldName": "phylum", 
+    "type": "string"
+  }, 
+  "fieldnumber": {
+    "fieldName": "fieldnumber", 
+    "type": "string"
+  }, 
+  "lithostratigraphicterms": {
+    "fieldName": "lithostratigraphicterms", 
+    "type": "string"
+  }, 
+  "aggs": {
+    "ic": {
+      "terms": {
+        "field": {
+          "fieldName": "aggs.ic.terms.field", 
+          "type": "string"
+        }, 
+        "size": {
+          "fieldName": "aggs.ic.terms.size", 
+          "type": "long"
+        }
+      }, 
+      "aggs": {
+        "cc": {
+          "terms": {
+            "field": {
+              "fieldName": "aggs.ic.aggs.cc.terms.field", 
+              "type": "string"
+            }, 
+            "size": {
+              "fieldName": "aggs.ic.aggs.cc.terms.size", 
+              "type": "long"
+            }
+          }
+        }
+      }
+    }
+  }, 
+  "verbatimeventdate": {
+    "fieldName": "verbatimeventdate", 
+    "type": "string"
+  }, 
+  "scientificname": {
+    "fieldName": "scientificname", 
+    "type": "string"
+  }, 
+  "recordids": {
+    "fieldName": "recordids", 
+    "type": "string"
+  }, 
+  "genus": {
+    "fieldName": "genus", 
+    "type": "string"
+  }, 
+  "eventdate": {
+    "fieldName": "eventdate", 
+    "type": "string"
+  }
+}
+```
