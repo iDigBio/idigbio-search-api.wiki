@@ -1,5 +1,5 @@
 **Note: The examples currently reference http://beta-search.idigbio.org but this will change to the production service url (TBD) in the future.**
-
+![](wiki/images/professortocat.png)
 [[wiki/images/professortocat.png]]
 
 
