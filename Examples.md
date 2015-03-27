@@ -1435,3 +1435,68 @@ Example:
 Example:
 
 [[6.png]]
+
+### Create a summary of kingdom and phylum data
+    GET {0}/v2/summary/top/basic/?fields={fields}
+```JSON
+{
+  "count": 10, 
+  "fields": [
+    "kingdom", 
+    "phylum"
+  ]
+}
+```
+    GET http://beta-search.idigbio.org/v2/summary/top/basic/?fields=["kingdom", "phylum"]
+```JSON
+{
+  "itemCount": 26517552, 
+  "scientificname": {
+    "undetermined": {
+      "itemCount": 30856
+    }, 
+    "aphodius": {
+      "itemCount": 34115
+    }, 
+    "unidentified": {
+      "itemCount": 45970
+    }, 
+    "hymenoptera": {
+      "itemCount": 46094
+    }, 
+    "aleocharinae": {
+      "itemCount": 52185
+    }, 
+    "plethodon cinereus": {
+      "itemCount": 35383
+    }, 
+    "curculionidae": {
+      "itemCount": 33623
+    }, 
+    "peromyscus maniculatus": {
+      "itemCount": 40241
+    }, 
+    "uta stansburiana": {
+      "itemCount": 39819
+    }, 
+    "diptera": {
+      "itemCount": 33085
+    }
+  }
+}
+```
+### Get the number of Records for a search by scientific name
+    GET {0}/v2/summary/count/basic/?rq={rq}
+```JSON
+{
+  "rq": {
+    "scientificname": "puma concolor"
+  }
+}
+```
+   GET http://beta-search.idigbio.org/v2/summary/count/basic/?rq={"scientificname": "puma concolor"}
+```JSON
+{
+  "itemCount": 1706
+}
+```
