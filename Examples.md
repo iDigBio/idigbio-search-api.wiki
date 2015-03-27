@@ -1432,4 +1432,4 @@
 }
 ```
 (was example 6.png)
-![](images/6.png)
+[[images/6.png]]
