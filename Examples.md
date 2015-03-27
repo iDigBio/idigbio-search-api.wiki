@@ -1494,9 +1494,75 @@ Example:
   }
 }
 ```
-   GET http://beta-search.idigbio.org/v2/summary/count/basic/?rq={"scientificname": "puma concolor"}
+    GET http://beta-search.idigbio.org/v2/summary/count/basic/?rq={"scientificname": "puma concolor"}
 ```JSON
 {
   "itemCount": 1706
+}
+```
+###Get the number of Media Records for a search by record property
+    GET {0}/v2/summary/count/media/?rq={rq}
+```JSON
+{
+  "rq": {
+    "scientificname": "puma concolor"
+  }
+}
+    GET http://beta-search.idigbio.org/v2/summary/count/media/?rq={"scientificname": "puma concolor"}
+```JSON
+{
+  "itemCount": 1
+}
+```
+### Get the histogram of Collection Dates for a search by record property, for the last 10 years
+    GET {0}/v2/summary/datehist/?rq={rq}&fields={fields}&minDate={minDate}
+```JSON
+{
+  "fields": [
+    "institutioncode"
+  ], 
+  "rq": {
+    "scientificname": "puma concolor"
+  }, 
+  "minDate": "2005-01-01"
+}
+```
+    GET http://beta-search.idigbio.org/v2/summary/datehist/?rq={"scientificname": "puma concolor"}&fields=["institutioncode"]&minDate=2005-01-01
+```JSON
+{
+  "dates": {
+    "2012-01-01": {
+      "itemCount": 82
+    }, 
+    "2006-01-01": {
+      "itemCount": 29
+    }, 
+    "2010-01-01": {
+      "itemCount": 11
+    }, 
+    "2009-01-01": {
+      "itemCount": 17
+    }, 
+    "2005-01-01": {
+      "itemCount": 25
+    }, 
+    "2007-01-01": {
+      "itemCount": 25
+    }, 
+    "2013-01-01": {
+      "itemCount": 16
+    }, 
+    "2008-01-01": {
+      "itemCount": 23
+    }, 
+    "2011-01-01": {
+      "itemCount": 122
+    }, 
+    "2015-01-01": {
+      "itemCount": 2
+    }
+  }, 
+  "itemCount": 1706, 
+  "rangeCount": 352
 }
 ```
