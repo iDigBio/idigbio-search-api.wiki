@@ -1,8 +1,5 @@
 **Note: The examples currently reference http://beta-search.idigbio.org but this will change to the production service url (TBD) in the future.**
 
-![alttext](/images/professortocat.png)
-
-
 ### View a Record by UUID
 
     GET {0}/v2/view/{type}/{uuid}
