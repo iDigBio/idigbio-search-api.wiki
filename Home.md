@@ -103,7 +103,7 @@ type | 'geohash' or 'points'
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
-**For everything below this, the parameter :s is the map short code.**
+**For everything below this, the parameter {s} is the map short code, which is returned in the JSON response of the map creation. Think of this short code like a url shortener for your whole map query.**
 
 ## Retrieve Map Definition
 
