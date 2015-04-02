@@ -98,7 +98,7 @@ GET, POST /v2/mapping/
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-style | Style is a JSON dictionary that describes how the map is rendered.
+style | Style is a JSON dictionary that describes how the map is rendered. For most users, the defaults will work without any modification.
 type | 'geohash' or 'points'
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
