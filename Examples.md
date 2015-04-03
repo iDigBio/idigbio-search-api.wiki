@@ -1,16 +1,17 @@
 **Note: The examples currently reference http://beta-search.idigbio.org but this will change to the production service url (TBD) in the future.**
 
-### View a Record by UUID
+### View a Record by UUID 
 
-    GET {0}/v2/view/{type}/{uuid}
+GET {0}/v2/view/{type}/{uuid} 
+
 ```JSON
 {
   "type": "records", 
   "uuid": "1db58713-1c7f-4838-802d-be784e444c4a"
-}
+} 
 ```
 
-    GET http://beta-search.idigbio.org/v2/view/records/1db58713-1c7f-4838-802d-be784e444c4a
+GET http://beta-search.idigbio.org/v2/view/records/1db58713-1c7f-4838-802d-be784e444c4a 
 
 ```JSON
 {
@@ -103,20 +104,27 @@
     "dwc:day": "14", 
     "dwc:catalognumber": "flas b59043"
   }
-}
+} 
 ```
-### Search for a Record by scientific name
 
-    GET {0}/v2/search/?rq={rq}&limit={limit}
+
+---------
+
+### Search for a Record by scientific name 
+
+GET {0}/v2/search/?rq={rq}&limit={limit} 
+
 ```JSON
 {
   "limit": 5, 
   "rq": {
     "scientificname": "puma concolor"
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor"}&limit=5
+
+GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor"}&limit=5 
+
 ```JSON
 {
   "lastModified": "2015-03-09T00:00:00.000Z", 
@@ -636,23 +644,29 @@
       }
     }
   ]
-}
+} 
 ```
-###Search for a Record by scientific name, using POST (for large query strings)
-    POST {0}/v2/search/?limit={limit}
+
+
+---------
+
+### Search for a Record by scientific name, using POST (for large queries) 
+
+POST {0}/v2/search/?limit={limit} 
+
 ```JSON
 {
   "limit": 5
-}
+} 
 ```
-    POST http://beta-search.idigbio.org/v2/search/?limit=5
-```JSON
+
+POST http://beta-search.idigbio.org/v2/search/?limit=5 
+
 {
   "rq": {
     "scientificname": "puma concolor"
   }
 }
-```
 ```JSON
 {
   "lastModified": "2015-03-09T00:00:00.000Z", 
@@ -865,104 +879,106 @@
       }
     }, 
     {
-      "etag": "e429acaf1fc1ff4e116c93fc1a3101dccb45d16f", 
+      "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
       "data": {
-        "dwc:latestepochorhighestseries": "wisconsinan/holocene", 
+        "dwc:latestepochorhighestseries": "wisconsin mid", 
         "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1983-12-09", 
-        "dwc:highergeography": ";usa;nm;hidalgo;;;;", 
-        "dwc:enddayofyear": "343", 
-        "dwc:county": "hidalgo", 
+        "dwc:eventdate": "1970-06-26", 
+        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
+        "dwc:enddayofyear": "177", 
+        "dwc:county": "eddy", 
         "dwc:order": "carnivora", 
-        "dwc:maximumelevationinmeters": "1545", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-217", 
+        "dwc:maximumelevationinmeters": "1280", 
         "dcterms:language": "en", 
-        "dwc:day": "9", 
+        "dwc:day": "26", 
         "dwc:scientificname": "puma concolor", 
-        "dcterms:modified": "2013-12-23", 
+        "id": "urn:catalog:utep:fossils:5-217", 
+        "dcterms:modified": "2015-02-14", 
         "dwc:identifiedby": "harris, arthur h.", 
+        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
         "dwc:country": "united states", 
-        "dwc:year": "1983", 
+        "dwc:year": "1970", 
+        "dwc:genus": "puma", 
         "dwc:individualcount": "1", 
-        "dwc:nomenclaturalcode": "iczn", 
         "dwc:institutioncode": "utep", 
         "dwc:taxonrank": "species", 
         "dwc:continent": "north america", 
         "dwc:family": "felidae", 
-        "dwc:startdayofyear": "343", 
+        "dwc:nomenclaturalcode": "iczn", 
         "dwc:kingdom": "animalia", 
+        "dwc:startdayofyear": "177", 
         "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa; nm; hidalgo; u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
         "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:5689-2.001", 
-        "dwc:locality": "u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-217", 
+        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
         "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1545", 
+        "dwc:minimumelevationinmeters": "1280", 
         "dwc:class": "mammalia", 
-        "dwc:dynamicproperties": "minimumageinyearsbeforepresent: 0; maximumageinyearsbeforepresent: >39000", 
         "dcterms:type": "physicalobject", 
-        "dwc:genus": "puma", 
+        "dwc:locationremarks": "see site 22 for dry cave references.", 
         "dwc:specificepithet": "concolor", 
         "dwc:countrycode": "us", 
-        "dwc:month": "12", 
-        "dwc:recordedby": "harris, arthur h.", 
+        "dwc:month": "6", 
+        "dwc:recordedby": "wingo, ed m.", 
         "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsinan/holocene", 
+        "dwc:earliestepochorlowestseries": "wisconsin mid", 
         "dwc:occurrencestatus": "present", 
-        "dwc:occurrenceremarks": "original ahh id was ? panthera onca.", 
-        "dwc:preparations": "p/4.", 
-        "dwc:basisofrecord": "fossilspecimen", 
-        "dwc:verbatimelevation": "1545 m", 
+        "dwc:preparations": "distal end fibula.", 
+        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:verbatimelevation": "1280 m", 
         "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia:carnivora:felidae:felinae:puma", 
-        "dwc:catalognumber": "5689-2.001"
+        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
+        "dwc:catalognumber": "5-217"
       }, 
-      "uuid": "e2a14537-432a-43ee-8014-2a8b9d086fb6", 
-      "version": 0, 
+      "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
+      "version": 1, 
       "indexTerms": {
         "individualcount": 1, 
         "family": "felidae", 
         "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
         "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsinan/holocene", 
-        "county": "hidalgo", 
+        "earliestepochorlowestseries": "wisconsin mid", 
+        "county": "eddy", 
         "phylum": "chordata", 
-        "etag": "e429acaf1fc1ff4e116c93fc1a3101dccb45d16f", 
-        "catalognumber": "5689-2.001", 
-        "collector": "harris, arthur h.", 
-        "verbatimlocality": "usa; nm; hidalgo; u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
-        "uuid": "e2a14537-432a-43ee-8014-2a8b9d086fb6", 
+        "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
+        "catalognumber": "5-217", 
+        "collector": "wingo, ed m.", 
+        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
         "countrycode": "usa", 
         "dqs": 0.5178571428571429, 
         "specificepithet": "concolor", 
         "institutioncode": "utep", 
         "continent": "north america", 
-        "datecollected": "1983-12-09", 
-        "version": 0, 
-        "minelevation": 1545, 
+        "datecollected": "1970-06-26", 
+        "version": 1, 
+        "minelevation": 1280, 
         "hasImage": false, 
         "kingdom": "animalia", 
-        "maxelevation": 1545, 
-        "highertaxon": "mammalia:carnivora:felidae:felinae:puma", 
+        "maxelevation": 1280, 
+        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
         "class": "mammalia", 
         "commonname": "mountain lion", 
         "scientificname": "puma concolor", 
-        "locality": "u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
-        "datemodified": "2014-07-24", 
-        "occurrenceid": "urn:catalog:utep:fossils:5689-2.001", 
+        "locality": "sabertooth camel maze, dry cave; pecos river", 
+        "datemodified": "2015-02-22", 
+        "occurrenceid": "urn:catalog:utep:fossils:5-217", 
         "institutionid": "http://grbio.org/cool/gq95-3z97", 
         "country": "united states", 
-        "basisofrecord": "fossilspecimen", 
+        "basisofrecord": "preservedspecimen", 
         "collectioncode": "fossils", 
         "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsinan/holocene", 
+        "latestepochorhighestseries": "wisconsin mid", 
         "flags": [
           "idigbio_isocountrycode_added"
         ], 
         "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5689-2.001"
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-217"
         ], 
         "genus": "puma", 
-        "eventdate": "1983-12-09"
+        "eventdate": "1970-06-26"
       }
     }, 
     {
@@ -1069,113 +1085,116 @@
       }
     }, 
     {
-      "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
+      "etag": "f3521507c38e9bfb8b92ab05426f1faafeda2f39", 
       "data": {
-        "dwc:latestepochorhighestseries": "wisconsin mid", 
+        "dwc:latestepochorhighestseries": "wisconsinan mid", 
         "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1970-06-26", 
-        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
-        "dwc:enddayofyear": "177", 
+        "dwc:eventdate": "1973-04-28", 
+        "dwc:highergeography": ";usa;nm;eddy;;;;", 
+        "dwc:enddayofyear": "118", 
         "dwc:county": "eddy", 
         "dwc:order": "carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-217", 
         "dwc:maximumelevationinmeters": "1280", 
         "dcterms:language": "en", 
-        "dwc:day": "26", 
+        "dwc:day": "28", 
         "dwc:scientificname": "puma concolor", 
-        "id": "urn:catalog:utep:fossils:5-217", 
-        "dcterms:modified": "2015-02-14", 
+        "dcterms:modified": "2013-12-23", 
         "dwc:identifiedby": "harris, arthur h.", 
-        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
         "dwc:country": "united states", 
-        "dwc:year": "1970", 
-        "dwc:genus": "puma", 
+        "dwc:year": "1973", 
         "dwc:individualcount": "1", 
+        "dwc:nomenclaturalcode": "iczn", 
         "dwc:institutioncode": "utep", 
         "dwc:taxonrank": "species", 
         "dwc:continent": "north america", 
         "dwc:family": "felidae", 
-        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:startdayofyear": "118", 
         "dwc:kingdom": "animalia", 
-        "dwc:startdayofyear": "177", 
         "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "dwc:verbatimlocality": "usa; nm; eddy; room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
         "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-217", 
-        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:26-1340", 
+        "dwc:locality": "room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
         "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
         "dwc:minimumelevationinmeters": "1280", 
         "dwc:class": "mammalia", 
+        "dwc:dynamicproperties": "minimumageinyearsbeforepresent: 33590\u00b11500", 
         "dcterms:type": "physicalobject", 
-        "dwc:locationremarks": "see site 22 for dry cave references.", 
+        "dwc:genus": "puma", 
         "dwc:specificepithet": "concolor", 
         "dwc:countrycode": "us", 
-        "dwc:month": "6", 
-        "dwc:recordedby": "wingo, ed m.", 
+        "dwc:month": "4", 
+        "dwc:recordedby": "harris, arthur h.", 
         "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsin mid", 
+        "dwc:earliestepochorlowestseries": "wisconsinan mid", 
         "dwc:occurrencestatus": "present", 
-        "dwc:preparations": "distal end fibula.", 
-        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:preparations": "metacarpal.", 
+        "dwc:basisofrecord": "fossilspecimen", 
         "dwc:verbatimelevation": "1280 m", 
         "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
-        "dwc:catalognumber": "5-217"
+        "dwc:higherclassification": "mammalia:carnivora:felidae:felinae:puma", 
+        "dwc:catalognumber": "26-1340"
       }, 
-      "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
-      "version": 1, 
+      "uuid": "54933ae4-e9ba-4824-bfac-a40c91428cd2", 
+      "version": 0, 
       "indexTerms": {
         "individualcount": 1, 
         "family": "felidae", 
         "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
         "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsin mid", 
+        "earliestepochorlowestseries": "wisconsinan mid", 
         "county": "eddy", 
         "phylum": "chordata", 
-        "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
-        "catalognumber": "5-217", 
-        "collector": "wingo, ed m.", 
-        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
-        "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
+        "etag": "f3521507c38e9bfb8b92ab05426f1faafeda2f39", 
+        "catalognumber": "26-1340", 
+        "collector": "harris, arthur h.", 
+        "verbatimlocality": "usa; nm; eddy; room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
+        "uuid": "54933ae4-e9ba-4824-bfac-a40c91428cd2", 
         "countrycode": "usa", 
         "dqs": 0.5178571428571429, 
         "specificepithet": "concolor", 
         "institutioncode": "utep", 
         "continent": "north america", 
-        "datecollected": "1970-06-26", 
-        "version": 1, 
+        "datecollected": "1973-04-28", 
+        "version": 0, 
         "minelevation": 1280, 
         "hasImage": false, 
         "kingdom": "animalia", 
         "maxelevation": 1280, 
-        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
+        "highertaxon": "mammalia:carnivora:felidae:felinae:puma", 
         "class": "mammalia", 
         "commonname": "mountain lion", 
         "scientificname": "puma concolor", 
-        "locality": "sabertooth camel maze, dry cave; pecos river", 
-        "datemodified": "2015-02-22", 
-        "occurrenceid": "urn:catalog:utep:fossils:5-217", 
+        "locality": "room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
+        "datemodified": "2014-07-24", 
+        "occurrenceid": "urn:catalog:utep:fossils:26-1340", 
         "institutionid": "http://grbio.org/cool/gq95-3z97", 
         "country": "united states", 
-        "basisofrecord": "preservedspecimen", 
+        "basisofrecord": "fossilspecimen", 
         "collectioncode": "fossils", 
         "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsin mid", 
+        "latestepochorhighestseries": "wisconsinan mid", 
         "flags": [
           "idigbio_isocountrycode_added"
         ], 
         "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-217"
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:26-1340"
         ], 
         "genus": "puma", 
-        "eventdate": "1970-06-26"
+        "eventdate": "1973-04-28"
       }
     }
   ]
-}
+} 
 ```
-###Search for Records that have images
-    GET {0}/v2/search/?rq={rq}&limit={limit}
+
+
+---------
+
+### Search for a Records that have images 
+
+GET {0}/v2/search/?rq={rq}&limit={limit} 
+
 ```JSON
 {
   "limit": 5, 
@@ -1183,9 +1202,11 @@
     "scientificname": "puma concolor", 
     "hasImage": true
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5
+
+GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5 
+
 ```JSON
 {
   "lastModified": "1970-01-01T00:00:00.000Z", 
@@ -1309,10 +1330,16 @@
       }
     }
   ]
-}
+} 
 ```
-### Search for Media Records by record property
-    GET {0}/v2/media/?rq={rq}&limit={limit}
+
+
+---------
+
+### Search for a MediaRecords by record property 
+
+GET {0}/v2/media/?rq={rq}&limit={limit} 
+
 ```JSON
 {
   "limit": 5, 
@@ -1320,9 +1347,11 @@
     "scientificname": "puma concolor", 
     "hasImage": true
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/media/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5
+
+GET http://beta-search.idigbio.org/v2/media/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5 
+
 ```JSON
 {
   "lastModified": "2014-08-11T00:00:00.000Z", 
@@ -1356,20 +1385,27 @@
       }
     }
   ]
-}
+} 
 ```
-### Create a heat map for a scientific name
-    GET {0}/v2/mapping/?rq={rq}&type={type}
+
+
+---------
+
+### Create a heat map for a scientific name 
+
+GET {0}/v2/mapping/?rq={rq}&type={type} 
+
 ```JSON
 {
   "type": "geohash", 
   "rq": {
     "genus": "acer"
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=geohash
-```JSON
+
+GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=geohash 
+
 {
   "tiles": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/{z}/{x}/{y}.png", 
   "attribution": "Removed for Brevity", 
@@ -1392,23 +1428,25 @@
   "itemCount": 6016, 
   "shortCode": "rqD0oP1y"
 }
-```
-Example:
+See 5.png for example map return
 
-[[5.png]]
+---------
 
-### Create a point map for a scientific name
-    GET {0}/v2/mapping/?rq={rq}&type={type}
+### Create a point map for a scientific name 
+
+GET {0}/v2/mapping/?rq={rq}&type={type} 
+
 ```JSON
 {
   "type": "points", 
   "rq": {
     "genus": "acer"
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=points
-```JSON
+
+GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=points 
+
 {
   "tiles": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/{z}/{x}/{y}.png", 
   "attribution": "Removed for Brevity", 
@@ -1431,13 +1469,14 @@ Example:
   "itemCount": 6016, 
   "shortCode": "nyNLpkNA"
 }
-```
-Example:
+See 6.png for example map return
 
-[[6.png]]
+---------
 
-### Create a summary of kingdom and phylum data
-    GET {0}/v2/summary/top/basic/?fields={fields}
+### Create a summary of kingdom and phylum data 
+
+GET {0}/v2/summary/top/records/?fields={fields} 
+
 ```JSON
 {
   "count": 10, 
@@ -1445,9 +1484,11 @@ Example:
     "kingdom", 
     "phylum"
   ]
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/summary/top/basic/?fields=["kingdom", "phylum"]
+
+GET http://beta-search.idigbio.org/v2/summary/top/records/?fields=["kingdom", "phylum"] 
+
 ```JSON
 {
   "itemCount": 26517552, 
@@ -1483,97 +1524,234 @@ Example:
       "itemCount": 33085
     }
   }
-}
+} 
 ```
-### Get the number of Records for a search by scientific name
-    GET {0}/v2/summary/count/basic/?rq={rq}
+
+
+---------
+
+### Get the number of Records for a search by scientific name 
+
+GET {0}/v2/summary/count/records/?rq={rq} 
+
 ```JSON
 {
   "rq": {
     "scientificname": "puma concolor"
   }
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/summary/count/basic/?rq={"scientificname": "puma concolor"}
+
+GET http://beta-search.idigbio.org/v2/summary/count/records/?rq={"scientificname": "puma concolor"} 
+
 ```JSON
 {
   "itemCount": 1706
-}
+} 
 ```
-###Get the number of Media Records for a search by record property
-    GET {0}/v2/summary/count/media/?rq={rq}
+
+
+---------
+
+### Get the number of MediaRecords for a search by record property 
+
+GET {0}/v2/summary/count/media/?rq={rq} 
+
 ```JSON
 {
   "rq": {
     "scientificname": "puma concolor"
   }
-}
-    GET http://beta-search.idigbio.org/v2/summary/count/media/?rq={"scientificname": "puma concolor"}
+} 
+```
+
+GET http://beta-search.idigbio.org/v2/summary/count/media/?rq={"scientificname": "puma concolor"} 
+
 ```JSON
 {
   "itemCount": 1
-}
+} 
 ```
-### Get the histogram of Collection Dates for a search by record property, for the last 10 years
-    GET {0}/v2/summary/datehist/?rq={rq}&fields={fields}&minDate={minDate}
+
+
+---------
+
+### Get the histogram of Collection Dates for a search by record property, for the last 10 years 
+
+GET {0}/v2/summary/datehist/?rq={rq}&top_fields={top_fields}&minDate={minDate} 
+
 ```JSON
 {
-  "fields": [
+  "top_fields": [
     "institutioncode"
   ], 
   "rq": {
     "scientificname": "puma concolor"
   }, 
   "minDate": "2005-01-01"
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/summary/datehist/?rq={"scientificname": "puma concolor"}&fields=["institutioncode"]&minDate=2005-01-01
+
+GET http://beta-search.idigbio.org/v2/summary/datehist/?rq={"scientificname": "puma concolor"}&top_fields=["institutioncode"]&minDate=2005-01-01 
+
 ```JSON
 {
   "dates": {
     "2012-01-01": {
+      "institutioncode": {
+        "utep": {
+          "itemCount": 2
+        }, 
+        "flmnh": {
+          "itemCount": 17
+        }, 
+        "msb": {
+          "itemCount": 63
+        }
+      }, 
       "itemCount": 82
     }, 
     "2006-01-01": {
+      "institutioncode": {
+        "dmns": {
+          "itemCount": 3
+        }, 
+        "flmnh": {
+          "itemCount": 12
+        }, 
+        "msb": {
+          "itemCount": 14
+        }
+      }, 
       "itemCount": 29
     }, 
     "2010-01-01": {
+      "institutioncode": {
+        "flmnh": {
+          "itemCount": 10
+        }, 
+        "msb": {
+          "itemCount": 1
+        }
+      }, 
       "itemCount": 11
     }, 
     "2009-01-01": {
+      "institutioncode": {
+        "flmnh": {
+          "itemCount": 15
+        }, 
+        "msb": {
+          "itemCount": 2
+        }
+      }, 
       "itemCount": 17
     }, 
     "2005-01-01": {
+      "institutioncode": {
+        "flmnh": {
+          "itemCount": 11
+        }, 
+        "msb": {
+          "itemCount": 13
+        }, 
+        "crcm": {
+          "itemCount": 1
+        }
+      }, 
       "itemCount": 25
     }, 
     "2007-01-01": {
+      "institutioncode": {
+        "flmnh": {
+          "itemCount": 20
+        }, 
+        "msb": {
+          "itemCount": 5
+        }
+      }, 
       "itemCount": 25
     }, 
     "2013-01-01": {
+      "institutioncode": {
+        "utep": {
+          "itemCount": 3
+        }, 
+        "flmnh": {
+          "itemCount": 12
+        }, 
+        "msb": {
+          "itemCount": 1
+        }
+      }, 
       "itemCount": 16
     }, 
     "2008-01-01": {
+      "institutioncode": {
+        "cas": {
+          "itemCount": 1
+        }, 
+        "sbmnh": {
+          "itemCount": 1
+        }, 
+        "flmnh": {
+          "itemCount": 17
+        }, 
+        "msb": {
+          "itemCount": 3
+        }, 
+        "nysm": {
+          "itemCount": 1
+        }
+      }, 
       "itemCount": 23
     }, 
     "2011-01-01": {
+      "institutioncode": {
+        "utep": {
+          "itemCount": 4
+        }, 
+        "flmnh": {
+          "itemCount": 18
+        }, 
+        "msb": {
+          "itemCount": 99
+        }, 
+        "nysm": {
+          "itemCount": 1
+        }
+      }, 
       "itemCount": 122
     }, 
     "2015-01-01": {
+      "institutioncode": {
+        "dmns": {
+          "itemCount": 2
+        }
+      }, 
       "itemCount": 2
     }
   }, 
   "itemCount": 1706, 
   "rangeCount": 352
-}
+} 
 ```
-### Get the list of available fields for the record type
-    GET {0}/v2/meta/fields/{type}
+
+
+---------
+
+### Get the list of available fields for the record type 
+
+GET {0}/v2/meta/fields/{type} 
+
 ```JSON
 {
   "type": "records"
-}
+} 
 ```
-    GET http://beta-search.idigbio.org/v2/meta/fields/records
+
+GET http://beta-search.idigbio.org/v2/meta/fields/records 
+
 ```JSON
 {
   "individualcount": {
@@ -1635,6 +1813,18 @@ Example:
   "earliestepochorlowestseries": {
     "fieldName": "earliestepochorlowestseries", 
     "type": "string"
+  }, 
+  "query": {
+    "filtered": {
+      "filter": {
+        "missing": {
+          "field": {
+            "fieldName": "query.filtered.filter.missing.field", 
+            "type": "string"
+          }
+        }
+      }
+    }
   }, 
   "latestperiodorhighestsystem": {
     "fieldName": "latestperiodorhighestsystem", 
@@ -1840,8 +2030,8 @@ Example:
         "fieldName": "data.idigbio:data.dwc:lifeStage", 
         "type": "string"
       }, 
-      "idigbio:associatedFamily": {
-        "fieldName": "data.idigbio:data.idigbio:associatedFamily", 
+      "dwc:taxonomicStatus": {
+        "fieldName": "data.idigbio:data.dwc:taxonomicStatus", 
         "type": "string"
       }, 
       "inhs:juv_females": {
@@ -2034,6 +2224,10 @@ Example:
       }, 
       "dwc:dateIdentified": {
         "fieldName": "data.idigbio:data.dwc:dateIdentified", 
+        "type": "string"
+      }, 
+      "idigbio:associatedFamily": {
+        "fieldName": "data.idigbio:data.idigbio:associatedFamily", 
         "type": "string"
       }, 
       "dwc:informationWithheld": {
@@ -2854,5 +3048,5 @@ Example:
     "fieldName": "eventdate", 
     "type": "string"
   }
-}
+} 
 ```
