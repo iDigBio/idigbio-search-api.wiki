@@ -123,8 +123,550 @@ GET {0}/v2/search/?rq={rq}&limit={limit}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor"}&limit=5 
+GET http://beta-search.idigbio.org/v2/search/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5 
 
+```JSON
+{
+  "lastModified": "2015-03-09T00:00:00.000Z", 
+  "itemCount": 1706, 
+  "attribution": "Removed for Brevity", 
+  "items": [
+    {
+      "etag": "8ce4ef4053840c277cd851ad6c1f205a4363f1b2", 
+      "data": {
+        "dwc:latestepochorhighestseries": "wisconsinan", 
+        "dwc:stateprovince": "new mexico", 
+        "dwc:eventdate": "1988-06-02", 
+        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
+        "dwc:enddayofyear": "154", 
+        "dwc:county": "eddy", 
+        "dwc:order": "carnivora", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=119-33-", 
+        "dwc:maximumelevationinmeters": "1280", 
+        "dcterms:language": "en", 
+        "dwc:day": "2", 
+        "dwc:scientificname": "puma concolor", 
+        "id": "urn:catalog:utep:fossils:119-33-", 
+        "dcterms:modified": "2015-02-14", 
+        "dwc:startdayofyear": "154", 
+        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
+        "dwc:country": "united states", 
+        "dwc:year": "1988", 
+        "dwc:individualcount": "1", 
+        "dwc:institutioncode": "utep", 
+        "dwc:taxonrank": "species", 
+        "dwc:continent": "north america", 
+        "dwc:family": "felidae", 
+        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:kingdom": "animalia", 
+        "dwc:collectioncode": "fossils", 
+        "dwc:verbatimlocality": "usa | nm | eddy | algerita blossom cave; pecos river", 
+        "dwc:phylum": "chordata", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:119-33-", 
+        "dwc:locality": "algerita blossom cave; pecos river", 
+        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "dwc:minimumelevationinmeters": "1280", 
+        "dwc:class": "mammalia", 
+        "dcterms:type": "physicalobject", 
+        "dwc:genus": "puma", 
+        "dwc:specificepithet": "concolor", 
+        "dwc:countrycode": "us", 
+        "dwc:month": "6", 
+        "dwc:recordedby": "harris, arthur h.", 
+        "dwc:vernacularname": "mountain lion", 
+        "dwc:earliestepochorlowestseries": "wisconsinan", 
+        "dwc:occurrencestatus": "present", 
+        "dwc:occurrenceremarks": "basis for ? \"panthera\" id in harris 1993c.", 
+        "dwc:preparations": "distal four-fifths metatarsal.", 
+        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:verbatimelevation": "1280 m", 
+        "dwc:establishmentmeans": "native", 
+        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
+        "dwc:catalognumber": "119-33-"
+      }, 
+      "uuid": "226a8e59-02a1-4907-8ed3-e19e8b26bf96", 
+      "version": 0, 
+      "indexTerms": {
+        "individualcount": 1, 
+        "family": "felidae", 
+        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
+        "stateprovince": "new mexico", 
+        "earliestepochorlowestseries": "wisconsinan", 
+        "county": "eddy", 
+        "phylum": "chordata", 
+        "etag": "8ce4ef4053840c277cd851ad6c1f205a4363f1b2", 
+        "catalognumber": "119-33-", 
+        "collector": "harris, arthur h.", 
+        "verbatimlocality": "usa | nm | eddy | algerita blossom cave; pecos river", 
+        "uuid": "226a8e59-02a1-4907-8ed3-e19e8b26bf96", 
+        "countrycode": "usa", 
+        "dqs": 0.5178571428571429, 
+        "specificepithet": "concolor", 
+        "institutioncode": "utep", 
+        "continent": "north america", 
+        "datecollected": "1988-06-02", 
+        "version": 0, 
+        "minelevation": 1280, 
+        "hasImage": false, 
+        "kingdom": "animalia", 
+        "maxelevation": 1280, 
+        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
+        "class": "mammalia", 
+        "commonname": "mountain lion", 
+        "scientificname": "puma concolor", 
+        "locality": "algerita blossom cave; pecos river", 
+        "datemodified": "2015-02-22", 
+        "occurrenceid": "urn:catalog:utep:fossils:119-33-", 
+        "institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "country": "united states", 
+        "basisofrecord": "preservedspecimen", 
+        "collectioncode": "fossils", 
+        "order": "carnivora", 
+        "latestepochorhighestseries": "wisconsinan", 
+        "flags": [
+          "idigbio_isocountrycode_added"
+        ], 
+        "recordids": [
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:119-33-"
+        ], 
+        "genus": "puma", 
+        "eventdate": "1988-06-02"
+      }
+    }, 
+    {
+      "etag": "0878ac9f2dad7174d818882c7e39e6cdf32a0af7", 
+      "data": {
+        "dwc:latestepochorhighestseries": "wisconsin mid", 
+        "dwc:stateprovince": "new mexico", 
+        "dwc:eventdate": "1968-04-11", 
+        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
+        "dwc:enddayofyear": "102", 
+        "dwc:county": "eddy", 
+        "dwc:order": "carnivora", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-298", 
+        "dwc:maximumelevationinmeters": "1280", 
+        "dcterms:language": "en", 
+        "dwc:day": "11", 
+        "dwc:scientificname": "puma concolor", 
+        "id": "urn:catalog:utep:fossils:5-298", 
+        "dcterms:modified": "2015-02-14", 
+        "dwc:identifiedby": "harris, arthur h.", 
+        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
+        "dwc:country": "united states", 
+        "dwc:year": "1968", 
+        "dwc:genus": "puma", 
+        "dwc:individualcount": "1", 
+        "dwc:institutioncode": "utep", 
+        "dwc:taxonrank": "species", 
+        "dwc:continent": "north america", 
+        "dwc:family": "felidae", 
+        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:kingdom": "animalia", 
+        "dwc:startdayofyear": "102", 
+        "dwc:collectioncode": "fossils", 
+        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "dwc:phylum": "chordata", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-298", 
+        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
+        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "dwc:minimumelevationinmeters": "1280", 
+        "dwc:class": "mammalia", 
+        "dcterms:type": "physicalobject", 
+        "dwc:locationremarks": "see site 22 for dry cave references.", 
+        "dwc:specificepithet": "concolor", 
+        "dwc:countrycode": "us", 
+        "dwc:month": "4", 
+        "dwc:recordedby": "harris, arthur h. (van goebel)", 
+        "dwc:vernacularname": "mountain lion", 
+        "dwc:earliestepochorlowestseries": "wisconsin mid", 
+        "dwc:occurrencestatus": "present", 
+        "dwc:preparations": "mc i r", 
+        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:verbatimelevation": "1280 m", 
+        "dwc:establishmentmeans": "native", 
+        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
+        "dwc:catalognumber": "5-298"
+      }, 
+      "uuid": "bc5510a4-4cc5-4731-a023-8827fdf58e61", 
+      "version": 1, 
+      "indexTerms": {
+        "individualcount": 1, 
+        "family": "felidae", 
+        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
+        "stateprovince": "new mexico", 
+        "earliestepochorlowestseries": "wisconsin mid", 
+        "county": "eddy", 
+        "phylum": "chordata", 
+        "etag": "0878ac9f2dad7174d818882c7e39e6cdf32a0af7", 
+        "catalognumber": "5-298", 
+        "collector": "harris, arthur h. (van goebel)", 
+        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "uuid": "bc5510a4-4cc5-4731-a023-8827fdf58e61", 
+        "countrycode": "usa", 
+        "dqs": 0.5178571428571429, 
+        "specificepithet": "concolor", 
+        "institutioncode": "utep", 
+        "continent": "north america", 
+        "datecollected": "1968-04-11", 
+        "version": 1, 
+        "minelevation": 1280, 
+        "hasImage": false, 
+        "kingdom": "animalia", 
+        "maxelevation": 1280, 
+        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
+        "class": "mammalia", 
+        "commonname": "mountain lion", 
+        "scientificname": "puma concolor", 
+        "locality": "sabertooth camel maze, dry cave; pecos river", 
+        "datemodified": "2015-02-22", 
+        "occurrenceid": "urn:catalog:utep:fossils:5-298", 
+        "institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "country": "united states", 
+        "basisofrecord": "preservedspecimen", 
+        "collectioncode": "fossils", 
+        "order": "carnivora", 
+        "latestepochorhighestseries": "wisconsin mid", 
+        "flags": [
+          "idigbio_isocountrycode_added"
+        ], 
+        "recordids": [
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-298"
+        ], 
+        "genus": "puma", 
+        "eventdate": "1968-04-11"
+      }
+    }, 
+    {
+      "etag": "e429acaf1fc1ff4e116c93fc1a3101dccb45d16f", 
+      "data": {
+        "dwc:latestepochorhighestseries": "wisconsinan/holocene", 
+        "dwc:stateprovince": "new mexico", 
+        "dwc:eventdate": "1983-12-09", 
+        "dwc:highergeography": ";usa;nm;hidalgo;;;;", 
+        "dwc:enddayofyear": "343", 
+        "dwc:county": "hidalgo", 
+        "dwc:order": "carnivora", 
+        "dwc:maximumelevationinmeters": "1545", 
+        "dcterms:language": "en", 
+        "dwc:day": "9", 
+        "dwc:scientificname": "puma concolor", 
+        "dcterms:modified": "2013-12-23", 
+        "dwc:identifiedby": "harris, arthur h.", 
+        "dwc:country": "united states", 
+        "dwc:year": "1983", 
+        "dwc:individualcount": "1", 
+        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:institutioncode": "utep", 
+        "dwc:taxonrank": "species", 
+        "dwc:continent": "north america", 
+        "dwc:family": "felidae", 
+        "dwc:startdayofyear": "343", 
+        "dwc:kingdom": "animalia", 
+        "dwc:collectioncode": "fossils", 
+        "dwc:verbatimlocality": "usa; nm; hidalgo; u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "dwc:phylum": "chordata", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:5689-2.001", 
+        "dwc:locality": "u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "dwc:minimumelevationinmeters": "1545", 
+        "dwc:class": "mammalia", 
+        "dwc:dynamicproperties": "minimumageinyearsbeforepresent: 0; maximumageinyearsbeforepresent: >39000", 
+        "dcterms:type": "physicalobject", 
+        "dwc:genus": "puma", 
+        "dwc:specificepithet": "concolor", 
+        "dwc:countrycode": "us", 
+        "dwc:month": "12", 
+        "dwc:recordedby": "harris, arthur h.", 
+        "dwc:vernacularname": "mountain lion", 
+        "dwc:earliestepochorlowestseries": "wisconsinan/holocene", 
+        "dwc:occurrencestatus": "present", 
+        "dwc:occurrenceremarks": "original ahh id was ? panthera onca.", 
+        "dwc:preparations": "p/4.", 
+        "dwc:basisofrecord": "fossilspecimen", 
+        "dwc:verbatimelevation": "1545 m", 
+        "dwc:establishmentmeans": "native", 
+        "dwc:higherclassification": "mammalia:carnivora:felidae:felinae:puma", 
+        "dwc:catalognumber": "5689-2.001"
+      }, 
+      "uuid": "e2a14537-432a-43ee-8014-2a8b9d086fb6", 
+      "version": 0, 
+      "indexTerms": {
+        "individualcount": 1, 
+        "family": "felidae", 
+        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
+        "stateprovince": "new mexico", 
+        "earliestepochorlowestseries": "wisconsinan/holocene", 
+        "county": "hidalgo", 
+        "phylum": "chordata", 
+        "etag": "e429acaf1fc1ff4e116c93fc1a3101dccb45d16f", 
+        "catalognumber": "5689-2.001", 
+        "collector": "harris, arthur h.", 
+        "verbatimlocality": "usa; nm; hidalgo; u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "uuid": "e2a14537-432a-43ee-8014-2a8b9d086fb6", 
+        "countrycode": "usa", 
+        "dqs": 0.5178571428571429, 
+        "specificepithet": "concolor", 
+        "institutioncode": "utep", 
+        "continent": "north america", 
+        "datecollected": "1983-12-09", 
+        "version": 0, 
+        "minelevation": 1545, 
+        "hasImage": false, 
+        "kingdom": "animalia", 
+        "maxelevation": 1545, 
+        "highertaxon": "mammalia:carnivora:felidae:felinae:puma", 
+        "class": "mammalia", 
+        "commonname": "mountain lion", 
+        "scientificname": "puma concolor", 
+        "locality": "u-bar cave, la 5689, apparently ownership transferred to blm. with transfer to blm, am reverting to straight cataloging system rather than mnm system except where grid.specimen number already established under one of my field number. this starts with cat. no. 172...grid system map saved in database cat 7 folder as u-bargrid.pdf.., internal - playas valley", 
+        "datemodified": "2014-07-24", 
+        "occurrenceid": "urn:catalog:utep:fossils:5689-2.001", 
+        "institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "country": "united states", 
+        "basisofrecord": "fossilspecimen", 
+        "collectioncode": "fossils", 
+        "order": "carnivora", 
+        "latestepochorhighestseries": "wisconsinan/holocene", 
+        "flags": [
+          "idigbio_isocountrycode_added"
+        ], 
+        "recordids": [
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5689-2.001"
+        ], 
+        "genus": "puma", 
+        "eventdate": "1983-12-09"
+      }
+    }, 
+    {
+      "etag": "f99177aa21515b5ac23213659d10fdc49f8d89b4", 
+      "data": {
+        "dwc:latestepochorhighestseries": "pleistocene", 
+        "dwc:stateprovince": "texas", 
+        "dwc:eventdate": "2011-06-20", 
+        "dwc:highergeography": "| usa | tx | hudspeth |  |  |  |", 
+        "dwc:enddayofyear": "171", 
+        "dwc:county": "hudspeth", 
+        "dwc:order": "carnivora", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=107-684-", 
+        "dwc:maximumelevationinmeters": "1645", 
+        "dcterms:language": "en", 
+        "dwc:day": "20", 
+        "dwc:scientificname": "puma concolor", 
+        "id": "urn:catalog:utep:fossils:107-684-", 
+        "dcterms:modified": "2015-02-14", 
+        "dwc:identifiedby": "harris, arthur h.", 
+        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
+        "dwc:country": "united states", 
+        "dwc:year": "2011", 
+        "dwc:genus": "puma", 
+        "dwc:individualcount": "1", 
+        "dwc:institutioncode": "utep", 
+        "dwc:taxonrank": "species", 
+        "dwc:continent": "north america", 
+        "dwc:family": "felidae", 
+        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:kingdom": "animalia", 
+        "dwc:startdayofyear": "171", 
+        "dwc:collectioncode": "fossils", 
+        "dwc:verbatimlocality": "usa | tx | hudspeth | sierra diablo cave; rio grande", 
+        "dwc:phylum": "chordata", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:107-684-", 
+        "dwc:locality": "sierra diablo cave; rio grande", 
+        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "dwc:minimumelevationinmeters": "1645", 
+        "dwc:class": "mammalia", 
+        "dcterms:type": "physicalobject", 
+        "dwc:locationremarks": "e-mail received 18 dec. 2006: my name is sterling gill.  my husband's family owns the circle ranch outside van horn, tx.  decades ago a dr. william s. strain did a small dig on the ranch in one of the caves on the property.  according to our ranch foreman", 
+        "dwc:specificepithet": "concolor", 
+        "dwc:countrycode": "us", 
+        "dwc:month": "6", 
+        "dwc:recordedby": "utep archaeology", 
+        "dwc:vernacularname": "mountain lion", 
+        "dwc:earliestepochorlowestseries": "pleistocene", 
+        "dwc:occurrencestatus": "present", 
+        "dwc:preparations": "l navicular.", 
+        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:verbatimelevation": "1645 m", 
+        "dwc:establishmentmeans": "native", 
+        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
+        "dwc:catalognumber": "107-684-"
+      }, 
+      "uuid": "c20391a7-3fc7-4c27-b103-63a0db55f9bd", 
+      "version": 0, 
+      "indexTerms": {
+        "individualcount": 1, 
+        "family": "felidae", 
+        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
+        "stateprovince": "texas", 
+        "earliestepochorlowestseries": "pleistocene", 
+        "county": "hudspeth", 
+        "phylum": "chordata", 
+        "etag": "f99177aa21515b5ac23213659d10fdc49f8d89b4", 
+        "catalognumber": "107-684-", 
+        "collector": "utep archaeology", 
+        "verbatimlocality": "usa | tx | hudspeth | sierra diablo cave; rio grande", 
+        "uuid": "c20391a7-3fc7-4c27-b103-63a0db55f9bd", 
+        "countrycode": "usa", 
+        "dqs": 0.5178571428571429, 
+        "specificepithet": "concolor", 
+        "institutioncode": "utep", 
+        "continent": "north america", 
+        "datecollected": "2011-06-20", 
+        "version": 0, 
+        "minelevation": 1645, 
+        "hasImage": false, 
+        "kingdom": "animalia", 
+        "maxelevation": 1645, 
+        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
+        "class": "mammalia", 
+        "commonname": "mountain lion", 
+        "scientificname": "puma concolor", 
+        "locality": "sierra diablo cave; rio grande", 
+        "datemodified": "2015-02-22", 
+        "occurrenceid": "urn:catalog:utep:fossils:107-684-", 
+        "institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "country": "united states", 
+        "basisofrecord": "preservedspecimen", 
+        "collectioncode": "fossils", 
+        "order": "carnivora", 
+        "latestepochorhighestseries": "pleistocene", 
+        "flags": [
+          "idigbio_isocountrycode_added"
+        ], 
+        "recordids": [
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:107-684-"
+        ], 
+        "genus": "puma", 
+        "eventdate": "2011-06-20"
+      }
+    }, 
+    {
+      "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
+      "data": {
+        "dwc:latestepochorhighestseries": "wisconsin mid", 
+        "dwc:stateprovince": "new mexico", 
+        "dwc:eventdate": "1970-06-26", 
+        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
+        "dwc:enddayofyear": "177", 
+        "dwc:county": "eddy", 
+        "dwc:order": "carnivora", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-217", 
+        "dwc:maximumelevationinmeters": "1280", 
+        "dcterms:language": "en", 
+        "dwc:day": "26", 
+        "dwc:scientificname": "puma concolor", 
+        "id": "urn:catalog:utep:fossils:5-217", 
+        "dcterms:modified": "2015-02-14", 
+        "dwc:identifiedby": "harris, arthur h.", 
+        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
+        "dwc:country": "united states", 
+        "dwc:year": "1970", 
+        "dwc:genus": "puma", 
+        "dwc:individualcount": "1", 
+        "dwc:institutioncode": "utep", 
+        "dwc:taxonrank": "species", 
+        "dwc:continent": "north america", 
+        "dwc:family": "felidae", 
+        "dwc:nomenclaturalcode": "iczn", 
+        "dwc:kingdom": "animalia", 
+        "dwc:startdayofyear": "177", 
+        "dwc:collectioncode": "fossils", 
+        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "dwc:phylum": "chordata", 
+        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-217", 
+        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
+        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "dwc:minimumelevationinmeters": "1280", 
+        "dwc:class": "mammalia", 
+        "dcterms:type": "physicalobject", 
+        "dwc:locationremarks": "see site 22 for dry cave references.", 
+        "dwc:specificepithet": "concolor", 
+        "dwc:countrycode": "us", 
+        "dwc:month": "6", 
+        "dwc:recordedby": "wingo, ed m.", 
+        "dwc:vernacularname": "mountain lion", 
+        "dwc:earliestepochorlowestseries": "wisconsin mid", 
+        "dwc:occurrencestatus": "present", 
+        "dwc:preparations": "distal end fibula.", 
+        "dwc:basisofrecord": "preservedspecimen", 
+        "dwc:verbatimelevation": "1280 m", 
+        "dwc:establishmentmeans": "native", 
+        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
+        "dwc:catalognumber": "5-217"
+      }, 
+      "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
+      "version": 1, 
+      "indexTerms": {
+        "individualcount": 1, 
+        "family": "felidae", 
+        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
+        "stateprovince": "new mexico", 
+        "earliestepochorlowestseries": "wisconsin mid", 
+        "county": "eddy", 
+        "phylum": "chordata", 
+        "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
+        "catalognumber": "5-217", 
+        "collector": "wingo, ed m.", 
+        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
+        "countrycode": "usa", 
+        "dqs": 0.5178571428571429, 
+        "specificepithet": "concolor", 
+        "institutioncode": "utep", 
+        "continent": "north america", 
+        "datecollected": "1970-06-26", 
+        "version": 1, 
+        "minelevation": 1280, 
+        "hasImage": false, 
+        "kingdom": "animalia", 
+        "maxelevation": 1280, 
+        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
+        "class": "mammalia", 
+        "commonname": "mountain lion", 
+        "scientificname": "puma concolor", 
+        "locality": "sabertooth camel maze, dry cave; pecos river", 
+        "datemodified": "2015-02-22", 
+        "occurrenceid": "urn:catalog:utep:fossils:5-217", 
+        "institutionid": "http://grbio.org/cool/gq95-3z97", 
+        "country": "united states", 
+        "basisofrecord": "preservedspecimen", 
+        "collectioncode": "fossils", 
+        "order": "carnivora", 
+        "latestepochorhighestseries": "wisconsin mid", 
+        "flags": [
+          "idigbio_isocountrycode_added"
+        ], 
+        "recordids": [
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-217"
+        ], 
+        "genus": "puma", 
+        "eventdate": "1970-06-26"
+      }
+    }
+  ]
+} 
+```
+
+
+---------
+
+### Search for a Record by scientific name, using POST (for large queries) 
+
+POST {0}/v2/search/?limit={limit} 
+
+```JSON
+{
+  "limit": 5
+} 
+```
+
+POST http://beta-search.idigbio.org/v2/search/?limit=5 
+
+{
+  "rq": {
+    "scientificname": "puma concolor"
+  }
+}
 ```JSON
 {
   "lastModified": "2015-03-09T00:00:00.000Z", 
@@ -650,547 +1192,6 @@ GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concol
 
 ---------
 
-### Search for a Record by scientific name, using POST (for large queries) 
-
-POST {0}/v2/search/?limit={limit} 
-
-```JSON
-{
-  "limit": 5
-} 
-```
-
-POST http://beta-search.idigbio.org/v2/search/?limit=5 
-
-{
-  "rq": {
-    "scientificname": "puma concolor"
-  }
-}
-```JSON
-{
-  "lastModified": "2015-03-09T00:00:00.000Z", 
-  "itemCount": 1706, 
-  "attribution": "Removed for Brevity", 
-  "items": [
-    {
-      "etag": "8ce4ef4053840c277cd851ad6c1f205a4363f1b2", 
-      "data": {
-        "dwc:latestepochorhighestseries": "wisconsinan", 
-        "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1988-06-02", 
-        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
-        "dwc:enddayofyear": "154", 
-        "dwc:county": "eddy", 
-        "dwc:order": "carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=119-33-", 
-        "dwc:maximumelevationinmeters": "1280", 
-        "dcterms:language": "en", 
-        "dwc:day": "2", 
-        "dwc:scientificname": "puma concolor", 
-        "id": "urn:catalog:utep:fossils:119-33-", 
-        "dcterms:modified": "2015-02-14", 
-        "dwc:startdayofyear": "154", 
-        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
-        "dwc:country": "united states", 
-        "dwc:year": "1988", 
-        "dwc:individualcount": "1", 
-        "dwc:institutioncode": "utep", 
-        "dwc:taxonrank": "species", 
-        "dwc:continent": "north america", 
-        "dwc:family": "felidae", 
-        "dwc:nomenclaturalcode": "iczn", 
-        "dwc:kingdom": "animalia", 
-        "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa | nm | eddy | algerita blossom cave; pecos river", 
-        "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:119-33-", 
-        "dwc:locality": "algerita blossom cave; pecos river", 
-        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1280", 
-        "dwc:class": "mammalia", 
-        "dcterms:type": "physicalobject", 
-        "dwc:genus": "puma", 
-        "dwc:specificepithet": "concolor", 
-        "dwc:countrycode": "us", 
-        "dwc:month": "6", 
-        "dwc:recordedby": "harris, arthur h.", 
-        "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsinan", 
-        "dwc:occurrencestatus": "present", 
-        "dwc:occurrenceremarks": "basis for ? \"panthera\" id in harris 1993c.", 
-        "dwc:preparations": "distal four-fifths metatarsal.", 
-        "dwc:basisofrecord": "preservedspecimen", 
-        "dwc:verbatimelevation": "1280 m", 
-        "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
-        "dwc:catalognumber": "119-33-"
-      }, 
-      "uuid": "226a8e59-02a1-4907-8ed3-e19e8b26bf96", 
-      "version": 0, 
-      "indexTerms": {
-        "individualcount": 1, 
-        "family": "felidae", 
-        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
-        "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsinan", 
-        "county": "eddy", 
-        "phylum": "chordata", 
-        "etag": "8ce4ef4053840c277cd851ad6c1f205a4363f1b2", 
-        "catalognumber": "119-33-", 
-        "collector": "harris, arthur h.", 
-        "verbatimlocality": "usa | nm | eddy | algerita blossom cave; pecos river", 
-        "uuid": "226a8e59-02a1-4907-8ed3-e19e8b26bf96", 
-        "countrycode": "usa", 
-        "dqs": 0.5178571428571429, 
-        "specificepithet": "concolor", 
-        "institutioncode": "utep", 
-        "continent": "north america", 
-        "datecollected": "1988-06-02", 
-        "version": 0, 
-        "minelevation": 1280, 
-        "hasImage": false, 
-        "kingdom": "animalia", 
-        "maxelevation": 1280, 
-        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
-        "class": "mammalia", 
-        "commonname": "mountain lion", 
-        "scientificname": "puma concolor", 
-        "locality": "algerita blossom cave; pecos river", 
-        "datemodified": "2015-02-22", 
-        "occurrenceid": "urn:catalog:utep:fossils:119-33-", 
-        "institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "country": "united states", 
-        "basisofrecord": "preservedspecimen", 
-        "collectioncode": "fossils", 
-        "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsinan", 
-        "flags": [
-          "idigbio_isocountrycode_added"
-        ], 
-        "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:119-33-"
-        ], 
-        "genus": "puma", 
-        "eventdate": "1988-06-02"
-      }
-    }, 
-    {
-      "etag": "0878ac9f2dad7174d818882c7e39e6cdf32a0af7", 
-      "data": {
-        "dwc:latestepochorhighestseries": "wisconsin mid", 
-        "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1968-04-11", 
-        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
-        "dwc:enddayofyear": "102", 
-        "dwc:county": "eddy", 
-        "dwc:order": "carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-298", 
-        "dwc:maximumelevationinmeters": "1280", 
-        "dcterms:language": "en", 
-        "dwc:day": "11", 
-        "dwc:scientificname": "puma concolor", 
-        "id": "urn:catalog:utep:fossils:5-298", 
-        "dcterms:modified": "2015-02-14", 
-        "dwc:identifiedby": "harris, arthur h.", 
-        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
-        "dwc:country": "united states", 
-        "dwc:year": "1968", 
-        "dwc:genus": "puma", 
-        "dwc:individualcount": "1", 
-        "dwc:institutioncode": "utep", 
-        "dwc:taxonrank": "species", 
-        "dwc:continent": "north america", 
-        "dwc:family": "felidae", 
-        "dwc:nomenclaturalcode": "iczn", 
-        "dwc:kingdom": "animalia", 
-        "dwc:startdayofyear": "102", 
-        "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
-        "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-298", 
-        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
-        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1280", 
-        "dwc:class": "mammalia", 
-        "dcterms:type": "physicalobject", 
-        "dwc:locationremarks": "see site 22 for dry cave references.", 
-        "dwc:specificepithet": "concolor", 
-        "dwc:countrycode": "us", 
-        "dwc:month": "4", 
-        "dwc:recordedby": "harris, arthur h. (van goebel)", 
-        "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsin mid", 
-        "dwc:occurrencestatus": "present", 
-        "dwc:preparations": "mc i r", 
-        "dwc:basisofrecord": "preservedspecimen", 
-        "dwc:verbatimelevation": "1280 m", 
-        "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
-        "dwc:catalognumber": "5-298"
-      }, 
-      "uuid": "bc5510a4-4cc5-4731-a023-8827fdf58e61", 
-      "version": 1, 
-      "indexTerms": {
-        "individualcount": 1, 
-        "family": "felidae", 
-        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
-        "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsin mid", 
-        "county": "eddy", 
-        "phylum": "chordata", 
-        "etag": "0878ac9f2dad7174d818882c7e39e6cdf32a0af7", 
-        "catalognumber": "5-298", 
-        "collector": "harris, arthur h. (van goebel)", 
-        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
-        "uuid": "bc5510a4-4cc5-4731-a023-8827fdf58e61", 
-        "countrycode": "usa", 
-        "dqs": 0.5178571428571429, 
-        "specificepithet": "concolor", 
-        "institutioncode": "utep", 
-        "continent": "north america", 
-        "datecollected": "1968-04-11", 
-        "version": 1, 
-        "minelevation": 1280, 
-        "hasImage": false, 
-        "kingdom": "animalia", 
-        "maxelevation": 1280, 
-        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
-        "class": "mammalia", 
-        "commonname": "mountain lion", 
-        "scientificname": "puma concolor", 
-        "locality": "sabertooth camel maze, dry cave; pecos river", 
-        "datemodified": "2015-02-22", 
-        "occurrenceid": "urn:catalog:utep:fossils:5-298", 
-        "institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "country": "united states", 
-        "basisofrecord": "preservedspecimen", 
-        "collectioncode": "fossils", 
-        "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsin mid", 
-        "flags": [
-          "idigbio_isocountrycode_added"
-        ], 
-        "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-298"
-        ], 
-        "genus": "puma", 
-        "eventdate": "1968-04-11"
-      }
-    }, 
-    {
-      "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
-      "data": {
-        "dwc:latestepochorhighestseries": "wisconsin mid", 
-        "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1970-06-26", 
-        "dwc:highergeography": "| usa | nm | eddy |  |  |  |", 
-        "dwc:enddayofyear": "177", 
-        "dwc:county": "eddy", 
-        "dwc:order": "carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-217", 
-        "dwc:maximumelevationinmeters": "1280", 
-        "dcterms:language": "en", 
-        "dwc:day": "26", 
-        "dwc:scientificname": "puma concolor", 
-        "id": "urn:catalog:utep:fossils:5-217", 
-        "dcterms:modified": "2015-02-14", 
-        "dwc:identifiedby": "harris, arthur h.", 
-        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
-        "dwc:country": "united states", 
-        "dwc:year": "1970", 
-        "dwc:genus": "puma", 
-        "dwc:individualcount": "1", 
-        "dwc:institutioncode": "utep", 
-        "dwc:taxonrank": "species", 
-        "dwc:continent": "north america", 
-        "dwc:family": "felidae", 
-        "dwc:nomenclaturalcode": "iczn", 
-        "dwc:kingdom": "animalia", 
-        "dwc:startdayofyear": "177", 
-        "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
-        "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:5-217", 
-        "dwc:locality": "sabertooth camel maze, dry cave; pecos river", 
-        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1280", 
-        "dwc:class": "mammalia", 
-        "dcterms:type": "physicalobject", 
-        "dwc:locationremarks": "see site 22 for dry cave references.", 
-        "dwc:specificepithet": "concolor", 
-        "dwc:countrycode": "us", 
-        "dwc:month": "6", 
-        "dwc:recordedby": "wingo, ed m.", 
-        "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsin mid", 
-        "dwc:occurrencestatus": "present", 
-        "dwc:preparations": "distal end fibula.", 
-        "dwc:basisofrecord": "preservedspecimen", 
-        "dwc:verbatimelevation": "1280 m", 
-        "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
-        "dwc:catalognumber": "5-217"
-      }, 
-      "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
-      "version": 1, 
-      "indexTerms": {
-        "individualcount": 1, 
-        "family": "felidae", 
-        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
-        "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsin mid", 
-        "county": "eddy", 
-        "phylum": "chordata", 
-        "etag": "6d6284b900a176a7af86d17618d5e0970557e361", 
-        "catalognumber": "5-217", 
-        "collector": "wingo, ed m.", 
-        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
-        "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
-        "countrycode": "usa", 
-        "dqs": 0.5178571428571429, 
-        "specificepithet": "concolor", 
-        "institutioncode": "utep", 
-        "continent": "north america", 
-        "datecollected": "1970-06-26", 
-        "version": 1, 
-        "minelevation": 1280, 
-        "hasImage": false, 
-        "kingdom": "animalia", 
-        "maxelevation": 1280, 
-        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
-        "class": "mammalia", 
-        "commonname": "mountain lion", 
-        "scientificname": "puma concolor", 
-        "locality": "sabertooth camel maze, dry cave; pecos river", 
-        "datemodified": "2015-02-22", 
-        "occurrenceid": "urn:catalog:utep:fossils:5-217", 
-        "institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "country": "united states", 
-        "basisofrecord": "preservedspecimen", 
-        "collectioncode": "fossils", 
-        "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsin mid", 
-        "flags": [
-          "idigbio_isocountrycode_added"
-        ], 
-        "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-217"
-        ], 
-        "genus": "puma", 
-        "eventdate": "1970-06-26"
-      }
-    }, 
-    {
-      "etag": "f99177aa21515b5ac23213659d10fdc49f8d89b4", 
-      "data": {
-        "dwc:latestepochorhighestseries": "pleistocene", 
-        "dwc:stateprovince": "texas", 
-        "dwc:eventdate": "2011-06-20", 
-        "dwc:highergeography": "| usa | tx | hudspeth |  |  |  |", 
-        "dwc:enddayofyear": "171", 
-        "dwc:county": "hudspeth", 
-        "dwc:order": "carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=107-684-", 
-        "dwc:maximumelevationinmeters": "1645", 
-        "dcterms:language": "en", 
-        "dwc:day": "20", 
-        "dwc:scientificname": "puma concolor", 
-        "id": "urn:catalog:utep:fossils:107-684-", 
-        "dcterms:modified": "2015-02-14", 
-        "dwc:identifiedby": "harris, arthur h.", 
-        "dcterms:accessrights": "http://vertnet.org/resources/norms.html", 
-        "dwc:country": "united states", 
-        "dwc:year": "2011", 
-        "dwc:genus": "puma", 
-        "dwc:individualcount": "1", 
-        "dwc:institutioncode": "utep", 
-        "dwc:taxonrank": "species", 
-        "dwc:continent": "north america", 
-        "dwc:family": "felidae", 
-        "dwc:nomenclaturalcode": "iczn", 
-        "dwc:kingdom": "animalia", 
-        "dwc:startdayofyear": "171", 
-        "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa | tx | hudspeth | sierra diablo cave; rio grande", 
-        "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:107-684-", 
-        "dwc:locality": "sierra diablo cave; rio grande", 
-        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1645", 
-        "dwc:class": "mammalia", 
-        "dcterms:type": "physicalobject", 
-        "dwc:locationremarks": "e-mail received 18 dec. 2006: my name is sterling gill.  my husband's family owns the circle ranch outside van horn, tx.  decades ago a dr. william s. strain did a small dig on the ranch in one of the caves on the property.  according to our ranch foreman", 
-        "dwc:specificepithet": "concolor", 
-        "dwc:countrycode": "us", 
-        "dwc:month": "6", 
-        "dwc:recordedby": "utep archaeology", 
-        "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "pleistocene", 
-        "dwc:occurrencestatus": "present", 
-        "dwc:preparations": "l navicular.", 
-        "dwc:basisofrecord": "preservedspecimen", 
-        "dwc:verbatimelevation": "1645 m", 
-        "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia | carnivora | felidae | felinae | puma", 
-        "dwc:catalognumber": "107-684-"
-      }, 
-      "uuid": "c20391a7-3fc7-4c27-b103-63a0db55f9bd", 
-      "version": 0, 
-      "indexTerms": {
-        "individualcount": 1, 
-        "family": "felidae", 
-        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
-        "stateprovince": "texas", 
-        "earliestepochorlowestseries": "pleistocene", 
-        "county": "hudspeth", 
-        "phylum": "chordata", 
-        "etag": "f99177aa21515b5ac23213659d10fdc49f8d89b4", 
-        "catalognumber": "107-684-", 
-        "collector": "utep archaeology", 
-        "verbatimlocality": "usa | tx | hudspeth | sierra diablo cave; rio grande", 
-        "uuid": "c20391a7-3fc7-4c27-b103-63a0db55f9bd", 
-        "countrycode": "usa", 
-        "dqs": 0.5178571428571429, 
-        "specificepithet": "concolor", 
-        "institutioncode": "utep", 
-        "continent": "north america", 
-        "datecollected": "2011-06-20", 
-        "version": 0, 
-        "minelevation": 1645, 
-        "hasImage": false, 
-        "kingdom": "animalia", 
-        "maxelevation": 1645, 
-        "highertaxon": "mammalia | carnivora | felidae | felinae | puma", 
-        "class": "mammalia", 
-        "commonname": "mountain lion", 
-        "scientificname": "puma concolor", 
-        "locality": "sierra diablo cave; rio grande", 
-        "datemodified": "2015-02-22", 
-        "occurrenceid": "urn:catalog:utep:fossils:107-684-", 
-        "institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "country": "united states", 
-        "basisofrecord": "preservedspecimen", 
-        "collectioncode": "fossils", 
-        "order": "carnivora", 
-        "latestepochorhighestseries": "pleistocene", 
-        "flags": [
-          "idigbio_isocountrycode_added"
-        ], 
-        "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:107-684-"
-        ], 
-        "genus": "puma", 
-        "eventdate": "2011-06-20"
-      }
-    }, 
-    {
-      "etag": "f3521507c38e9bfb8b92ab05426f1faafeda2f39", 
-      "data": {
-        "dwc:latestepochorhighestseries": "wisconsinan mid", 
-        "dwc:stateprovince": "new mexico", 
-        "dwc:eventdate": "1973-04-28", 
-        "dwc:highergeography": ";usa;nm;eddy;;;;", 
-        "dwc:enddayofyear": "118", 
-        "dwc:county": "eddy", 
-        "dwc:order": "carnivora", 
-        "dwc:maximumelevationinmeters": "1280", 
-        "dcterms:language": "en", 
-        "dwc:day": "28", 
-        "dwc:scientificname": "puma concolor", 
-        "dcterms:modified": "2013-12-23", 
-        "dwc:identifiedby": "harris, arthur h.", 
-        "dwc:country": "united states", 
-        "dwc:year": "1973", 
-        "dwc:individualcount": "1", 
-        "dwc:nomenclaturalcode": "iczn", 
-        "dwc:institutioncode": "utep", 
-        "dwc:taxonrank": "species", 
-        "dwc:continent": "north america", 
-        "dwc:family": "felidae", 
-        "dwc:startdayofyear": "118", 
-        "dwc:kingdom": "animalia", 
-        "dwc:collectioncode": "fossils", 
-        "dwc:verbatimlocality": "usa; nm; eddy; room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
-        "dwc:phylum": "chordata", 
-        "dwc:occurrenceid": "urn:catalog:utep:fossils:26-1340", 
-        "dwc:locality": "room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
-        "dwc:institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "dwc:minimumelevationinmeters": "1280", 
-        "dwc:class": "mammalia", 
-        "dwc:dynamicproperties": "minimumageinyearsbeforepresent: 33590\u00b11500", 
-        "dcterms:type": "physicalobject", 
-        "dwc:genus": "puma", 
-        "dwc:specificepithet": "concolor", 
-        "dwc:countrycode": "us", 
-        "dwc:month": "4", 
-        "dwc:recordedby": "harris, arthur h.", 
-        "dwc:vernacularname": "mountain lion", 
-        "dwc:earliestepochorlowestseries": "wisconsinan mid", 
-        "dwc:occurrencestatus": "present", 
-        "dwc:preparations": "metacarpal.", 
-        "dwc:basisofrecord": "fossilspecimen", 
-        "dwc:verbatimelevation": "1280 m", 
-        "dwc:establishmentmeans": "native", 
-        "dwc:higherclassification": "mammalia:carnivora:felidae:felinae:puma", 
-        "dwc:catalognumber": "26-1340"
-      }, 
-      "uuid": "54933ae4-e9ba-4824-bfac-a40c91428cd2", 
-      "version": 0, 
-      "indexTerms": {
-        "individualcount": 1, 
-        "family": "felidae", 
-        "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
-        "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsinan mid", 
-        "county": "eddy", 
-        "phylum": "chordata", 
-        "etag": "f3521507c38e9bfb8b92ab05426f1faafeda2f39", 
-        "catalognumber": "26-1340", 
-        "collector": "harris, arthur h.", 
-        "verbatimlocality": "usa; nm; eddy; room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
-        "uuid": "54933ae4-e9ba-4824-bfac-a40c91428cd2", 
-        "countrycode": "usa", 
-        "dqs": 0.5178571428571429, 
-        "specificepithet": "concolor", 
-        "institutioncode": "utep", 
-        "continent": "north america", 
-        "datecollected": "1973-04-28", 
-        "version": 0, 
-        "minelevation": 1280, 
-        "hasImage": false, 
-        "kingdom": "animalia", 
-        "maxelevation": 1280, 
-        "highertaxon": "mammalia:carnivora:felidae:felinae:puma", 
-        "class": "mammalia", 
-        "commonname": "mountain lion", 
-        "scientificname": "puma concolor", 
-        "locality": "room of the vanishing floor, dry cave, see site 22 for dry cave references., pecos river", 
-        "datemodified": "2014-07-24", 
-        "occurrenceid": "urn:catalog:utep:fossils:26-1340", 
-        "institutionid": "http://grbio.org/cool/gq95-3z97", 
-        "country": "united states", 
-        "basisofrecord": "fossilspecimen", 
-        "collectioncode": "fossils", 
-        "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsinan mid", 
-        "flags": [
-          "idigbio_isocountrycode_added"
-        ], 
-        "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:26-1340"
-        ], 
-        "genus": "puma", 
-        "eventdate": "1973-04-28"
-      }
-    }
-  ]
-} 
-```
-
-
----------
-
 ### Search for a Records that have images 
 
 GET {0}/v2/search/?rq={rq}&limit={limit} 
@@ -1205,7 +1206,7 @@ GET {0}/v2/search/?rq={rq}&limit={limit}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/search/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5 
+GET http://beta-search.idigbio.org/v2/search/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%2C+%22hasImage%22%3A+true%7D&limit=5 
 
 ```JSON
 {
@@ -1350,7 +1351,7 @@ GET {0}/v2/media/?rq={rq}&limit={limit}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/media/?rq={"scientificname": "puma concolor", "hasImage": true}&limit=5 
+GET http://beta-search.idigbio.org/v2/media/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%2C+%22hasImage%22%3A+true%7D&limit=5 
 
 ```JSON
 {
@@ -1404,7 +1405,7 @@ GET {0}/v2/mapping/?rq={rq}&type={type}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=geohash 
+GET http://beta-search.idigbio.org/v2/mapping/?rq=%7B%22genus%22%3A+%22acer%22%7D&type=geohash 
 
 {
   "tiles": "http://beta-search.idigbio.org/v2/mapping/rqD0oP1y/{z}/{x}/{y}.png", 
@@ -1445,7 +1446,7 @@ GET {0}/v2/mapping/?rq={rq}&type={type}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/mapping/?rq={"genus": "acer"}&type=points 
+GET http://beta-search.idigbio.org/v2/mapping/?rq=%7B%22genus%22%3A+%22acer%22%7D&type=points 
 
 {
   "tiles": "http://beta-search.idigbio.org/v2/mapping/nyNLpkNA/{z}/{x}/{y}.png", 
@@ -1487,7 +1488,7 @@ GET {0}/v2/summary/top/records/?fields={fields}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/summary/top/records/?fields=["kingdom", "phylum"] 
+GET http://beta-search.idigbio.org/v2/summary/top/records/?fields=%5B%22kingdom%22%2C+%22phylum%22%5D 
 
 ```JSON
 {
@@ -1542,7 +1543,7 @@ GET {0}/v2/summary/count/records/?rq={rq}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/summary/count/records/?rq={"scientificname": "puma concolor"} 
+GET http://beta-search.idigbio.org/v2/summary/count/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D 
 
 ```JSON
 {
@@ -1565,7 +1566,7 @@ GET {0}/v2/summary/count/media/?rq={rq}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/summary/count/media/?rq={"scientificname": "puma concolor"} 
+GET http://beta-search.idigbio.org/v2/summary/count/media/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D 
 
 ```JSON
 {
@@ -1592,7 +1593,7 @@ GET {0}/v2/summary/datehist/?rq={rq}&top_fields={top_fields}&minDate={minDate}
 } 
 ```
 
-GET http://beta-search.idigbio.org/v2/summary/datehist/?rq={"scientificname": "puma concolor"}&top_fields=["institutioncode"]&minDate=2005-01-01 
+GET http://beta-search.idigbio.org/v2/summary/datehist/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&top_fields=%5B%22institutioncode%22%5D&minDate=2005-01-01 
 
 ```JSON
 {
