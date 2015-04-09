@@ -221,6 +221,31 @@ rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query F
 
 Returns the number of media records that match a search.
 
+## Record Modified
+
+```
+GET, POST /v2/summary/modified/records/
+```
+
+Parameter | Description
+:-------------:|:--:
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the last time a record was modified in idigbio that matches the search.
+
+## Media Modified
+
+```
+GET, POST /v2/summary/modified/media/
+```
+
+Parameter | Description
+:-------------:|:--:
+mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the last time a mediarecord was modified in idigbio that matches the search.
+
 ## Date Histogram
 
 ```
