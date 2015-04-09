@@ -25,6 +25,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Top-N Media Records] (#top-n-mediarecords)
  * [Record Count] (#record-count)
  * [Media Record Count] (#mediarecord-count)
+ * [Record Modified] (#record-modified)
+ * [Media Record Modified] (#mediarecord-modified)
  * [Date Histogram] (#date-histogram)
  * [Stats] (#stats)
 * [Metadata] (#metadata)
