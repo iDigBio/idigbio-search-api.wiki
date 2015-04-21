@@ -25,6 +25,8 @@ There are several things not covered here, such as this API's relation to the v1
  * [Top-N Media Records] (#top-n-mediarecords)
  * [Record Count] (#record-count)
  * [Media Record Count] (#mediarecord-count)
+ * [Record Modified] (#record-modified)
+ * [Media Record Modified] (#mediarecord-modified)
  * [Date Histogram] (#date-histogram)
  * [Stats] (#stats)
 * [Metadata] (#metadata)
@@ -98,12 +100,12 @@ GET, POST /v2/mapping/
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-style | Needs Description
+style | Style is a JSON dictionary that describes how the map is rendered. For most users, the defaults will work without any modification.
 type | 'geohash' or 'points'
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
-**For everything below this, the parameter :s is the map short code.**
+**For everything below this, the parameter {s} is the map short code, which is returned in the JSON response of the map creation. Think of this short code like a url shortener for your whole map query.**
 
 ## Retrieve Map Definition
 
@@ -220,6 +222,31 @@ mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fi
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 
 Returns the number of media records that match a search.
+
+## Record Modified
+
+```
+GET, POST /v2/summary/modified/records/
+```
+
+Parameter | Description
+:-------------:|:--:
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the last time a record was modified in idigbio that matches the search.
+
+## Media Modified
+
+```
+GET, POST /v2/summary/modified/media/
+```
+
+Parameter | Description
+:-------------:|:--:
+mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
+rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+
+Returns the last time a mediarecord was modified in idigbio that matches the search.
 
 ## Date Histogram
 
