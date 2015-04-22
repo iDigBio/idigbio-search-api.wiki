@@ -10,10 +10,10 @@ There are several things not covered here, such as this API's relation to the v1
 
 The public API supports HTTP GET and POST requests for data read operations only. The iDigBio API is a RESTful web service that delivers data primarily as JSON documents.
 
-### GET requests
+#### GET requests
 A query submitted as a GET request must be URL-encoded.
 
-### POST requests
+#### POST requests
 A query submitted as a POST request must be supplied as JSON in the content body and specify the "Content-Type: application/json" request header.
 
 ## Contents
