@@ -44,6 +44,8 @@ GET /v2/view/{type}/{uuid}
 
 Returns idigbio record format (legacy api), equivalent to the current legacy api.
 
+{type} is one of: records, mediarecords, recordsets, publishers
+
 # Search
 ## Basic searching
 
@@ -115,6 +117,8 @@ GET /v2/mapping/{s}
 
 Returns the map definition and attribution information. Also returns the map short code, and URLs to tile endpoints.
 
+{s} is a map short code
+
 ## Tiled GeoJSON
 
 ```
@@ -134,7 +138,6 @@ Returns a utf8grid representation of the map point or geohash data.
 ```
 GET, POST /v2/mapping/{s}/{z}/{x}/{y.png}
 ```
-
 Returns a PNG representation of the map point or geohash data.
 
 ## Map Points
@@ -293,5 +296,6 @@ Display stats data bucketed by date fields, useful for building charts or histog
 ```
 GET, POST /v2/meta/fields/{type}
 ```
-
 Returns a dictionary of fields and subfields, their types, and fully qualified field names.
+
+{type} is one of: records, mediarecords, recordsets, publishers
