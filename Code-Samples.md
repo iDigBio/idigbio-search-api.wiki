@@ -72,13 +72,60 @@ We get something like the following:
 
 A query submitted as a POST request must be supplied as JSON in the content body and specify the "Content-Type: application/json" request header.
 
+Given a JSON query:
+
+```JSON
+{
+  "limit": 5,
+  "rq": {
+    "scientificname": "puma concolor"
+  }
+}
+```
+
+We can use curl to issue a POST rather than a GET by specifying the query in the curl data paramter (-d or --data):
+
+```
+$ curl -s -H "Content-Type: application/json" -d '{"limit":5,"rq":{"scientificname":"puma concolor"}}' 'http://beta-search.idigbio.org/v2/search/records'
+```
+
+If we place the query into a file such as pumaconcolor.json we can use the @ symbol to reference the file.
+
+```
+$ cat pumaconcolor.json 
+{
+  "limit": 5,
+  "rq": {
+    "scientificname": "puma concolor"
+  }
+}
+
+```
+
+And again, the curl request with 'json_pp' and 'head':
+
+```
+$ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'http://beta-search.idigbio.org/v2/search/records' | json_pp | head
+{
+   "attribution" : [
+      {
+         "data_rights" : "Unknown License, assume Public Domain",
+         "url" : "http://www.msb.unm.edu/mammals",
+         "uuid" : "09b18522-5643-478f-86e9-d2e34440d43e",
+         "name" : "MSB Mammal Collection (Arctos)",
+         "contacts" : [
+            {
+               "last_name" : "Cook",
+}
+```
+
 ## Python
 
 ```python
 # sample code goes here
 ```
 
-See also [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio) 
+Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
 
 ## R
 
@@ -86,4 +133,4 @@ See also [Python Client for the iDigBio Search API] (https://pypi.python.org/pyp
 # sample code goes here
 ```
 
-See also [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
+Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
