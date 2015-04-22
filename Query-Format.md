@@ -14,6 +14,8 @@ A basic multi-field query looks like this:
 ```
 That query will look for anything in the family Asteraceae that also has the scientific name field populated.
 
+Multiple fields are combined with the "AND" operator.
+
 More details on the query types supported below. Note, the query types under all fields should work on any field in the index, including the non-string fields. The query types under the other sections will only work with fields of the matching type.
 
 ## All Fields
