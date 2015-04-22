@@ -27,10 +27,10 @@ becomes the following when url-encoded:
 rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D
 ```
 
-The query requested via HTTP GET with a curl command, adding a limit of 5:
+The query request via HTTP GET with a curl command, adding a limit of 5:
 
 ```
-curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5'
+$ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5'
 ```
 
 If we pipe the result to 'json_pp' to "prettify" and 'head' to reduce the number of output lines to 25:
