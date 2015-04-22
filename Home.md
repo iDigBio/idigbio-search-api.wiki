@@ -6,6 +6,18 @@ Below is the proposed specification for the iDigBio Search API, also known as th
 
 There are several things not covered here, such as this API's relation to the v1 Access API, and this API does not yet include all of the functionality necessary to completely replace the raw elastic search API for all portal and research use cases.
 
+## Overview
+
+The public API supports HTTP GET and POST requests for data read operations only. The iDigBio API is a RESTful web service that delivers data primarily as JSON documents.
+
+### GET requests
+A query submitted as a GET request must be URL-encoded.
+
+### POST requests
+A query submitted as a POST request must be supplied as JSON in the content body and specify the "Content-Type: application/json" request header.
+
+## Contents
+
 * [Attribution Block](#attribution-block)
 * [View](#view)
  * [Basic Access](#basic-access)
