@@ -2,6 +2,8 @@ Additional fields may be available, and can be queried via the [field metadata a
 
 # Media Query Fields
 
+These are the fields available when using the **mq** parameter:
+
 field name | type
 :-------------:|:--:
 uuid | [String](Query-Format#all-fields)
@@ -14,6 +16,8 @@ records | [String](Query-Format#all-fields)
 hasSpecimen | [Boolean](Query-Format#boolean-fields)
 
 # Record Query Fields
+
+These are the fields available when using the **rq** parameter:
 
 field name | type
 :-------------:|:--:
