@@ -33,10 +33,14 @@ The query requested via HTTP GET with a curl command, adding a limit of 5:
 curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5'
 ```
 
-which returns the following results, piped to 'json_pp' to "prettify" the JSON and 'head' to reduce the number of output lines to 25:
+If we pipe the result to 'json_pp' to "prettify" and 'head' to reduce the number of output lines to 25:
+
+```
+$ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5' | json_pp | head -n 25
+```
+We get something like the following:
 
 ```JSON
-$ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5' | json_pp | head -n 25
 {
    "items" : [
       {
