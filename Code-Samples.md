@@ -130,7 +130,9 @@ Rather than writing python code directly at the API, consider using the [Python 
 ## R
 
 ```R
-# sample code goes here
+install_github("idigbio/ridigbio")
+library(ridgbio)
+df <- idig_search_records(rq=list(genus="acer"), limit=10)
 ```
 
 Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
