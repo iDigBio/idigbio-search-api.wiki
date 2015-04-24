@@ -143,7 +143,7 @@ record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 
 ## Javascript
 
-The following javascript performs a query for specimen records of the genus "acer" that have image media records associated with them.
+The following javascript AJAX request performs a query for specimen records of the genus "acer" that have image media records associated with them.
 
 ```javascript
 $.ajax(‘https://beta-search.idigbio.org/v2/search/records/’,{
