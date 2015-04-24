@@ -139,3 +139,16 @@ record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 ```
 
 Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
+
+## Javascript
+
+The following javascript performs a query for specimen records of the genus "acer" that have image media records associated with them.
+
+```javascript
+$.ajax(‘https://beta-search.idigbio.org/v2/search/records/’,{
+      dataType: 'json',
+      contentType: 'application/json',
+      type: ‘POST’,
+      data: JSON.stringify({"rq":{"genus": “acer”, "hasImage": true}})
+});​
+```
