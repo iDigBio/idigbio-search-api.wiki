@@ -146,12 +146,12 @@ record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 The following javascript AJAX request performs a query for specimen records of the genus "acer" that have image media records associated with them.
 
 ```javascript
-$.ajax("https://beta-search.idigbio.org/v2/search/records/",
+$.ajax("http://beta-search.idigbio.org/v2/search/records/", 
 {
-      dataType: 'json',
-      contentType: 'application/json',
-      type: ‘POST’,
-      data: JSON.stringify({"rq":{"genus": "acer", "hasImage": true}})
+    dataType: 'json',
+    contentType: 'application/json',
+    type: "POST",
+    data: JSON.stringify({limit:5,rq:{genus:"acer",hasImage:true}}),
 });​
 ```
 
@@ -183,4 +183,4 @@ $.ajax("http://beta-search.idigbio.org/v2/search/records/", {
 </html>
 ```
 
-Also available in this [http://jsfiddle.net/danstoner/79sh4vet/](jsfiddle).
+Also available in this [jsfiddle](http://jsfiddle.net/danstoner/79sh4vet/).
