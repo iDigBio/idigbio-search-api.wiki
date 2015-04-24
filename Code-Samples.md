@@ -151,7 +151,7 @@ $.ajax("http://beta-search.idigbio.org/v2/search/records/",
     dataType: 'json',
     contentType: 'application/json',
     type: "POST",
-    data: JSON.stringify({limit:5,rq:{genus:"acer",hasImage:true}}),
+    data: JSON.stringify({limit:5,rq:{genus:"acer",hasImage:true}})
 });​
 ```
 
