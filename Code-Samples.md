@@ -122,7 +122,10 @@ $ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'http://
 ## Python
 
 ```python
-# sample code goes here
+pip install idigbio
+import idigbio
+api = idigbio.pandas()
+record_df = api.search_records(rq={"scientificname": "puma concolor"})
 ```
 
 Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
@@ -132,7 +135,7 @@ Rather than writing python code directly at the API, consider using the [Python 
 ```R
 install_github("idigbio/ridigbio")
 library(ridgbio)
-df <- idig_search_records(rq=list(genus="acer"), limit=10)
+record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 ```
 
 Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
