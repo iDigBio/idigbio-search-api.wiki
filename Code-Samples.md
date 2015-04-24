@@ -141,15 +141,46 @@ library(ridgbio)
 record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 ```
 
-## Javascript
+## Javascript / jQuery
 
 The following javascript AJAX request performs a query for specimen records of the genus "acer" that have image media records associated with them.
 
 ```javascript
-$.ajax(‘https://beta-search.idigbio.org/v2/search/records/’,{
+$.ajax("https://beta-search.idigbio.org/v2/search/records/",
+{
       dataType: 'json',
       contentType: 'application/json',
       type: ‘POST’,
-      data: JSON.stringify({"rq":{"genus": “acer”, "hasImage": true}})
+      data: JSON.stringify({"rq":{"genus": "acer", "hasImage": true}})
 });​
 ```
+
+A complete HTML sample that will display the results in a web page:
+
+```HTML
+<html>
+<head>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+</head> 
+<body>
+<h2>jQuery example</h2>
+<hr>
+<pre id="results"></pre>
+
+<script>
+$.ajax("http://beta-search.idigbio.org/v2/search/records/", {
+    dataType: 'json',
+    contentType: 'application/json',
+    type: "POST",
+    data: JSON.stringify({limit:5,rq:{genus:"acer",hasImage:true}}),
+    success: function (res) {
+        $("#results").html(JSON.stringify(res,undefined,2));
+    }
+});
+</script>
+
+</body>
+</html>
+```
+
+Also available in this [http://jsfiddle.net/danstoner/79sh4vet/](jsfiddle).
