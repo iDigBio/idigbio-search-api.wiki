@@ -1,11 +1,14 @@
 This page will include samples of code against the iDigBio Search API.
 
-## Overview
+A query submitted as a **GET** request must be URL-encoded.
 
-### GET requests
-A query submitted as a GET request must be URL-encoded.
+A query submitted as a **POST** request must be supplied as JSON in the content body and specify the "Content-Type: application/json" request header.
 
-For example, a request in the iDigBio query format (JSON) for a particular scientific name:
+## cURL
+
+### GET requests with curl
+
+Consider a query string in the iDigBio query format (JSON) to search for a particular scientific name:
 
 ```JSON
 {
@@ -38,7 +41,7 @@ If we pipe the result to 'json_pp' to "prettify" and 'head' to reduce the number
 ```
 $ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5' | json_pp | head -n 25
 ```
-We get something like the following:
+The search API responds with something like the following:
 
 ```JSON
 {
@@ -68,9 +71,7 @@ We get something like the following:
             "dwc:institutionCode" : "UTEP",
 ```
 
-### POST requests
-
-A query submitted as a POST request must be supplied as JSON in the content body and specify the "Content-Type: application/json" request header.
+### POST requests with curl
 
 Given a JSON query:
 
@@ -121,6 +122,8 @@ $ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'http://
 
 ## Python
 
+Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
+
 ```python
 pip install idigbio
 import idigbio
@@ -128,17 +131,15 @@ api = idigbio.pandas()
 record_df = api.search_records(rq={"scientificname": "puma concolor"})
 ```
 
-Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
-
 ## R
+
+Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
 
 ```R
 install_github("idigbio/ridigbio")
 library(ridgbio)
 record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 ```
-
-Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
 
 ## Javascript
 
