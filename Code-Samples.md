@@ -124,11 +124,77 @@ $ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'http://
 
 Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
 
+The iDigBio python client library can be installed via pip:
+
+```
+$ pip install idigbio
+```
+
+A python code sample that uses the iDigBio python client to create a dataframe for use by the pandas data analysis toolset:
+
 ```python
-pip install idigbio
 import idigbio
 api = idigbio.pandas()
-record_df = api.search_records(rq={"scientificname": "puma concolor"})
+record_dataframe = api.search_records(rq={"scientificname": "puma concolor"})
+```
+
+A comparison of code to fetch 10 records matching the scientific name 'Puma concolor' and print the verbatim locality field.
+
+```python
+"""                                                                                                                                 
+Using the iDigBio python client library, fetch 10 records matching the                                                                     
+scientific name 'Puma concolor' and print the verbatim locality field.                                                              
+"""
+
+import idigbio
+
+query = {"scientificname":"puma concolor"}
+
+api = idigbio.json()
+
+record_list = api.search_records(rq=query,limit=10)
+
+for item in record_list["items"]:
+      for key in item["indexTerms"]:
+          if key == "verbatimlocality":
+              print item["indexTerms"]["verbatimlocality"]
+```
+
+```python
+"""                                                                                                                                 
+Using the iDigBio API directly, fetch 10 records matching the                                                                       
+scientific name 'Puma concolor' and print the verbatim locality field.                                                              
+"""
+
+import requests
+import json
+
+query_as_string = '{"rq":{"scientificname":"puma concolor"},"limit":10}'
+
+r = requests.post('http://beta-search.idigbio.org/v2/search/records/',data=query_as_string, headers={'content-type': 'application/j\
+son'})
+
+response_json = r.json()
+
+for item in response_json["items"]:
+     for key in item["indexTerms"]:
+          if key == "verbatimlocality":
+               print item["indexTerms"]["verbatimlocality"]
+```
+
+Both versions will give output similar to the following:
+
+```
+usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
+usa | nm | eddy | room of the vanishing floor, dry cave; pecos river
+usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
+usa | tx | hudspeth | sierra diablo cave; rio grande
+usa | nm | hidalgo | u-bar cave, la 5689; internal - playas valley
+usa | nm | eddy | animal fair, dry cave; pecos river
+usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
+usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
+usa | nm | eddy | lost valley, dry cave; pecos river
+usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
 ```
 
 ## R
