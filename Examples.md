@@ -1459,7 +1459,7 @@ See 6.png for example map return
 
 ### Create a summary of kingdom and phylum data 
 
-     GET {0}/v2/summary/top/records/?fields={fields} 
+     GET {0}/v2/summary/top/records/?top_fields={fields} 
 
 ```JSON
 {
