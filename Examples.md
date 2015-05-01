@@ -1471,7 +1471,7 @@ See 6.png for example map return
 } 
 ```
 
-     GET http://beta-search.idigbio.org/v2/summary/top/records/?fields=%5B%22kingdom%22%2C+%22phylum%22%5D 
+     GET http://beta-search.idigbio.org/v2/summary/top/records/?top_fields=%5B%22kingdom%22%2C+%22phylum%22%5D 
 
 ```JSON
 {
