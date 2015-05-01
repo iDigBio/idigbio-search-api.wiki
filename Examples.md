@@ -335,78 +335,79 @@
       }
     }, 
     {
-      "etag": "c23a547ca9c2f4b54fc088f11b5c5158108f4299", 
+      "etag": "a20196edc164bc317b67192fe96e8cda3b360d7b", 
       "data": {
-        "dwc:startDayOfYear": "158", 
+        "dwc:startDayOfYear": "177", 
         "dwc:identifiedBy": "Harris, Arthur H.", 
         "dwc:specificEpithet": "concolor", 
         "dwc:countryCode": "US", 
         "dwc:kingdom": "Animalia", 
-        "dwc:recordedBy": "Harris, Arthur H.", 
+        "dwc:recordedBy": "Wingo, Ed M.", 
         "dwc:order": "Carnivora", 
-        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=22-280", 
+        "dcterms:references": "http://portal.vertnet.org/o/utep/fossils?id=5-217", 
         "dwc:individualCount": "1", 
-        "dwc:occurrenceID": "urn:catalog:UTEP:Fossils:22-280", 
+        "dwc:occurrenceID": "urn:catalog:UTEP:Fossils:5-217", 
         "dcterms:language": "en", 
         "dwc:verbatimElevation": "1280 M", 
         "dwc:occurrenceStatus": "present", 
         "dwc:establishmentMeans": "native", 
         "dwc:stateProvince": "New Mexico", 
-        "dwc:eventDate": "1971-06-07", 
-        "dwc:endDayOfYear": "158", 
+        "dwc:taxonRank": "species", 
+        "dwc:eventDate": "1970-06-26", 
+        "dwc:endDayOfYear": "177", 
         "dwc:country": "United States", 
         "dwc:collectionCode": "Fossils", 
-        "id": "urn:catalog:UTEP:Fossils:22-280", 
+        "id": "urn:catalog:UTEP:Fossils:5-217", 
         "dwc:county": "Eddy", 
         "dwc:maximumElevationInMeters": "1280", 
         "dwc:basisOfRecord": "PreservedSpecimen", 
         "dwc:genus": "Puma", 
         "dwc:continent": "North America", 
         "dwc:family": "Felidae", 
-        "dwc:latestEpochOrHighestSeries": "WISCONSINAN MID/LATE", 
+        "dwc:latestEpochOrHighestSeries": "WISCONSIN MID", 
         "dwc:class": "Mammalia", 
         "dwc:vernacularName": "Mountain Lion", 
         "dwc:phylum": "Chordata", 
-        "dwc:locality": "Animal Fair, Dry Cave; Pecos River", 
+        "dwc:locality": "Sabertooth Camel Maze, Dry Cave; Pecos River", 
         "dwc:institutionID": "http://grbio.org/cool/gq95-3z97", 
         "dwc:institutionCode": "UTEP", 
-        "dwc:taxonRank": "species", 
+        "dwc:locationRemarks": "See site 22 for Dry Cave references.", 
         "dwc:higherClassification": "Mammalia | Carnivora | Felidae | Felinae | Puma", 
-        "dwc:catalogNumber": "22-280", 
+        "dwc:catalogNumber": "5-217", 
         "dwc:nomenclaturalCode": "ICZN", 
         "dcterms:type": "PhysicalObject", 
         "dwc:higherGeography": "| USA | NM | EDDY |  |  |  |", 
         "dcterms:accessRights": "http://vertnet.org/resources/norms.html", 
         "dwc:month": "6", 
-        "dwc:verbatimLocality": "USA | NM | Eddy | Animal Fair, Dry Cave; Pecos River", 
-        "dwc:earliestEpochOrLowestSeries": "WISCONSINAN MID/LATE", 
-        "dwc:preparations": "Proximal L femur.", 
+        "dwc:verbatimLocality": "USA | NM | Eddy | Sabertooth Camel Maze, Dry Cave; Pecos River", 
+        "dwc:earliestEpochOrLowestSeries": "WISCONSIN MID", 
+        "dwc:preparations": "Distal end fibula.", 
         "dwc:minimumElevationInMeters": "1280", 
         "dcterms:modified": "2015-02-20", 
         "dwc:scientificName": "Puma concolor", 
-        "dwc:day": "7", 
-        "dwc:year": "1971"
+        "dwc:day": "26", 
+        "dwc:year": "1970"
       }, 
-      "uuid": "fd526fd7-d6ac-43da-bc2a-8f236dfc12b7", 
+      "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
       "indexTerms": {
         "individualcount": 1, 
         "family": "felidae", 
         "recordset": "15b5a0a1-3883-4789-a351-294f00282137", 
         "stateprovince": "new mexico", 
-        "earliestepochorlowestseries": "wisconsinan mid/late", 
+        "earliestepochorlowestseries": "wisconsin mid", 
         "county": "eddy", 
         "phylum": "chordata", 
-        "catalognumber": "22-280", 
-        "collector": "harris, arthur h.", 
-        "verbatimlocality": "usa | nm | eddy | animal fair, dry cave; pecos river", 
-        "uuid": "fd526fd7-d6ac-43da-bc2a-8f236dfc12b7", 
+        "catalognumber": "5-217", 
+        "collector": "wingo, ed m.", 
+        "verbatimlocality": "usa | nm | eddy | sabertooth camel maze, dry cave; pecos river", 
+        "uuid": "ad73365f-a564-4231-89cf-29645503cc9b", 
         "countrycode": "usa", 
         "dqs": 0.48333333333333334, 
         "specificepithet": "concolor", 
         "institutioncode": "utep", 
         "continent": "north america", 
-        "datecollected": "1971-06-07T00:00:00+00:00", 
-        "etag": "c23a547ca9c2f4b54fc088f11b5c5158108f4299", 
+        "datecollected": "1970-06-26T00:00:00+00:00", 
+        "etag": "a20196edc164bc317b67192fe96e8cda3b360d7b", 
         "minelevation": 1280, 
         "hasImage": false, 
         "kingdom": "animalia", 
@@ -415,23 +416,23 @@
         "class": "mammalia", 
         "commonname": "mountain lion", 
         "scientificname": "puma concolor", 
-        "locality": "animal fair, dry cave; pecos river", 
-        "datemodified": "2015-03-10T20:52:57.709000+00:00", 
-        "occurrenceid": "urn:catalog:utep:fossils:22-280", 
+        "locality": "sabertooth camel maze, dry cave; pecos river", 
+        "datemodified": "2015-03-10T20:48:20.824000+00:00", 
+        "occurrenceid": "urn:catalog:utep:fossils:5-217", 
         "institutionid": "http://grbio.org/cool/gq95-3z97", 
         "country": "united states", 
         "basisofrecord": "preservedspecimen", 
         "collectioncode": "fossils", 
         "order": "carnivora", 
-        "latestepochorhighestseries": "wisconsinan mid/late", 
+        "latestepochorhighestseries": "wisconsin mid", 
         "flags": [
           "idigbio_isocountrycode_added"
         ], 
         "recordids": [
-          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:22-280"
+          "15b5a0a1-3883-4789-a351-294f00282137\\urn:catalog:utep:fossils:5-217"
         ], 
         "genus": "puma", 
-        "eventdate": "1971-06-07"
+        "eventdate": "1970-06-26"
       }
     }, 
     {
@@ -1475,39 +1476,263 @@ See 6.png for example map return
 
 ```JSON
 {
-  "itemCount": 27652650, 
-  "scientificname": {
-    "undetermined": {
-      "itemCount": 34865
+  "kingdom": {
+    "incertae": {
+      "phylum": {
+        "arthropoda": {
+          "itemCount": 295
+        }, 
+        "petalonamae": {
+          "itemCount": 5
+        }, 
+        "archaeocyatha": {
+          "itemCount": 80
+        }, 
+        "mollusca": {
+          "itemCount": 3
+        }, 
+        "ascomycota": {
+          "itemCount": 5197
+        }, 
+        "cnidaria": {
+          "itemCount": 22
+        }, 
+        "conodonta": {
+          "itemCount": 1
+        }, 
+        "echinodermata": {
+          "itemCount": 62
+        }
+      }, 
+      "itemCount": 11856
     }, 
-    "aphodius": {
-      "itemCount": 34697
+    "animalia": {
+      "phylum": {
+        "arthropoda": {
+          "itemCount": 5124738
+        }, 
+        "porifera": {
+          "itemCount": 30917
+        }, 
+        "bryozoa": {
+          "itemCount": 16688
+        }, 
+        "annelida": {
+          "itemCount": 44825
+        }, 
+        "mollusca": {
+          "itemCount": 1256131
+        }, 
+        "chordata": {
+          "itemCount": 9974298
+        }, 
+        "brachiopoda": {
+          "itemCount": 235811
+        }, 
+        "cnidaria": {
+          "itemCount": 60700
+        }, 
+        "platyhelminthes": {
+          "itemCount": 25893
+        }, 
+        "echinodermata": {
+          "itemCount": 116536
+        }
+      }, 
+      "itemCount": 17107481
     }, 
-    "unidentified": {
-      "itemCount": 45565
+    "chromista": {
+      "phylum": {
+        "heterokontophyta": {
+          "itemCount": 90
+        }, 
+        "chromista": {
+          "itemCount": 8
+        }, 
+        "sagenista": {
+          "itemCount": 14
+        }, 
+        "oomycota": {
+          "itemCount": 1638
+        }, 
+        "radiozoa": {
+          "itemCount": 23
+        }, 
+        "ochrophyta": {
+          "itemCount": 16594
+        }, 
+        "protozoa": {
+          "itemCount": 157
+        }, 
+        "labyrinthista": {
+          "itemCount": 2
+        }
+      }, 
+      "itemCount": 18526
     }, 
-    "hymenoptera": {
-      "itemCount": 46545
+    "taxon indet.": {
+      "phylum": {
+        "problematica": {
+          "itemCount": 896
+        }
+      }, 
+      "itemCount": 1497
     }, 
-    "aleocharinae": {
-      "itemCount": 52369
+    "fungi": {
+      "phylum": {
+        "blastocladiomycota": {
+          "itemCount": 949
+        }, 
+        "chytridiomycota": {
+          "itemCount": 2785
+        }, 
+        "ascomycota": {
+          "itemCount": 1877173
+        }, 
+        "basidiomycota": {
+          "itemCount": 1198242
+        }, 
+        "zygomycota": {
+          "itemCount": 3599
+        }, 
+        "protozoa": {
+          "itemCount": 1
+        }, 
+        "neocallimastigomycota": {
+          "itemCount": 1
+        }, 
+        "glomeromycota": {
+          "itemCount": 517
+        }
+      }, 
+      "itemCount": 3087565
     }, 
-    "plethodon cinereus": {
-      "itemCount": 35289
+    "monera": {
+      "phylum": {
+        "cyanophyta": {
+          "itemCount": 863
+        }
+      }, 
+      "itemCount": 863
     }, 
-    "curculionidae": {
-      "itemCount": 35838
+    "protista": {
+      "phylum": {
+        "diatoms": {
+          "itemCount": 34
+        }, 
+        "rhodophyta": {
+          "itemCount": 55
+        }, 
+        "ciliophora": {
+          "itemCount": 2
+        }, 
+        "chrysophyta": {
+          "itemCount": 36
+        }, 
+        "phaeophyta": {
+          "itemCount": 15
+        }, 
+        "actinopoda": {
+          "itemCount": 1
+        }, 
+        "rhizopoda": {
+          "itemCount": 2501
+        }, 
+        "chlorophyta": {
+          "itemCount": 84
+        }, 
+        "protozoa": {
+          "itemCount": 176
+        }
+      }, 
+      "itemCount": 3045
     }, 
-    "peromyscus maniculatus": {
-      "itemCount": 48786
+    "ichnofossil": {
+      "phylum": {
+        "ichnofossil (vertebrate)": {
+          "itemCount": 480
+        }, 
+        "ichnofossil (invertebrate)": {
+          "itemCount": 1730
+        }, 
+        "pseudofossil": {
+          "itemCount": 101
+        }
+      }, 
+      "itemCount": 2794
     }, 
-    "uta stansburiana": {
-      "itemCount": 31430
+    "protozoa": {
+      "phylum": {
+        "ciliophora": {
+          "itemCount": 38
+        }, 
+        "apicomplexa": {
+          "itemCount": 1426
+        }, 
+        "mycetozoa": {
+          "itemCount": 14034
+        }, 
+        "mollusca": {
+          "itemCount": 82
+        }, 
+        "xenophyophora": {
+          "itemCount": 26
+        }, 
+        "protista": {
+          "itemCount": 8
+        }, 
+        "rhizopoda": {
+          "itemCount": 7909
+        }, 
+        "choanozoa": {
+          "itemCount": 310
+        }, 
+        "protozoa": {
+          "itemCount": 4239
+        }, 
+        "sarcomastigophora": {
+          "itemCount": 314
+        }
+      }, 
+      "itemCount": 28450
     }, 
-    "diptera": {
-      "itemCount": 34667
+    "plantae": {
+      "phylum": {
+        "marchantiophyta": {
+          "itemCount": 274903
+        }, 
+        "rhodophyta": {
+          "itemCount": 39494
+        }, 
+        "gnetophyta": {
+          "itemCount": 6097
+        }, 
+        "pteridophyta": {
+          "itemCount": 114430
+        }, 
+        "bryophyta": {
+          "itemCount": 1452489
+        }, 
+        "tracheophyta": {
+          "itemCount": 36311
+        }, 
+        "magnoliophyta": {
+          "itemCount": 4634460
+        }, 
+        "equisetophyta": {
+          "itemCount": 14132
+        }, 
+        "pinophyta": {
+          "itemCount": 53394
+        }, 
+        "lycopodiophyta": {
+          "itemCount": 20582
+        }
+      }, 
+      "itemCount": 6696945
     }
-  }
+  }, 
+  "itemCount": 27652650
 } 
 ```
 
