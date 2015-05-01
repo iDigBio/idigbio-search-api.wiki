@@ -170,8 +170,7 @@ import requests
 
 query_as_string = '{"rq":{"scientificname":"puma concolor"},"limit":10}'
 
-r = requests.post('http://beta-search.idigbio.org/v2/search/records/',data=query_as_string, headers={'content-type': 'application/j\
-son'})
+r = requests.post('http://beta-search.idigbio.org/v2/search/records/',data=query_as_string, headers={'content-type': 'application/json'})
 
 response_json = r.json()
 
