@@ -1,0 +1,26 @@
+
+## Limits
+
+Most iDigBio Search API endpoints accept the "limit" parameter to control the number of records returned.
+
+### default Limit
+
+defaultLimit: 100
+
+### max Limit
+
+maxLimit: 5000
+
+## Performance
+
+We have observed that the following may help improve performance while using the iDigBio Search API.
+
+### DO
+1. Do use the "fields" parameter if you are only interested in a small number of fields. This will limit the amount of data that must be gathered and returned.
+2. Do consider using the [Search and Download API](https://www.idigbio.org/wiki/index.php/IDigBio_Download_API) if you are interested in retrieving more than 5000 records.
+3. Do consider using one of the iDigBio client libraries since those should already be aware of API nuances.
+
+### DON'T
+1. Don't use very high offsets to page through results and get around the maxLimit. You will likely get better performance by breaking up your query into multiple smaller result sets than by trying to page through a huge number of records via high offsets. (see #2 in the "DO" section above)
+2. Don't submit a huge a query body with thousands of values. Think hundreds rather than thousands to avoid timeouts at the HTTP and proxy layers.
+
