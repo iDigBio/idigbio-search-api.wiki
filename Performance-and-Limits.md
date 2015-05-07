@@ -22,6 +22,6 @@ We have observed that the following may help improve performance while using the
 4. Do consider using one of the [iDigBio client libraries] (https://www.idigbio.org/wiki/index.php/IDigBio_API#Client_Libraries) since those should already be aware of API nuances.
 
 ### DON'T
-1. Don't use very high offsets to page through results and get around the maxLimit. You will likely get better performance by breaking up your query into multiple smaller result sets than by trying to page through a huge number of records via high offsets. (see #2 in the "DO" section above)
+1. Don't use very high offsets to page through results and get around the maxLimit. You will likely get better performance by breaking up your query into multiple smaller result sets than by trying to page through a huge number of records via high offsets. (see #2 and #3 in the "DO" section above)
 2. Don't submit a huge a query body with thousands of values. Think hundreds rather than thousands to avoid timeouts at the HTTP and proxy layers.
 
