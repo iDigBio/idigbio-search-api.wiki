@@ -51,6 +51,7 @@ Each request will also return a top level attribution block containing recordset
 ## Basic Access
 
 ```
+GET /v2/view/{uuid}
 GET /v2/view/{type}/{uuid}
 ```
 
