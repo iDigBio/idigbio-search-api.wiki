@@ -274,10 +274,10 @@ Parameter | Description
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 top_fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields] (#fields) with type records
 count | The number of top value to return
-dateField (or date_field) | the index date field to compute the histogram on (datecollected by default)
-minDate (or min_date) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
-maxDate (or max_date) | the maximum date to display, same formats as minDate
-dateInterval (or date_interval) | The interval of the histogram, supports year, month, week, day (year by default)
+date_field (or dateField) | the index date field to compute the histogram on (datecollected by default)
+min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+max_date (or maxDate) | the maximum date to display, same formats as minDate
+date_interval (or dateInterval) | The interval of the histogram, supports year, month, week, day (year by default)
 
 Display data bucketed by date fields, useful for building charts or histograms. Supports the same parameters as the [Top-N Records] (#top-n-records) endpoint for nesting data inside the histogram buckets.
 
@@ -290,9 +290,9 @@ Parameter | Description
 :-------------:|:--:
 t | Stat type, one of: api, digest, search
 recordset | Limit the display to a single recordset (by uuid).
-minDate (or min_date) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
-maxDate (or max_date) | the maximum date to display, same formats as minDate
-dateInterval (or date_interval) | The interval of the histogram, supports year, month, week, day (year by default)
+min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+max_date (or maxDate) | the maximum date to display, same formats as minDate
+date_interval (or dateInterval) | The interval of the histogram, supports year, month, week, day (year by default)
 
 Display stats data bucketed by date fields, useful for building charts or histograms. Stats returned depend on type:
 * API: Returns the Count of Records and Mediarecords per Recordset from our API stats for the date range
