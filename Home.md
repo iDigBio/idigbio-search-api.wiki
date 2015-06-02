@@ -78,6 +78,7 @@ fields | a list of fields to return, specified using the fieldName parameter fro
 fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields] (#fields) with type records
 limit | max results
 offset | skip results
+no_attribution | disable the attribution block when set
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
 
@@ -101,6 +102,7 @@ fields | a list of fields to return, specified using the fieldName parameter fro
 fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields] (#fields) with type records
 limit | max results
 offset | skip results
+no_attribution | disable the attribution block when set
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
 
