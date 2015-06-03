@@ -14,39 +14,45 @@ Results:
 
 ```JSON
 {
-itemCount: 27652650,
-lastModified: "2015-04-18T07:12:19.797Z",
-items: [
-{
-uuid: "0b657c62-fa7b-400e-8f47-d05bb3bbc463",
-type: "records",
-data: { },
-indexTerms: {
-kingdom: "animalia",
-geopoint: {
-lon: -72.899,
-lat: 41.421
-},
-scientificname: "catocala nr. ilia; assemblage taxa here"
-}
-},
-{
-uuid: "12e6980a-1331-4b19-8714-b6c5f0385c0f",
-type: "records",
-data: { },
-indexTerms: {
-kingdom: "animalia",
-geopoint: {
-lon: -99.265177,
-lat: 30.710141000000004
-},
-scientificname: "dellea wilbernsensis"
-}
-}
-],
-attribution: [
-{}
-]
+   itemCount:27652650,
+   lastModified:"2015-04-18T07:12:19.797Z",
+   items:[
+      {
+         uuid:"0b657c62-fa7b-400e-8f47-d05bb3bbc463",
+         type:"records",
+         data:{
+
+         },
+         indexTerms:{
+            kingdom:"animalia",
+            geopoint:{
+               lon:-72.899,
+               lat:41.421
+            },
+            scientificname:"catocala nr. ilia; assemblage taxa here"
+         }
+      },
+      {
+         uuid:"12e6980a-1331-4b19-8714-b6c5f0385c0f",
+         type:"records",
+         data:{
+
+         },
+         indexTerms:{
+            kingdom:"animalia",
+            geopoint:{
+               lon:-99.265177,
+               lat:30.710141000000004
+            },
+            scientificname:"dellea wilbernsensis"
+         }
+      }
+   ],
+   attribution:[
+      {
+
+      }
+   ]
 }
 ```
 
