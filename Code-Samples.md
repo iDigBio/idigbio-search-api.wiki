@@ -8,9 +8,15 @@ A query submitted as a **POST** request must be supplied as JSON in the content 
 Request only certain fields in the output with the fields parameter.
 
 ```
+fields=["scientificname","kingdom","geopoint"]
+```
+
+A full url-encoded would look something like:
+
+```
 http://beta-search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]
 ```
-Results:
+and produce the following results (attribution trimmed for brevity):
 
 ```JSON
 {
