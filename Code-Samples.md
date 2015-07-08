@@ -14,7 +14,7 @@ fields=["scientificname","kingdom","geopoint"]
 A full url-encoded would look something like:
 
 ```
-http://beta-search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]
+https://search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]
 ```
 and produce the following results (attribution trimmed for brevity):
 
@@ -91,13 +91,13 @@ rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D
 The query request via HTTP GET with a curl command, adding a limit of 5:
 
 ```
-$ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5'
+$ curl -s 'https://search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5'
 ```
 
 If we pipe the result to 'json_pp' to "prettify" and 'head' to reduce the number of output lines to 25:
 
 ```
-$ curl -s 'http://beta-search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5' | json_pp | head -n 25
+$ curl -s 'https://search.idigbio.org/v2/search/records/?rq=%7B%22scientificname%22%3A+%22puma+concolor%22%7D&limit=5' | json_pp | head -n 25
 ```
 The search API responds with something like the following:
 
@@ -145,7 +145,7 @@ Given a JSON query:
 We can use curl to issue a POST rather than a GET by specifying the query in the curl data paramter (-d or --data):
 
 ```
-$ curl -s -H "Content-Type: application/json" -d '{"limit":5,"rq":{"scientificname":"puma concolor"}}' 'http://beta-search.idigbio.org/v2/search/records'
+$ curl -s -H "Content-Type: application/json" -d '{"limit":5,"rq":{"scientificname":"puma concolor"}}' 'https://search.idigbio.org/v2/search/records'
 ```
 
 If we place the query into a file such as pumaconcolor.json we can use the @ symbol to reference the file.
@@ -164,7 +164,7 @@ $ cat pumaconcolor.json
 And again, the curl request with 'json_pp' and 'head':
 
 ```
-$ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'http://beta-search.idigbio.org/v2/search/records' | json_pp | head
+$ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'https://search.idigbio.org/v2/search/records' | json_pp | head
 {
    "attribution" : [
       {
@@ -228,7 +228,7 @@ import requests
 
 query_as_string = '{"rq":{"scientificname":"puma concolor"},"limit":10}'
 
-r = requests.post('http://beta-search.idigbio.org/v2/search/records/',data=query_as_string, headers={'content-type': 'application/json'})
+r = requests.post('https://search.idigbio.org/v2/search/records/',data=query_as_string, headers={'content-type': 'application/json'})
 
 response_json = r.json()
 
@@ -268,7 +268,7 @@ record_df <- idig_search_records(rq=list(genus="acer"), limit=10)
 The following javascript AJAX request performs a query for specimen records of the genus "acer" that have image media records associated with them, with a limit of 5 records
 
 ```javascript
-$.ajax("http://beta-search.idigbio.org/v2/search/records/", 
+$.ajax("https://search.idigbio.org/v2/search/records/", 
 {
     dataType: 'json',
     contentType: 'application/json',
@@ -290,7 +290,7 @@ A complete HTML sample that will display the results in a web page:
 <pre id="results"></pre>
 
 <script>
-$.ajax("http://beta-search.idigbio.org/v2/search/records/", {
+$.ajax("https://search.idigbio.org/v2/search/records/", {
     dataType: 'json',
     contentType: 'application/json',
     type: "POST",
