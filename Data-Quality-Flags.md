@@ -1,3 +1,5 @@
+Flag | Definition
+:--: | :--:
 idigbio_isocountrycode_added | iDigBio ISO 3166-1 alpha-3 Country Code Added.
 dwc_continent_added | Darwin Core Continent Added.
 geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed to be WGS84).
