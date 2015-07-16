@@ -21,11 +21,11 @@ geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed t
 geopoint_low_precision | Geographic Coordinate has Low Precision.
 geopoint_similar_coord | Geographic Coordinate had similar latitude and longitude (+/- lat == +/- lon).
 idigbio_isocountrycode_added | iDigBio ISO 3166-1 alpha-3 Country Code Added.
+rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
+rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
+rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
 rev_geocode_both_sign | Geographic Coordinate had its Latitude and Longitude negated to place it in correct country.
 rev_geocode_flip | Geographic Coordinate had its Latitude and Longitude swapped to place it in correct country.
 rev_geocode_flip_both_sign | Geographic Coordinate had its Latitude and Longitude both swapped and negated to place it in correct country.
 rev_geocode_flip_lat_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Latitude negated to place it in correct country.
 rev_geocode_flip_lon_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Longitude negated to place it in correct country.
-rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
-rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
-rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
