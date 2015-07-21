@@ -39,8 +39,16 @@ rev_geocode_flip_both_sign | Geographic Coordinate had its Latitude and Longitud
 rev_geocode_flip_lat_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Latitude negated to place it in correct country.
 rev_geocode_flip_lon_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Longitude negated to place it in correct country.
 
-##Code Examples
+##Query Examples
 
+Searching records for the flag ```scientificname_added```:
+
+```json
+{
+  "flags":"scientificname_added"
+}
+```
+GET http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22}
 
 
 
