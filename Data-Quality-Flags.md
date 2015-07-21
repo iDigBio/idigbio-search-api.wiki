@@ -1,5 +1,14 @@
+##Purpose
+This document describes how iDigBio identifies known data quality issues of ingested specimen data and represents them in the iDigBio Search API. During the ingestion process, iDigBio often encounters data that are missing, factually incorrect, or out of compliance with meta-data standards and controlled vocabularies. To facilitate indexing, corrections are made to these data and they are flagged in the search API. 
+
+
+##Flags
+The table below describes the flags currently used by iDigBio: 
+
+
 Flag | Definition
 :--: | :--:
+scientificname_added | No scientific name provided. 
 datecollected_bounds | Date Collected out of bounds (1700-01-02, Date of Indexing).
 dwc_class_added | Darwin Core Class Added.
 dwc_class_replaced | Darwin Core Class Corrected.
@@ -29,3 +38,10 @@ rev_geocode_flip | Geographic Coordinate had its Latitude and Longitude swapped 
 rev_geocode_flip_both_sign | Geographic Coordinate had its Latitude and Longitude both swapped and negated to place it in correct country.
 rev_geocode_flip_lat_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Latitude negated to place it in correct country.
 rev_geocode_flip_lon_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Longitude negated to place it in correct country.
+
+##Code Examples
+
+
+
+
+
