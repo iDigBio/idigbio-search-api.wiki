@@ -48,7 +48,7 @@ Searching records for the flag ```scientificname_added```:
   "flags":"scientificname_added"
 }
 ```
-GET http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22}
+    GET http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22}
 
 
 
