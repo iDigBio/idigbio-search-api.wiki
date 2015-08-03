@@ -48,8 +48,16 @@ Searching records for the flag ```scientificname_added```:
   "flags":"scientificname_added"
 }
 ```
-    GET http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22}
+    http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22}
 
+Searching my recordset records that are flagged with ```scientificname_added```:
 
+```json
+{
+  "flags":"scientificname_added",
+  "recordset":"c38b867b-05f3-4733-802e-d8d2d3324f84"
+}
+```
+    http://search.idigbio.org/v2/search/records?rq={%22flags%22:%22scientificname_added%22,%22recordset%22:%22c38b867b-05f3-4733-802e-d8d2d3324f84%22}
 
 
