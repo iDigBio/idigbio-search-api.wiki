@@ -28,7 +28,7 @@ geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum.
 geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed to be WGS84).
 geopoint_low_precision | Geographic Coordinate has Low Precision.
 geopoint_similar_coord | Geographic Coordinate had similar latitude and longitude (+/- lat == +/- lon).
-idigbio_isocountrycode_added | iDigBio ISO 3166-1 alpha-3 Country Code Added. [https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)[iDigBio correction table](https://github.com/iDigBio/idb-backend/blob/caa1c03d11aa7a781de972aad6c760409733e011/idb/data_tables/locality_data.py)
+idigbio_isocountrycode_added | iDigBio ISO 3166-1 alpha-3 Country Code Added. [https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  [iDigBio correction table](https://github.com/iDigBio/idb-backend/blob/caa1c03d11aa7a781de972aad6c760409733e011/idb/data_tables/locality_data.py)
 rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
 rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
 rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
