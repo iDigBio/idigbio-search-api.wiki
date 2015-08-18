@@ -9,17 +9,17 @@ The table below describes the flags currently used by iDigBio:
 Flag | Definition
 :--: | :--:
 datecollected_bounds | Date Collected out of bounds (1700-01-02, Date of Indexing).
-dwc_class_added | Darwin Core Class Added.
+dwc_class_added | Darwin Core Class Added. [http://terms.tdwg.org/wiki/dwc:class](http://terms.tdwg.org/wiki/dwc:class)
 dwc_class_replaced | Darwin Core Class Corrected.
-dwc_continent_added | Darwin Core Continent Added.
+dwc_continent_added | Darwin Core Continent Added. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
 dwc_continent_replaced | Darwin Core Continent Corrected.
-dwc_country_added | Darwin Core Country Added.
+dwc_country_added | Darwin Core Country Added. [http://terms.tdwg.org/wiki/dwc:country](http://terms.tdwg.org/wiki/dwc:country)
 dwc_country_replaced | Darwin Core Country Corrected.
-dwc_kingdom_added | Darwin Core Kingdom Added.
+dwc_kingdom_added | Darwin Core Kingdom Added. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
 dwc_kingdom_replaced | Darwin Core Kingdom Corrected.
-dwc_order_added | Darwin Core Order Added.
+dwc_order_added | Darwin Core Order Added. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
 dwc_order_replaced | Darwin Core Order Corrected.
-dwc_phylum_added | Darwin Core Phylum Added.
+dwc_phylum_added | Darwin Core Phylum Added. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
 dwc_phylum_replaced | Darwin Core Phylum Corrected.
 dwc_stateprovince_replaced | Darwin Core State or Province Corrected.
 geopoint_0_coord | Geographic Coordinate had literal '0' values.
