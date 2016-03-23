@@ -8,6 +8,7 @@ The table below describes the flags currently used by iDigBio:
 Flag | Definition
 :--: | :--:
 datecollected_bounds | Date Collected out of bounds (1700-01-02, Date of Indexing).
+dwc_basisofrecord_paleo_conflict | Basis of Record was not FossilSpecimen, but the record contains paleo context terms.
 dwc_class_added | Darwin Core Class Added. [http://terms.tdwg.org/wiki/dwc:class](http://terms.tdwg.org/wiki/dwc:class)
 dwc_class_replaced | Darwin Core Class Corrected.
 dwc_continent_added | Darwin Core Continent Added. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
@@ -26,23 +27,23 @@ geopoint_bounds | Geographic Coordinate was out of bounds.
 geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum.
 geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed to be WGS84).
 geopoint_low_precision | Geographic Coordinate has Low Precision.
-geopoint_similar_coord | Geographic Coordinate had similar latitude and longitude (+/- lat == +/- lon).
 geopoint_pre_flip | Prior to examining other factors, the magnitude of latitude was determined to be greater than 180, and the longitude was less than 90, so their values were swapped.
+geopoint_similar_coord | Geographic Coordinate had similar latitude and longitude (+/- lat == +/- lon).
 idigbio_isocountrycode_added | iDigBio [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  Country Code Added.  [iDigBio correction table](https://github.com/iDigBio/idb-backend/blob/caa1c03d11aa7a781de972aad6c760409733e011/idb/data_tables/locality_data.py)
-rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
+rev_geocode_both_sign | Geographic Coordinate had its Latitude and Longitude negated to place it in correct country.
+rev_geocode_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country. 
 rev_geocode_eez | The Reverse geocode does not fall within the land boarders of a country, but does fall inside a countries' exclusive economic zone water boundary (approx. 200 miles from shore).
 rev_geocode_eez_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country's exclusive economic zone.
 rev_geocode_failure | The point was not able to be reverse geocoded to any country.
-rev_geocode_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country. 
-rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
-rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
-rev_geocode_both_sign | Geographic Coordinate had its Latitude and Longitude negated to place it in correct country.
 rev_geocode_flip | Geographic Coordinate had its Latitude and Longitude swapped to place it in correct country.
 rev_geocode_flip_both_sign | Geographic Coordinate had its Latitude and Longitude both swapped and negated to place it in correct country.
 rev_geocode_flip_lat_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Latitude negated to place it in correct country.
 rev_geocode_flip_lon_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Longitude negated to place it in correct country.
+rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
+rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
+rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
 scientificname_added | Scientific name added by concatenating genus and species.
-dwc_basisofrecord_paleo_conflict | Basis of Record was not FossilSpecimen, but the record contains paleo context terms.
+
 
 ##Query Examples
 
