@@ -28,7 +28,7 @@ A query submitted as a POST request must be supplied as JSON in the content body
 * [Mapping](#mapping)
  * [Create Map](#create-map)
  * [Retrieve Map Definition](#retrieve-map-definition)
- * [Tiled Geohash](#tiled-geojson)
+ * [Tiled GeoJSON](#tiled-geojson)
  * [Tiled UTF-8 Grid](#tiled-utf8grid)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
