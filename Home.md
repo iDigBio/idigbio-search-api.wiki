@@ -32,7 +32,7 @@ A query submitted as a POST request must be supplied as JSON in the content body
  * [Tiled UTF-8 Grid](#tiled-utf8grid)
  * [Tiled PNG](#tiled-png)
  * [Map Points](#map-points)
-* [Summary] (#summary)
+ * [Summary] (#summary)
  * [Top-N Records] (#top-n-records)
  * [Top-N Media Records] (#top-n-mediarecords)
  * [Record Count] (#record-count)
