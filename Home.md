@@ -63,6 +63,16 @@ Returns idigbio record format (legacy api), equivalent to the current legacy api
 ## Basic searching
 
 ```
+GET /v2/search/{type}/?{parameters}
+```
+{type} is one of: records, mediarecords, recordsets
+
+{parameters} : type-specific query string and parameters
+
+# Records
+## Searching for record objects
+
+```
 GET, POST /v2/search/records/
 ```
 Deprecated endpoint:
@@ -74,8 +84,8 @@ Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
-fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
-fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields] (#fields) with type records
+fields | a list of fields to return, specified using the fieldName parameter from [Fields](#fields) with type records
+fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields](#fields) with type records
 limit | max results
 offset | skip results
 no_attribution | disable the attribution block when set
@@ -98,13 +108,32 @@ Parameter | Description
 mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
 sort | field to sort on, pick from [Media Query Fields](Index-Fields#media-query-fields)
-fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
-fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields] (#fields) with type records
+fields | a list of fields to return, specified using the fieldName parameter from [Fields](#fields) with type mediarecords
+fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields](#fields) with type records
 limit | max results
 offset | skip results
 no_attribution | disable the attribution block when set
 
 Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
+
+# Recordsets
+## Searching for recordset objects
+
+```
+GET, POST /v2/search/recordsets/
+```
+
+Parameter | Description
+:-------------:|:--:
+rsq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
+sort | field to sort on, pick from [Record Query Fields](Index-Fields#record-query-fields)
+fields | a list of fields to return, specified using the fieldName parameter from [Fields](#fields) with type records
+fields_exclude | a list of fields to exclude, specified using the fieldName parameter from [Fields](#fields) with type records
+limit | max results
+offset | skip results
+
+Returns idigbio record format (legacy api), plus additional top level keys with parsed index terms.
+
 
 # Mapping
 
@@ -186,7 +215,7 @@ GET, POST /v2/summary/top/basic/
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-top_fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type records
+top_fields | a list of fields to return, specified using the fieldName parameter from [Fields](#fields) with type records
 count | The number of top value to return
 
 Returns a custom JSON format containing the top-N (where n is specified with count) values for a given field. Scientificname is the default field. When multiple fields are supplied, the values will be nested inside each-other. This allows you to build field heirarchies. For example:
@@ -207,10 +236,10 @@ Parameter | Description
 :-------------:|:--:
 mq | Search Query in [iDigBio Query Format](Query-Format), using [Media Query Fields](Index-Fields#media-query-fields)
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-top_fields | a list of fields to return, specified using the fieldName parameter from [Fields] (#fields) with type mediarecords
+top_fields | a list of fields to return, specified using the fieldName parameter from [Fields](#fields) with type mediarecords
 count | The number of top value to return
 
-As in [Top-N-Records] (#top-n-records), but supporting media queries, and fields from the mediarecord type. Flags is the default summary field.
+As in [Top-N-Records](#top-n-records), but supporting media queries, and fields from the mediarecord type. Flags is the default summary field.
 
 ## Record Count
 
@@ -274,14 +303,14 @@ GET, POST /v2/summary/datehist
 Parameter | Description
 :-------------:|:--:
 rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#record-query-fields)
-top_fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields] (#fields) with type records
+top_fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields](#fields) with type records
 count | The number of top value to return
 date_field (or dateField) | the index date field to compute the histogram on (datecollected by default)
 min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
 max_date (or maxDate) | the maximum date to display, same formats as minDate
 date_interval (or dateInterval) | The interval of the histogram, supports year, month, week, day (year by default)
 
-Display data bucketed by date fields, useful for building charts or histograms. Supports the same parameters as the [Top-N Records] (#top-n-records) endpoint for nesting data inside the histogram buckets.
+Display data bucketed by date fields, useful for building charts or histograms. Supports the same parameters as the [Top-N Records](#top-n-records) endpoint for nesting data inside the histogram buckets.
 
 ## Stats
 
