@@ -180,7 +180,7 @@ $ curl -s -H "Content-Type: application/json" --data @pumaconcolor.json 'https:/
 
 ## Python
 
-Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API] (https://pypi.python.org/pypi/idigbio).
+Rather than writing python code directly at the API, consider using the [Python Client for the iDigBio Search API](https://pypi.python.org/pypi/idigbio).
 
 The iDigBio python client library can be installed via pip:
 
@@ -255,7 +255,7 @@ usa | nm | eddy | sabertooth camel maze, dry cave; pecos river
 
 ## R
 
-Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API] (https://github.com/idigbio/ridigbio)
+Rather than writing R code directly against the API, consider using the [ridigbio R Package for Search API](https://github.com/idigbio/ridigbio)
 
 ```R
 install_github("idigbio/ridigbio")
