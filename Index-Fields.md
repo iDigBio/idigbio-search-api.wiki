@@ -1,4 +1,4 @@
-Additional fields may be available, and can be queried via the [field metadata api endpoint] (Home#fields)
+Additional fields may be available, and can be queried via the [field metadata api endpoint](Home#fields)
 
 # Media Query Fields
 
