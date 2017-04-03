@@ -21,6 +21,7 @@ These are the fields available when using the **rq** parameter:
 
 field name | type
 :-------------:|:--:
+associatedsequences | [String](Query-Format#all-fields)
 barcodevalue | [String](Query-Format#all-fields)
 basisofrecord | [String](Query-Format#all-fields)
 catalognumber | [String](Query-Format#all-fields)
@@ -72,3 +73,15 @@ verbatimeventdate | [String](Query-Format#all-fields)
 verbatimlocality | [String](Query-Format#all-fields)
 version | [Number](Query-Format#numeric-fields)
 waterbody | [String](Query-Format#all-fields)
+
+
+# Recordset Query Fields
+
+These are the fields available when using the **rsq** parameter:
+
+field name | type
+:-------------:|:--:
+uuid | [String](Query-Format#all-fields)
+emllink | [String](Query-Format#all-fields)
+archivelink | [String](Query-Format#all-fields)
+name | [String](Query-Format#all-fields)
