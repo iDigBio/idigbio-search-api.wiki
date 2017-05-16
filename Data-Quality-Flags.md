@@ -1,7 +1,7 @@
-##Purpose
+## Purpose
 This document describes how iDigBio identifies known data quality issues of ingested specimen data and represents them in the iDigBio Search API. During the ingestion process, iDigBio often encounters data that are missing, factually incorrect, or out of compliance with meta-data standards and controlled vocabularies. For example, Taxonomic Names are added from the [GBIF Backbone Taxonomy](http://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c). To facilitate indexing, corrections are made to these data and they are flagged in the search API. 
 
-##Flags
+## Flags
 The table below describes the flags currently used by iDigBio: 
 
 
@@ -45,7 +45,7 @@ rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct 
 scientificname_added | Scientific name added by concatenating genus and species.
 
 
-##Query Examples
+## Query Examples
 
 Searching records for the flag ```scientificname_added```:
 
