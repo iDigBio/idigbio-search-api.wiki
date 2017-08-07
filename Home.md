@@ -37,6 +37,7 @@ A query submitted as a POST request must be supplied as JSON in the content body
 * [Top-N Media Records](#top-n-mediarecords)
 * [Record Count](#record-count)
 * [Media Record Count](#mediarecord-count)
+* [Recordset Count](#recordset-count)
 * [Record Modified](#record-modified)
 * [Media Record Modified](#mediarecord-modified)
 * [Date Histogram](#date-histogram)
