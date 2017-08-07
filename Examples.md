@@ -1824,7 +1824,7 @@ See 6.png for example map return
 
 ### Get the number of recordsets in iDigBio
 
-Get the number of recordsets "in iDigBio" that are marked for Ingestion. This is the number displayed in the iDigBio portal and the iDigBio Python Client and is generally more useful than the bare count at the /summary/count/ endpoint for recordsets.
+Get the number of recordsets in iDigBio that are marked for Ingestion. This is the number displayed in the iDigBio portal and the iDigBio Python Client and is generally more useful than the bare count at the /summary/count/ endpoint for recordsets.
 
      GET {0}/v2/summary/count/recordsets/?rsq={rsq} 
 
