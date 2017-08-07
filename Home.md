@@ -270,6 +270,18 @@ rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query F
 
 Returns the number of media records that match a search.
 
+## Recordset Count
+
+```
+GET, POST /v2/summary/count/recordsets/
+```
+
+Parameter | Description
+:-------------:|:--:
+rsq | Search Query in [iDigBio Query Format](Query-Format)
+
+Returns the number of recordsets that match a search.
+
 ## Record Modified
 
 ```
