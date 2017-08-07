@@ -279,7 +279,7 @@ GET, POST /v2/summary/count/recordsets/
 
 Parameter | Description
 :-------------:|:--:
-rsq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query Fields](Index-Fields#recordset-query-fields)
+rsq | Search Query in [iDigBio Query Format](Query-Format), using [Recordset Query Fields](Index-Fields#recordset-query-fields)
 
 Returns the number of recordsets that match a search.
 
