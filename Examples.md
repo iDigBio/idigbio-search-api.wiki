@@ -1822,6 +1822,29 @@ See 6.png for example map return
 ```
 
 
+### Get the number of recordsets in iDigBio
+
+Get the number of recordsets "in iDigBio" that are marked for Ingestion. This is the number displayed in the iDigBio portal and the iDigBio Python Client and is generally more useful than the bare count at the /summary/count/ endpoint for recordsets.
+
+     GET {0}/v2/summary/count/recordsets/?rsq={rsq} 
+
+```JSON
+{
+  "rsq": {
+    "data.ingest": "true"
+  }
+} 
+```
+
+     GET http://search.idigbio.org/v2/summary/count/recordsets?rsq={%22data.ingest%22:%22true%22}
+
+```JSON
+{
+itemCount: 1671
+}
+```
+
+
 ---------
 
 ### Get the histogram of Collection Dates for a search by record property, for the last 10 years 
