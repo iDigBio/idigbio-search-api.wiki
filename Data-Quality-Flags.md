@@ -24,7 +24,7 @@ dwc_phylum_replaced | Darwin Core Phylum Corrected.
 dwc_stateprovince_replaced | Darwin Core State or Province Corrected.
 geopoint_0_coord | Geographic Coordinate had literal '0' values.
 geopoint_bounds | Geographic Coordinate was out of bounds.
-geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum. [http://rs.tdwg.org/dwc/terms/#geodeticDatum] (http://rs.tdwg.org/dwc/terms/#geodeticDatum)
+geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum. [http://terms.tdwg.org/wiki/geodeticDatum] (http://terms.tdwg.org/wiki/)
 geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed to be WGS84).
 geopoint_low_precision | Geographic Coordinate has Low Precision.
 geopoint_pre_flip | Prior to examining other factors, the magnitude of latitude was determined to be greater than 180, and the longitude was less than 90, so their values were swapped.
