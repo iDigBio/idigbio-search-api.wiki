@@ -14,53 +14,97 @@ fields=["scientificname","kingdom","geopoint"]
 A full url-encoded would look something like:
 
 ```
-https://search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]
+https://search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22]
 ```
-and produce the following results (attribution trimmed for brevity):
+and produce the following results (trimmed for brevity):
 
 ```JSON
 {
-   itemCount:27652650,
-   lastModified:"2015-04-18T07:12:19.797Z",
-   items:[
+   "items" : [
       {
-         uuid:"0b657c62-fa7b-400e-8f47-d05bb3bbc463",
-         type:"records",
-         data:{
-
+         "uuid" : "d3747526-4aa9-4193-8864-1eb10c090f9a",
+         "indexTerms" : {
+            "scientificname" : "srianta dawsoni",
+            "kingdom" : "animalia"
          },
-         indexTerms:{
-            kingdom:"animalia",
-            geopoint:{
-               lon:-72.899,
-               lat:41.421
-            },
-            scientificname:"catocala nr. ilia; assemblage taxa here"
+         "data" : {},
+         "type" : "records"
+      },
+      {
+         "type" : "records",
+         "indexTerms" : {
+            "scientificname" : "netsepoye hawesi",
+            "kingdom" : "animalia"
+         },
+         "data" : {},
+         "uuid" : "8b1f86b8-2a57-4f9b-a8ae-6208af69c3de"
+      },
+      {
+         "uuid" : "37ac603e-c90e-4c79-9d3c-8ddfa9ec5746",
+         "type" : "records",
+         "data" : {},
+         "indexTerms" : {
+            "scientificname" : "srianta iarlis",
+            "kingdom" : "animalia"
          }
       },
       {
-         uuid:"12e6980a-1331-4b19-8714-b6c5f0385c0f",
-         type:"records",
-         data:{
-
+         "uuid" : "9382cb97-6371-407b-9561-28090a8b1d80",
+         "data" : {},
+         "indexTerms" : {
+            "kingdom" : "animalia",
+            "scientificname" : "orestiacanthus fergusi"
          },
-         indexTerms:{
-            kingdom:"animalia",
-            geopoint:{
-               lon:-99.265177,
-               lat:30.710141000000004
-            },
-            scientificname:"dellea wilbernsensis"
-         }
-      }
-   ],
-   attribution:[
+         "type" : "records"
+      },
       {
-
-      }
-   ]
-}
+         "uuid" : "87282c92-c2e1-41fd-8238-b92d27b70fd0",
+         "type" : "records",
+         "indexTerms" : {
+            "scientificname" : "falcatus falcatus",
+            "kingdom" : "animalia"
+         },
+         "data" : {}
+      },
 ```
+## HTTPie
+
+
+[HTTPie](https://httpie.org/) is a cross-platform command-line http tool that is easier to use than curl because it is smart about url encoding and query parameters.  The human writing the query does not need to do anything special just to get the tool to interpret it correctly. HTTPie also automatically pretty-prints results.
+
+For example, find records of genus Puma that contain geopoint data and return only 3 fields - scientific name, kingdom, geopint (trimmed for brevity):
+
+```bash
+$ http 'https://search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]&rq={"geopoint": {"type": "exists"}, "genus":"puma"}&limit=5'
+{
+   "itemCount" : 1763,
+   "items" : [
+      {
+         "type" : "records",
+         "indexTerms" : {
+            "geopoint" : {
+               "lat" : 15.62601,
+               "lon" : -93.10986
+            },
+            "kingdom" : "animalia",
+            "scientificname" : "herpailurus yagouaroundi"
+         },
+         "uuid" : "1cb75cc0-b232-4192-8a5a-4f4f0f43dff1",
+         "data" : {}
+      },
+      {
+         "data" : {},
+         "uuid" : "e2ba3f7e-aa63-4f53-94af-18be9b5df47e",
+         "indexTerms" : {
+            "scientificname" : "herpailurus yagouaroundi",
+            "kingdom" : "animalia",
+            "geopoint" : {
+               "lon" : -93.10986,
+               "lat" : 15.62601
+            }
+         },
+```
+
 
 ## cURL
 
