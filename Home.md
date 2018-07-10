@@ -4,7 +4,7 @@ Please join our list at idigbio-api-users-l@lists.ufl.edu if you are using our A
 
 Below is the specification for the iDigBio Search API, also known as the iDigBio API v2. It uses technology and patterns common in other parts of iDigBio to build a wrapper around the full Elasticsearch API, exposing a minimal subset. The code in this repository implements all of the documented functionality, although it may not be bug free or optimal.
 
-There are several things not covered here, such as this API's relation to the [v2 Access API](https://www.idigbio.org/wiki/index.php/IDigBio_API_v1_Specification).
+There are several things not covered here, such as this API's relation to the [v2 Access API](https://www.idigbio.org/wiki/index.php/IDigBio_API_v1_Specification). This is one of several APIs available, please review the [iDigBio API Overview](https://www.idigbio.org/wiki/index.php/IDigBio_API) for more information about additional ways to access iDigBio data.
 
 ## Overview
 
