@@ -1,8 +1,10 @@
-This document is manually maintained. Additional fields may be available, and can be queried via the [field metadata api endpoint](Home#fields) which is generated live and is always current.
+This document is manually maintained. Additional fields may be available, and can be discovered via the [field metadata API endpoint](Home#fields) which is generated live and is always current.
+
+Non-indexed fields can also be searched by using the full field name as returned in the metadata API endpoint eg to search the original country as provided to iDigBio, you can refer to the field "data.dwc:country".
 
 # Media Query Fields
 
-These are the fields available when using the **mq** parameter:
+These are the fields available directly when using the **mq** parameter:
 
 field name | type
 :-------------:|:--:
@@ -17,7 +19,7 @@ hasSpecimen | [Boolean](Query-Format#boolean-fields)
 
 # Record Query Fields
 
-These are the fields available when using the **rq** parameter:
+These are the fields available directly when using the **rq** parameter:
 
 field name | type
 :-------------:|:--:
@@ -77,7 +79,7 @@ waterbody | [String](Query-Format#all-fields)
 
 # Recordset Query Fields
 
-These are the fields available when using the **rsq** parameter:
+These are the fields available directly when using the **rsq** parameter:
 
 field name | type
 :-------------:|:--:
