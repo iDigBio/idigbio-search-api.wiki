@@ -1,6 +1,6 @@
 Additional Questions and Answers and Howtos regarding the search API
 
-## Q: How do I search for 'NSF_TCN' in dynamicProperties?
+## Q: How do I search for 'NSF_TCN' in dwc:dynamicProperties?
 
 There are at least two possible methods.
 
@@ -120,3 +120,7 @@ https://www.idigbio.org/wiki/index.php/IDigBio_Download_API
 2. Using a client library, such as the iDigBio R client, a similar query can be created by using the examples at the following link (replace "parasite" with "nsf_tcn").
 
 https://rdrr.io/cran/ridigbio/man/idig_search_records.html
+
+## Q: How do I search for content in dwc:datasetName?
+
+TBD
