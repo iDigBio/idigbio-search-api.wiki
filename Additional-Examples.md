@@ -112,7 +112,7 @@ $ http 'https://search.idigbio.org/v2/search/records/?rq={"data.dwc:dynamicPrope
 ```
 
 
-If you wanted to download the actual records you could use that same query with the Download API.
+If you wanted to download the records bundled in an archive you could use that same query with the Download API.
 
 https://www.idigbio.org/wiki/index.php/IDigBio_Download_API
 
