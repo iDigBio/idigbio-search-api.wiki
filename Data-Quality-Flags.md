@@ -20,19 +20,53 @@ Flag | Definition
 :--: | :--:
 datecollected_bounds | Date Collected out of bounds (1700-01-02, Date of Indexing).
 dwc_basisofrecord_paleo_conflict | Basis of Record was not FossilSpecimen, but the record contains paleo context terms.
+dwc_acceptednameusageid_added | tbd |
+dwc_basisofrecord_invalid | tbd |
+dwc_basisofrecord_removed | tbd |
 dwc_class_added | Darwin Core Class Added. [http://terms.tdwg.org/wiki/dwc:class](http://terms.tdwg.org/wiki/dwc:class)
 dwc_class_replaced | Darwin Core Class Corrected.
 dwc_continent_added | Darwin Core Continent Added. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
 dwc_continent_replaced | Darwin Core Continent Corrected.
 dwc_country_added | Darwin Core Country Added. [http://terms.tdwg.org/wiki/dwc:country](http://terms.tdwg.org/wiki/dwc:country)
 dwc_country_replaced | Darwin Core Country Corrected.
+dwc_datasetid_added | tbd |
+dwc_datasetid_replaced | tbd |
+dwc_family_added | tbd |
+dwc_family_replaced | tbd |
+dwc_genus_added | tbd |
+dwc_genus_replaced | tbd |
+dwc_infraspecificepithet_added | tbd |
+dwc_infraspecificepithet_replaced | tbd |
 dwc_kingdom_added | Darwin Core Kingdom Added. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
 dwc_kingdom_replaced | Darwin Core Kingdom Corrected.
+dwc_kingdom_suspect | tbd |
+dwc_multimedia_added | tbd |
 dwc_order_added | Darwin Core Order Added. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
 dwc_order_replaced | Darwin Core Order Corrected.
+dwc_originalnameusageid_added | tbd |
+dwc_parentnameusageid_added | tbd |
 dwc_phylum_added | Darwin Core Phylum Added. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
 dwc_phylum_replaced | Darwin Core Phylum Corrected.
+dwc_scientificnameauthorship_added | tbd |
+dwc_specificepithet_added | tbd |
+dwc_specificepithet_replaced | tbd |
 dwc_stateprovince_replaced | Darwin Core State or Province Corrected.
+dwc_stateprovince_replaced | tbd |
+dwc_taxonid_added | tbd |
+dwc_taxonid_replaced | tbd |
+dwc_taxonomicstatus_added | tbd |
+dwc_taxonomicstatus_replaced | tbd |
+dwc_taxonrank_added | tbd |
+dwc_taxonrank_invalid | Taxonrank supplied not contained in controlled vocabulary. |
+dwc_taxonrank_removed | tbd |
+dwc_taxonrank_replaced | tbd |
+dwc_taxonremarks_added | tbd |
+dwc_taxonremarks_replaced | tbd |
+gbif_canonicalname_added | tbd |
+gbif_genericname_added | tbd |
+gbif_reference_added | tbd |
+gbif_taxon_corrected | tbd |
+gbif_vernacularname_added | tbd |
 geopoint_0_coord | Geographic Coordinate had literal '0' values.
 geopoint_bounds | Geographic Coordinate was out of bounds.
 geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum. [http://terms.tdwg.org/wiki/geodeticDatum](http://terms.tdwg.org/wiki/)
@@ -54,7 +88,7 @@ rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place i
 rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
 rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
 scientificname_added | Scientific name added by concatenating genus and species.
-
+taxon_match_failed | tbd |
 
 ## Query Examples
 
