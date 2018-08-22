@@ -39,34 +39,33 @@ dwc_infraspecificepithet_added | tbd |
 dwc_infraspecificepithet_replaced | tbd |
 dwc_kingdom_added | Darwin Core Kingdom added where none was provided. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
 dwc_kingdom_replaced | Darwin Core Kingdom replaced with a standardized value from GBIF Backbone Taxonomy.
-dwc_kingdom_suspect | GBIF Backbone Taxonomy match would have moved organism into a different Kingdom but due to data provider feedback, this flag is set instead. |
+dwc_kingdom_suspect | Darwin Core Kingdom not replaced with a standardized value from GBIF Backbone Taxonomy due to insufficient confidence level. |
 dwc_multimedia_added | tbd |
 dwc_order_added | Darwin Core Order added where none was provided. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
 dwc_order_replaced | Darwin Core Order replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_originalnameusageid_added | tbd |
 dwc_parentnameusageid_added | tbd |
-dwc_phylum_added | Darwin Core Phylum Added. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
-dwc_phylum_replaced | Darwin Core Phylum Corrected.
+dwc_phylum_added | Darwin Core Phylum added where none was provided. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
+dwc_phylum_replaced | Darwin Core Phylum replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_scientificnameauthorship_added | tbd |
-dwc_specificepithet_added | tbd |
-dwc_specificepithet_replaced | tbd |
-dwc_stateprovince_replaced | Darwin Core State or Province Corrected.
-dwc_stateprovince_replaced | tbd |
-dwc_taxonid_added | tbd |
-dwc_taxonid_replaced | tbd |
-dwc_taxonomicstatus_added | tbd |
-dwc_taxonomicstatus_replaced | tbd |
-dwc_taxonrank_added | tbd |
-dwc_taxonrank_invalid | Taxonrank supplied not contained in controlled vocabulary. |
+dwc_specificepithet_added | Darwin Core specificEpithet added where none was provided. |
+dwc_specificepithet_replaced | Darwin Core specificEpithet replaced with a standardized value from GBIF Backbone Taxonomy. |
+dwc_stateprovince_replaced | Darwin Core State or Province replaced with a standardized value.
+dwc_taxonid_added | Darwin Core Taxon ID added where none was provided. |
+dwc_taxonid_replaced | Darwin Core Taxon ID replaced with a standardized value from GBIF Backbone Taxonomy. |
+dwc_taxonomicstatus_added | Darwin Core Taxonomic Status added where none was provided. |
+dwc_taxonomicstatus_replaced | Darwin Core Taxonomic Status replaced with a standardized value from GBIF Backbone Taxonomy. |
+dwc_taxonrank_added | Darwin Core Taxon Rank added where none was provided. |
+dwc_taxonrank_invalid | Darwin Core Taxon Rank supplied is not contained in Taxonomic Rank GBIF Vocabulary. [https://terms.tdwg.org/wiki/dwc:taxonRank] |
 dwc_taxonrank_removed | tbd |
-dwc_taxonrank_replaced | tbd |
-dwc_taxonremarks_added | tbd |
-dwc_taxonremarks_replaced | tbd |
-gbif_canonicalname_added | tbd |
-gbif_genericname_added | tbd |
-gbif_reference_added | tbd |
+dwc_taxonrank_replaced | Darwin Core Taxon Rank replaced with a standardized value from GBIF Backbone Taxonomy. |
+dwc_taxonremarks_added | Darwin Core Taxon Remarks added none was provided. |
+dwc_taxonremarks_replaced | Darwin Core Taxon Remarks replaced with a standardized value from GBIF Backbone Taxonomy. |
+gbif_canonicalname_added | GBIF Canonical Name added from GBIF Backbone Taxonomy. |
+gbif_genericname_added | GBIF Generic Name added from GBIF Backbone Taxonomy. |
+gbif_reference_added | GBIF Reference added from GBIF Backbone Taxonomy |
 gbif_taxon_corrected | tbd |
-gbif_vernacularname_added | tbd |
+gbif_vernacularname_added | GBIF Vernacular Name (common name) added. |
 geopoint_0_coord | Geographic Coordinate had literal '0' values.
 geopoint_bounds | Geographic Coordinate was out of bounds.
 geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum. [http://terms.tdwg.org/wiki/geodeticDatum](http://terms.tdwg.org/wiki/)
