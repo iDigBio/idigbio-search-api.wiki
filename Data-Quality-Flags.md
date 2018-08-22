@@ -18,17 +18,17 @@ The table below describes the flags that might be added to records in iDigBio:
 
 Flag | Definition
 :--: | :--:
-datecollected_bounds | Date Collected out of bounds (1700-01-02, Date of Indexing).
-dwc_basisofrecord_paleo_conflict | Basis of Record was not FossilSpecimen, but the record contains paleo context terms.
+datecollected_bounds | Date Collected out of bounds (Not between 1700-01-02 and the present time (date of Indexing).
 dwc_acceptednameusageid_added | tbd |
 dwc_basisofrecord_invalid | tbd |
+dwc_basisofrecord_paleo_conflict | The record contains paleo context terms but Basis of Record is not FossilSpecimen
 dwc_basisofrecord_removed | tbd |
-dwc_class_added | Darwin Core Class Added. [http://terms.tdwg.org/wiki/dwc:class](http://terms.tdwg.org/wiki/dwc:class)
-dwc_class_replaced | Darwin Core Class Corrected.
-dwc_continent_added | Darwin Core Continent Added. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
-dwc_continent_replaced | Darwin Core Continent Corrected.
-dwc_country_added | Darwin Core Country Added. [http://terms.tdwg.org/wiki/dwc:country](http://terms.tdwg.org/wiki/dwc:country)
-dwc_country_replaced | Darwin Core Country Corrected.
+dwc_class_added | Darwin Core Class added where none was provided. [http://terms.tdwg.org/wiki/dwc:class](http://terms.tdwg.org/wiki/dwc:class)
+dwc_class_replaced | Darwin Core Class replaced with a standardized value from GBIF Backbone Taxonomy.
+dwc_continent_added | Darwin Core Continent added where none was provided. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
+dwc_continent_replaced | Darwin Core Continent replaced with a standardized value.
+dwc_country_added | Darwin Core Country added where none was provided. [http://terms.tdwg.org/wiki/dwc:country](http://terms.tdwg.org/wiki/dwc:country)
+dwc_country_replaced | Darwin Core Country replaced with a standardized value.
 dwc_datasetid_added | tbd |
 dwc_datasetid_replaced | tbd |
 dwc_family_added | tbd |
@@ -37,8 +37,8 @@ dwc_genus_added | tbd |
 dwc_genus_replaced | tbd |
 dwc_infraspecificepithet_added | tbd |
 dwc_infraspecificepithet_replaced | tbd |
-dwc_kingdom_added | Darwin Core Kingdom Added. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
-dwc_kingdom_replaced | Darwin Core Kingdom Corrected.
+dwc_kingdom_added | Darwin Core Kingdom added where none was provided. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
+dwc_kingdom_replaced | Darwin Core Kingdom replaced with a standardized value.
 dwc_kingdom_suspect | tbd |
 dwc_multimedia_added | tbd |
 dwc_order_added | Darwin Core Order Added. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
