@@ -66,28 +66,29 @@ gbif_genericname_added | GBIF Generic Name added from GBIF Backbone Taxonomy. |
 gbif_reference_added | GBIF Reference added from GBIF Backbone Taxonomy |
 gbif_taxon_corrected | tbd |
 gbif_vernacularname_added | GBIF Vernacular Name (common name) added. |
-geopoint_0_coord | Geographic Coordinate had literal '0' values.
-geopoint_bounds | Geographic Coordinate was out of bounds.
-geopoint_datum_error | Geographic Coordinate has Invalid Geodetic Datum. [http://terms.tdwg.org/wiki/geodeticDatum](http://terms.tdwg.org/wiki/)
-geopoint_datum_missing | Geographic Coordinate Missing Geodetic Datum (Assumed to be WGS84).
-geopoint_low_precision | Geographic Coordinate has Low Precision.
-geopoint_pre_flip | Prior to examining other factors, the magnitude of latitude was determined to be greater than 180, and the longitude was less than 90, so their values were swapped.
-geopoint_similar_coord | Geographic Coordinate had similar latitude and longitude (+/- lat == +/- lon).
-idigbio_isocountrycode_added | iDigBio [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  Country Code Added.  [iDigBio correction table](https://github.com/iDigBio/idb-backend/blob/caa1c03d11aa7a781de972aad6c760409733e011/idb/data_tables/locality_data.py)
-rev_geocode_both_sign | Geographic Coordinate had its Latitude and Longitude negated to place it in correct country.
-rev_geocode_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country. 
-rev_geocode_eez | The Reverse geocode does not fall within the land boarders of a country, but does fall inside a countries' exclusive economic zone water boundary (approx. 200 miles from shore).
-rev_geocode_eez_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country's exclusive economic zone.
-rev_geocode_failure | The point was not able to be reverse geocoded to any country.
-rev_geocode_flip | Geographic Coordinate had its Latitude and Longitude swapped to place it in correct country.
-rev_geocode_flip_both_sign | Geographic Coordinate had its Latitude and Longitude both swapped and negated to place it in correct country.
-rev_geocode_flip_lat_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Latitude negated to place it in correct country.
-rev_geocode_flip_lon_sign | Geographic Coordinate had its Latitude and Longitude swapped, and its Longitude negated to place it in correct country.
-rev_geocode_lat_sign | Geographic Coordinate had its Latitude negated to place it in correct country.
-rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in correct country.
-rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to correct country.
-scientificname_added | Scientific name added by concatenating genus and species.
-taxon_match_failed | tbd |
+geopoint_0_coord | Geographic Coordinate contains literal '0' values. |
+geopoint_bounds | Geographic Coordinate out of bounds (valid range is -90 to 90 lat, -180 to 180 long) |
+geopoint_datum_error | Geographic Coordinate Datum is Unknown or coordinate cannot be converted to WGS84.  [http://terms.tdwg.org/wiki/geodeticDatum](http://terms.tdwg.org/wiki/) |
+geopoint_datum_missing | Geographic Coordinate is missing Geodetic Datum (Assumed to be WGS84). |
+geopoint_low_precision | Geographic Coordinate contains a Low Precision value. |
+geopoint_pre_flip | Geographic Coordinate latitude and longitude replaced with swapped values.  Prior to examining other factors, the magnitude of latitude was determined to be greater t\
+han 180, and the longitude was less than 90. |
+geopoint_similar_coord | Geographic Coordinate latitude and longitude are similar (+/- lat == +/- lon) and likely have data entry issue. |
+idigbio_isocountrycode_added | iDigBio [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  Country Code added. |
+rev_geocode_both_sign | Geographic Coordinate Latitude and Longitude negated to place point in correct country.
+rev_geocode_corrected | Geographic Coordinate placed within stated country by reverse geocoding process. |
+rev_geocode_eez | Geographic Coordinate is outside land boundaries of stated country but does fall inside the country's exclusive economic zone water boundary (approx. 200 miles from shore) based on reverse geocoding process. |
+rev_geocode_eez_corrected | The reverse geocoding process was able to find a coordinate operation that placed the point within the stated country's exclusive economic zone. |
+rev_geocode_failure | Geographic Coordinate could not be reverse geocoded to a particular country. |
+rev_geocode_flip | Geographic Coordinate Latitude and Longitude replaced with swapped values to place point in stated country by reverse geocoding process. |
+rev_geocode_flip_both_sign | Geographic Coordinate Latitude and Longitude replaced with both swapped and negated values to place point in stated country by reverse geocoding process. |
+rev_geocode_flip_lat_sign | Geographic Coordinate Latitude and Longitude replaced with swapped values, Latitude negated, to place point in stated country by reverse geocoding process.
+rev_geocode_flip_lon_sign | Geographic Coordinate Latitude and Longitude replaced with swapped values, Longitude negated, to place it in stated country by reverse geocoding process. |
+rev_geocode_lat_sign | Geographic Coordinate Latitude negated to place point in stated country by reverse geocoding process. |
+rev_geocode_lon_sign | Geographic Coordinate had its Longitude negated to place it in stated country. |
+rev_geocode_mismatch | Geographic Coordinate did not reverse geocode to stated country. |
+scientificname_added | Scientific Name added where none was provided with the value constructed by concatenation of stated genus and species. |
+taxon_match_failed | Unable to match a taxon in GBIF Backbone Taxonomy |
 
 ## Query Examples
 
