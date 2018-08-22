@@ -28,7 +28,7 @@ dwc_class_replaced | Darwin Core Class replaced with a standardized value from G
 dwc_continent_added | Darwin Core Continent added where none was provided. [http://terms.tdwg.org/wiki/dwc:continent](http://terms.tdwg.org/wiki/dwc:continent)
 dwc_continent_replaced | Darwin Core Continent replaced with a standardized value.
 dwc_country_added | Darwin Core Country added where none was provided. [http://terms.tdwg.org/wiki/dwc:country](http://terms.tdwg.org/wiki/dwc:country)
-dwc_country_replaced | Darwin Core Country replaced with a standardized value.
+dwc_country_replaced | Darwin Core Country replaced with a standardized value from Getty Thesaurus of Geographic Names.
 dwc_datasetid_added | tbd |
 dwc_datasetid_replaced | tbd |
 dwc_family_added | tbd |
@@ -38,11 +38,11 @@ dwc_genus_replaced | tbd |
 dwc_infraspecificepithet_added | tbd |
 dwc_infraspecificepithet_replaced | tbd |
 dwc_kingdom_added | Darwin Core Kingdom added where none was provided. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
-dwc_kingdom_replaced | Darwin Core Kingdom replaced with a standardized value.
-dwc_kingdom_suspect | tbd |
+dwc_kingdom_replaced | Darwin Core Kingdom replaced with a standardized value from GBIF Backbone Taxonomy.
+dwc_kingdom_suspect | GBIF Backbone Taxonomy match would have moved organism into a different Kingdom but due to data provider feedback, this flag is set instead. |
 dwc_multimedia_added | tbd |
-dwc_order_added | Darwin Core Order Added. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
-dwc_order_replaced | Darwin Core Order Corrected.
+dwc_order_added | Darwin Core Order added where none was provided. [http://terms.tdwg.org/wiki/dwc:order](http://terms.tdwg.org/wiki/dwc:order)
+dwc_order_replaced | Darwin Core Order replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_originalnameusageid_added | tbd |
 dwc_parentnameusageid_added | tbd |
 dwc_phylum_added | Darwin Core Phylum Added. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
