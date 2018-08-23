@@ -15,7 +15,7 @@ Generally guidelines for flag names:
 ## Flags
 The table below describes the flags that might be added to records in iDigBio: 
 
-| Flag | Definition | ___Empty_Column___ |
+| Flag | Definition | Empty_Empty_Column |
 | :--- | :----------: | --- |
 | datecollected_bounds | Date Collected out of bounds (Not between 1700-01-02 and the date of Indexing). Date Collected is generally composed from dwc:year, dwc:month, dwc:day or as specified in dwc:eventDate. | |
 | dwc_acceptednameusageid_added | Accepted Name Usage ID added where none was provided. [https://terms.tdwg.org/wiki/dwc:acceptedNameUsageID](https://terms.tdwg.org/wiki/dwc:acceptedNameUsageID) | |
