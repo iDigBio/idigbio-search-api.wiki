@@ -35,8 +35,7 @@ dwc_family_added | Darwin Core Family added where none was provided. [https://te
 dwc_family_replaced | Darwin Core Family replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_genus_added | Darwin Core Genus added where none was provided. [https://terms.tdwg.org/wiki/dwc:genus](https://terms.tdwg.org/wiki/dwc:genus)
 dwc_genus_replaced | Darwin Core Genus replaced with a standardized value from GBIF Backbone Taxonomy.
-dwc_infraspecificepithet_added | Darwin Core Infraspecific Epithet added where none was provided.
- [https://terms.tdwg.org/wiki/dwc:infraspecificEpithet](https://terms.tdwg.org/wiki/dwc:infraspecificEpithet)
+dwc_infraspecificepithet_added | Darwin Core Infraspecific Epithet added where none was provided. [https://terms.tdwg.org/wiki/dwc:infraspecificEpithet](https://terms.tdwg.org/wiki/dwc:infraspecificEpithet)
 dwc_infraspecificepithet_replaced | Darwin Core Infraspecific Epithet replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_kingdom_added | Darwin Core Kingdom added where none was provided. [http://terms.tdwg.org/wiki/dwc:kingdom](http://terms.tdwg.org/wiki/dwc:kingdom)
 dwc_kingdom_replaced | Darwin Core Kingdom replaced with a standardized value from GBIF Backbone Taxonomy.
