@@ -47,8 +47,8 @@ The table below describes the flags that might be added to records in iDigBio:
 | dwc_phylum_added | Darwin Core Phylum [(dwc:phylum)](http://terms.tdwg.org/wiki/dwc:phylum) added where none was provided.  |
 | dwc_phylum_replaced | Darwin Core Phylum [(dwc:phylum)](http://terms.tdwg.org/wiki/dwc:phylum) replaced with a standardized value from GBIF Backbone Taxonomy. |
 | dwc_scientificnameauthorship_added | Darwin Core Scientific Name Authorship [(dwc:scientificNameAuthorship)](https://terms.tdwg.org/wiki/dwc:scientificNameAuthorship) added where none was provided. |
-| dwc_specificepithet_added | Darwin Core specificEpithet [(dwc:specificEpithet)](https://terms.tdwg.org/wiki/dwc:specificEpithet) added where none was provided. |
-| dwc_specificepithet_replaced | Darwin Core specificEpithet [(dwc:specificEpithet)](https://terms.tdwg.org/wiki/dwc:specificEpithet) replaced with a standardized value from GBIF Backbone Taxonomy. |
+| dwc_specificepithet_added | Darwin Core Specific Epithet [(dwc:specificEpithet)](https://terms.tdwg.org/wiki/dwc:specificEpithet) added where none was provided. |
+| dwc_specificepithet_replaced | Darwin Core Specific Epithet [(dwc:specificEpithet)](https://terms.tdwg.org/wiki/dwc:specificEpithet) replaced with a standardized value from GBIF Backbone Taxonomy. |
 | dwc_stateprovince_replaced | Darwin Core State or Province [(dwc:stateProvince)](https://terms.tdwg.org/wiki/dwc:stateProvince) replaced with a standardized value. |
 | dwc_taxonid_added | Darwin Core Taxon ID [(dwc:taxonID)](https://terms.tdwg.org/wiki/dwc:taxonID) added where none was provided. |
 | dwc_taxonid_replaced | Darwin Core Taxon ID [(dwc:taxonID)](https://terms.tdwg.org/wiki/dwc:taxonID) replaced with a standardized value from GBIF Backbone Taxonomy. |
