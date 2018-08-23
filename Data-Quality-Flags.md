@@ -47,8 +47,7 @@ dwc_originalnameusageid_added | Darwin Core Original Name Usage ID added where n
 dwc_parentnameusageid_added | Darwin Core Parent Name Usage ID added where none was provided. [https://terms.tdwg.org/wiki/dwc:parentNameUsageID](https://terms.tdwg.org/wiki/dwc:parentNameUsageID)
 dwc_phylum_added | Darwin Core Phylum added where none was provided. [http://terms.tdwg.org/wiki/dwc:phylum](http://terms.tdwg.org/wiki/dwc:phylum)
 dwc_phylum_replaced | Darwin Core Phylum replaced with a standardized value from GBIF Backbone Taxonomy.
-dwc_scientificnameauthorship_added | Darwin Core Scientific Name Authorship added where none was provided.
-[https://terms.tdwg.org/wiki/dwc:scientificNameAuthorship](https://terms.tdwg.org/wiki/dwc:scientificNameAuthorship)
+dwc_scientificnameauthorship_added | Darwin Core Scientific Name Authorship added where none was provided.[https://terms.tdwg.org/wiki/dwc:scientificNameAuthorship](https://terms.tdwg.org/wiki/dwc:scientificNameAuthorship)
 dwc_specificepithet_added | Darwin Core specificEpithet added where none was provided. [https://terms.tdwg.org/wiki/dwc:specificEpithet](https://terms.tdwg.org/wiki/dwc:specificEpithet)
 dwc_specificepithet_replaced | Darwin Core specificEpithet replaced with a standardized value from GBIF Backbone Taxonomy.
 dwc_stateprovince_replaced | Darwin Core State or Province replaced with a standardized value.
