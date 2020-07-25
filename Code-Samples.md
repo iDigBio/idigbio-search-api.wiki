@@ -67,42 +67,23 @@ and produce the following results (trimmed for brevity):
          "data" : {}
       },
 ```
+
 ## HTTPie
 
+[HTTPie](https://httpie.org/) is a cross-platform command-line http tool that may be easier to use than curl because it is smart about url encoding and query parameters.  The human writing the query can focus on the query syntax instead of url encodings.  HTTPie also automatically pretty-prints results.
 
-[HTTPie](https://httpie.org/) is a cross-platform command-line http tool that is easier to use than curl because it is smart about url encoding and query parameters.  The human writing the query does not need to do anything special just to get the tool to interpret it correctly. HTTPie also automatically pretty-prints results.
+HTTPie allows you to specify the query parameters as key-value pairs on the command line.
 
-For example, find records of genus Puma that contain geopoint data and return only 3 fields - scientific name, kingdom, geopint (trimmed for brevity):
+For example, find the identifiers (`indexData.dcterms:identifier`) of 5 media records that belong to a particular recordset:
 
 ```bash
-$ http 'https://search.idigbio.org/v2/search/records?fields=[%22scientificname%22,%22kingdom%22,%22geopoint%22]&rq={"geopoint": {"type": "exists"}, "genus":"puma"}&limit=5'
-{
-   "itemCount" : 1763,
-   "items" : [
-      {
-         "type" : "records",
-         "indexTerms" : {
-            "geopoint" : {
-               "lat" : 15.62601,
-               "lon" : -93.10986
-            },
-            "kingdom" : "animalia",
-            "scientificname" : "herpailurus yagouaroundi"
-         },
-         "uuid" : "1cb75cc0-b232-4192-8a5a-4f4f0f43dff1",
-         "data" : {}
-      },
-      {
-         "data" : {},
-         "uuid" : "e2ba3f7e-aa63-4f53-94af-18be9b5df47e",
-         "indexTerms" : {
-            "scientificname" : "herpailurus yagouaroundi",
-            "kingdom" : "animalia",
-            "geopoint" : {
-               "lon" : -93.10986,
-               "lat" : 15.62601
-            }
-         },
+$ http 'https://search.idigbio.org/v2/search/media' limit=5 fields="indexData.dcterms:identifier" mq='{"recordset":"beb74dc2-22ea-49e4-b1e3-bedb8e06e8f2"}'
+```
+
+Perhaps you want 3 specific fields and a more complicated query, in this case looking for records with geopoints:
+
+```bash
+http 'https://search.idigbio.org/v2/search/records' limit=5 fields='["scientificname","kingdom","geopoint"]' rq='{"geopoint": {"type": "exists"}, "genus":"puma"}'
 ```
 
 
