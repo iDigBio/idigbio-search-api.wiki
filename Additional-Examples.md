@@ -110,7 +110,7 @@ $ http 'https://search.idigbio.org/v2/search/records/?rq={"data.dwc:dynamicPrope
   "lastModified": "2018-06-04T09:35:41.809Z"
 }
 ```
-If you want to retrieve large result sets that exceed 100,000 records you can use your choice of scripting language using the following method.
+If you want to retrieve large result sets that exceed 100,000 records you can use your choice of scripting language using the following method. This code block is written in Python 3.
 
 ```
 import json
