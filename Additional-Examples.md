@@ -110,7 +110,51 @@ $ http 'https://search.idigbio.org/v2/search/records/?rq={"data.dwc:dynamicPrope
   "lastModified": "2018-06-04T09:35:41.809Z"
 }
 ```
+If you want to retrieve large result sets that exceed 100,000 records you can use your choice of scripting language using the following method.
 
+```
+import json
+import requests
+
+query = {
+        "rq": {
+            "genus": "euphorbia",
+            "uuid": {
+                "type": "range",
+                "gt": "00000000-0000-0000-0000-000000000000",
+                "lte": "ffffffff-ffff-ffff-ffff-ffffffffffff"
+                }
+            },
+        "sort": [
+            {
+                "uuid": "asc"
+                }
+            ],
+        "limit": 800,
+        "offset": 0
+        }
+
+inc = 1
+
+while True:
+    response = requests.post("http://search.idigbio.org/v2/search/records/", json=query)
+    if response.status_code != 200:
+        sys.exit(64)
+    else:
+        records = response.json()
+        #do whatever you need with records here records['items'][0..n]
+        with open('data-' + str(inc) + '.json', 'w') as outfile:
+            json.dump(records['items'], outfile)
+            inc = inc + 1
+
+        #if this is the last page of records
+        if records['itemCount'] <= query['limit']:
+            break;
+        else:
+            #Start with next block of records
+            size = len(records['items'])
+            query['rq']['uuid']['gt'] = records['items'][size-1]['uuid']
+```
 
 If you wanted to download the records bundled in an archive you could use that same query with the Download API.
 
