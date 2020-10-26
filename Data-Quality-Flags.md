@@ -5,7 +5,7 @@ The following summary indicates the frequency that various flags have been assig
 
 http://search.idigbio.org/v2/summary/top/records?top_fields=[%22flags%22]&count=1000
 
-Generally guidelines for flag names:
+General guidelines for flag names:
 
 1. a flag named with "added" means the field was empty in the provided data and iDigBio added a value to help fully populate the record. This enhances searching and discovery.
 2. a flag named with "replaced" means the field contained data from the provider and iDigBio attempted to make it more consistent by replacing the value.  Note that the original data values are always available in the raw data. The replaced values are designed to enhance searching and discovery.
