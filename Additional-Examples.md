@@ -115,6 +115,7 @@ If you want to retrieve large result sets that exceed 100,000 records you can us
 ```
 import json
 import requests
+import time
 
 query = {
         "rq": {
@@ -130,7 +131,7 @@ query = {
                 "uuid": "asc"
                 }
             ],
-        "limit": 800,
+        "limit": 100,
         "offset": 0
         }
 
@@ -139,14 +140,19 @@ inc = 1
 while True:
     response = requests.post("http://search.idigbio.org/v2/search/records/", json=query)
     if response.status_code != 200:
-        sys.exit(64)
+        time.sleep(2)
+        continue
     else:
-        records = response.json(strict=False)
         #do whatever you need with records here records['items'][0..n]
-        with open('data-' + str(inc) + '.json', 'w') as outfile:
-            #json.dump(records['items'], outfile)
+        with open('data-' + str(inc).zfill(5) + '.json', 'w') as outfile:
             outfile.write(response.text)
-            inc = inc + 1
+
+            try:
+                records = response.json(strict=False)
+            except ValueError:
+                continue
+
+        inc = inc + 1
 
         #if this is the last page of records
         if records['itemCount'] <= query['limit']:
