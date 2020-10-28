@@ -144,7 +144,8 @@ while True:
         records = response.json(strict=False)
         #do whatever you need with records here records['items'][0..n]
         with open('data-' + str(inc) + '.json', 'w') as outfile:
-            json.dump(records['items'], outfile)
+            #json.dump(records['items'], outfile)
+            outfile.write(response.text)
             inc = inc + 1
 
         #if this is the last page of records
@@ -154,6 +155,7 @@ while True:
             #Start with next block of records
             size = len(records['items'])
             query['rq']['uuid']['gt'] = records['items'][size-1]['uuid']
+
 ```
 
 If you wanted to download the records bundled in an archive you could use that same query with the Download API.
