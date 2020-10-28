@@ -141,7 +141,7 @@ while True:
     if response.status_code != 200:
         sys.exit(64)
     else:
-        records = response.json()
+        records = response.json(strict=False)
         #do whatever you need with records here records['items'][0..n]
         with open('data-' + str(inc) + '.json', 'w') as outfile:
             json.dump(records['items'], outfile)
