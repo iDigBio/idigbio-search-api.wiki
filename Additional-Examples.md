@@ -164,6 +164,94 @@ while True:
 
 ```
 
+If you want to download the media for a query this Python 3 script is a good starting place:
+```
+import json
+import requests
+import time
+import uuid
+
+query = {
+        "rq": {
+            "genus": "euphorbia",
+            "hasImage": True,
+            "uuid": {
+                "type": "range",
+                "gt": "00000000-0000-0000-0000-000000000000",
+                "lte": "ffffffff-ffff-ffff-ffff-ffffffffffff"
+                }
+            },
+        "sort": [
+            { "uuid": "asc" }
+            ],
+        "limit": 100,
+        "offset": 0
+        }
+
+inc = 1
+
+while True:
+    try:
+        response = requests.post("http://search.idigbio.org/v2/search/records/", json=query)
+    except requests.exceptions.RequestException as e:
+        print("Not able to send API request! ")
+        raise SystemExit(e)
+
+    if response.status_code == 200:
+        with open('test-' + str(inc).zfill(5) + '.json', 'w') as outfile:
+            outfile.write(response.text)
+
+            try:
+                records = response.json(strict=False)
+            except ValueError:
+                continue
+
+        for rec in records['items']:
+            if 'mediarecords' in rec['indexTerms']:
+                for uuidstr in rec['indexTerms']['mediarecords']:
+                    au = uuid.UUID(uuidstr)
+                    r = requests.get("http://search.idigbio.org/v2/view/mediarecords/" + str(au))
+                    try:
+                        mm = r.json(strict=False)
+                    except ValueError:
+                        print("Failed to retrieve mediarecord: " + str(au))
+                        continue
+
+                    #simplified and possibly incomplete determination of the correct associated URL for a mediarecord UUID
+                    if 'ac:accessURI' in mm['data']:
+                        url = mm['data']['ac:accessURI']
+                        print(mm['data']['ac:accessURI'])
+                    else:
+                        if 'dcterms:identifier' in mm['data']:
+                            if 'http' in mm['data']['dcterms:identifier']:
+                                url = mm['data']['dcterms:identifier']
+                                print(mm['data']['dcterms:identifier'])
+
+                    try:
+                        print("getting the URL: " + url)
+                        imgresp = requests.get(url)
+                    except requests.exceptions.RequestException as e:
+                        print("Couldn't retrieve URL: " + url)
+                        continue
+
+                    with open('img-' + str(au), 'wb') as imgfile:
+                        imgfile.write(imgresp.content)
+
+        inc = inc + 1
+
+        #if this is the last page of records
+        if records['itemCount'] <= query['limit']:
+            break
+        else:
+            #Start with next block of records
+            size = len(records['items'])
+            query['rq']['uuid']['gt'] = records['items'][size-1]['uuid']
+    else:
+        print("response code not 200: " + response.status_code)
+        break
+
+```
+
 If you wanted to download the records bundled in an archive you could use that same query with the Download API.
 
 https://www.idigbio.org/wiki/index.php/IDigBio_Download_API
