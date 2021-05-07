@@ -9,6 +9,7 @@ General guidelines for flag names:
 
 1. a flag named with "added" means the field was empty in the provided data and iDigBio added a value to help fully populate the record. This enhances searching and discovery.
 2. a flag named with "replaced" means the field contained data from the provider and iDigBio attempted to make it more consistent by replacing the value.  Note that the original data values are always available in the raw data. The replaced values are designed to enhance searching and discovery.
+3. a flag named with "truncated" means part of a record was removed.  This can happen when a field name contains unsupported characters, such as dots (periods, ".").
 
 
 
@@ -73,7 +74,7 @@ The table below describes the flags that might be added to records in iDigBio:
 | geopoint_pre_flip | Geographic Coordinate latitude and longitude replaced with swapped values.  Prior to examining other factors, the magnitude of latitude was determined to be greater than 180, and the longitude was less than 90. |
 | geopoint_similar_coord | Geographic Coordinate latitude and longitude are similar (+/- lat == +/- lon) and likely have data entry issue. |
 | idigbio_isocountrycode_added | iDigBio [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  Country Code added. |
-| idigbio_obis_extendedmeasurementorfact_removed | Record truncated due to problematic field name. For example, fields containing dots (periods, '.'). |
+| idigbio_obis_extendedmeasurementorfact_truncated | Record truncated due to problematic field name. For example, fields containing dots (periods, '.'). |
 | rev_geocode_both_sign | Geographic Coordinate Latitude and Longitude negated to place point in correct country. |
 | rev_geocode_corrected | Geographic Coordinate placed within stated country by reverse geocoding process. |
 | rev_geocode_eez | Geographic Coordinate is outside land boundaries of stated country but does fall inside the country's exclusive economic zone water boundary (approx. 200 miles from shore) based on reverse geocoding process. |
