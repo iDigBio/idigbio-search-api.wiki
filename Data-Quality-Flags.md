@@ -75,6 +75,7 @@ The table below describes the flags that might be added to records in iDigBio:
 | geopoint_similar_coord | Geographic Coordinate latitude and longitude are similar (+/- lat == +/- lon) and likely have data entry issue. |
 | idigbio_isocountrycode_added | iDigBio [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)  Country Code added. |
 | idigbio_obis_extendedmeasurementorfact_truncated | Record truncated due to problematic field name. |
+| idigbio_chrono_chronometricage_truncated | Record truncated due to problematic field name. |
 | rev_geocode_both_sign | Geographic Coordinate Latitude and Longitude negated to place point in correct country. |
 | rev_geocode_corrected | Geographic Coordinate placed within stated country by reverse geocoding process. |
 | rev_geocode_eez | Geographic Coordinate is outside land boundaries of stated country but does fall inside the country's exclusive economic zone water boundary (approx. 200 miles from shore) based on reverse geocoding process. |
