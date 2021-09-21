@@ -1,4 +1,4 @@
-This document is manually maintained. Additional fields may be available, and can be discovered via the [field metadata API endpoint](Home#fields) which is generated live and is always current.
+This document is manually maintained. Additional fields may be available, and can be discovered via the "field metadata API endpoints" for [records](http://search.idigbio.org/v2/meta/fields/records), [mediarecords](http://search.idigbio.org/v2/meta/fields/mediarecords), [recordsets](http://search.idigbio.org/v2/meta/fields/recordsets), and other types.  These endpoints are generated live and are always current.
 
 Non-indexed fields can also be searched by using the full field name as returned in the metadata API endpoint eg to search the original country as provided to iDigBio, you can refer to the field "data.dwc:country".
 
