@@ -22,7 +22,7 @@ The table below describes the flags that might be added to records in iDigBio:
 | dwc_acceptednameusageid_added | Accepted Name Usage ID [(dwc:acceptedNameUsageID)](https://terms.tdwg.org/wiki/dwc:acceptedNameUsageID) added where none was provided.  |
 | dwc_basisofrecord_invalid | Darwin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) missing or not a value from controlled vocabulary.  |
 | dwc_basisofrecord_paleo_conflict | Darwin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) is not FossilSpecimen but the record contains paleo context terms |
-| dwc_basisofrecord_removed | Darin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) removed because of invalid value. |
+| dwc_basisofrecord_removed | Darwin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) removed because of invalid value. |
 | dwc_class_added | Darwin Core Class [(dwc:class)](http://terms.tdwg.org/wiki/dwc:class) added where none was provided. |
 | dwc_class_replaced | Darwin Core Class [(dwc:class)](http://terms.tdwg.org/wiki/dwc:class) replaced with a standardized value from GBIF Backbone Taxonomy. |
 | dwc_continent_added | Darwin Core Continent [(dwc:continent)](http://terms.tdwg.org/wiki/dwc:continent) added where none was provided. |
