@@ -18,7 +18,7 @@ The table below describes the flags that might be added to records in iDigBio:
 
 | Flag | Definition |
 | :--- | :---------- |
-| datecollected_bounds | Date Collected out of bounds (Not between 1700-01-02 and the date of Indexing). Date Collected is generally composed from [dwc:year](https://terms.tdwg.org/wiki/dwc:year), [dwc:month](https://terms.tdwg.org/wiki/dwc:month), [dwc:day](https://terms.tdwg.org/wiki/dwc:day) or as specified in [dwc:eventDate](https://terms.tdwg.org/wiki/dwc:eventDate). |
+| datecollected_bounds | Date Collected out of bounds (Not between 1500-01-02 and the date of Indexing). Date Collected is generally composed from [dwc:year](https://terms.tdwg.org/wiki/dwc:year), [dwc:month](https://terms.tdwg.org/wiki/dwc:month), [dwc:day](https://terms.tdwg.org/wiki/dwc:day) or as specified in [dwc:eventDate](https://terms.tdwg.org/wiki/dwc:eventDate). |
 | dwc_acceptednameusageid_added | Accepted Name Usage ID [(dwc:acceptedNameUsageID)](https://terms.tdwg.org/wiki/dwc:acceptedNameUsageID) added where none was provided.  |
 | dwc_basisofrecord_invalid | Darwin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) missing or not a value from controlled vocabulary.  |
 | dwc_basisofrecord_paleo_conflict | Darwin Core Basis of Record [(dwc:basisOfRecord)](https://terms.tdwg.org/wiki/dwc:basisOfRecord) is not FossilSpecimen but the record contains paleo context terms |
