@@ -321,7 +321,7 @@ rq | Search Query in [iDigBio Query Format](Query-Format), using [Record Query F
 top_fields | a list of fields to return as sub fields of the histogram, specified using the fieldName parameter from [Fields](#fields) with type records
 count | The number of top value to return
 date_field (or dateField) | the index date field to compute the histogram on (datecollected by default)
-min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](https://www.elastic.co/guide/en/elasticsearch/reference/current/common-options.html#date-math)) 
 max_date (or maxDate) | the maximum date to display, same formats as minDate
 date_interval (or dateInterval) | The interval of the histogram, supports year, month, week, day (year by default)
 
@@ -336,7 +336,7 @@ Parameter | Description
 :-------------:|:--:
 t | Stat type, one of: api, digest, search
 recordset | Limit the display to a single recordset (by uuid).
-min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/mapping-date-format.html#date-math)) 
+min_date (or minDate) | the minimum date to display, supports raw dates, and date math (see: [Date Math](https://www.elastic.co/guide/en/elasticsearch/reference/current/common-options.html#date-math)) 
 max_date (or maxDate) | the maximum date to display, same formats as minDate
 date_interval (or dateInterval) | The interval of the histogram, supports year, month, week, day (year by default)
 
